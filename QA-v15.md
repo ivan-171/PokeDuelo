@@ -1,0 +1,10 @@
+# V1.5 — historial y feedback del tablero
+
+- Motor de duelos y Copa se mantienen sin cambios. El tablero distingue origen de última jugada (contorno discontinuo), destino (marco sólido), captura (×), jaque y puntos de santuario. Un +1/+2 indica los puntos obtenidos al empezar el turno. 
+- Historial local de hasta 12 partidas completadas; incluye nuevas rondas de Copa. Cada partida tiene identificador, modalidad, rival/dificultad, movimientos y resultado verificado desde el motor. Revisión final paso a paso, control de inicio/final y barra de desplazamiento, coordenadas, captura, jaque y puntuación de objetivos. No hay análisis sugerente durante turno. Los resultados o marcadores no cambian al revisar.
+- Si existe una partida final guardada de V1.0–1.4, se archiva una sola vez cuando se reconstruye legalmente. No se inventan movimientos de rondas antiguas sin historial. La revisión de una entrada corrupta se rechaza; historial limitado por tamaño. El archivo está separado de marcador/copa y queda en el navegador.
+- 3.066 comprobaciones: se reconstruyeron 32 partidas completas (725 posiciones) de las cuatro reglas incluidas la 1.0, comparando posición, último movimiento, jaque/resultado y puntos. Entradas falsas, movimientos inválidos, repetidos y estados no terminales rechazados. Límite 12 verificado.
+- Pruebas de interfaz de revisión en 393×852, 320×568, 844×390 y 1280×900. Partidas antiguas reconstruidas, navegación paso a paso y extrema, archivo después de reiniciar y recarga, estado completo idéntico antes/después, sin duplicados. 
+- Copa completa desde posición inicial con seis duelos por toque: 118 jugadas, resultado Azul 8–4 Rojo; cada ronda se guardó individualmente, reproducción y recarga sin sumar de nuevo, acceso a primera ronda desde archivo, marcadores anteriores intactos. IA inicia y responde en otros tres tamaños de pantalla.
+- Captura y delta de santuario probados mediante posiciones preparadas legalmente ejecutables. Fuente: `feedback-test.cjs`. 
+- No se ha probado en iPhone físico.

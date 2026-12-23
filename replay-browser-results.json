@@ -1,0 +1,34 @@
+[
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "shrines",
+    "plies": 12,
+    "archived": true,
+    "immutable": true
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "rule": "siege",
+    "plies": 15,
+    "archived": true,
+    "immutable": true
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "rule": "narrow",
+    "plies": 27,
+    "archived": true,
+    "immutable": true
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "rule": "wide",
+    "plies": 23,
+    "archived": true,
+    "immutable": true
+  }
+]
