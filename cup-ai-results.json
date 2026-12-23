@@ -1,0 +1,32 @@
+[
+  {
+    "r": 0,
+    "opener": "a",
+    "plies": 46,
+    "terminal": {
+      "over": true,
+      "winner": "b",
+      "reason": "breakthrough",
+      "check": false
+    },
+    "points": {
+      "a": 0,
+      "b": 2
+    }
+  },
+  {
+    "r": 1,
+    "opener": "b",
+    "plies": 23,
+    "terminal": {
+      "over": true,
+      "winner": "b",
+      "reason": "mate",
+      "check": true
+    },
+    "points": {
+      "a": 0,
+      "b": 4
+    }
+  }
+]

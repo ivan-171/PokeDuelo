@@ -1,0 +1,285 @@
+{
+  "line": {
+    "initial": {
+      "legal": 17,
+      "kingMoves": 3,
+      "captures": 0
+    },
+    "games": 160,
+    "first": 38,
+    "second": 60,
+    "draw": 62,
+    "totalPly": 5847,
+    "short": 4,
+    "goals": 30,
+    "mates": 68,
+    "firstMoves": {
+      "P:26": 65,
+      "P:27": 55,
+      "S:21": 40
+    },
+    "scores": {
+      "race": {
+        "wins": 18,
+        "losses": 30,
+        "draws": 32
+      },
+      "material": {
+        "wins": 25,
+        "losses": 31,
+        "draws": 24
+      },
+      "control": {
+        "wins": 30,
+        "losses": 22,
+        "draws": 28
+      },
+      "guard": {
+        "wins": 25,
+        "losses": 15,
+        "draws": 40
+      }
+    },
+    "policyPairs": {
+      "race-race": {
+        "p": 4,
+        "q": 6,
+        "draw": 6
+      },
+      "race-material": {
+        "p": 4,
+        "q": 5,
+        "draw": 7
+      },
+      "race-control": {
+        "p": 2,
+        "q": 7,
+        "draw": 7
+      },
+      "race-guard": {
+        "p": 2,
+        "q": 8,
+        "draw": 6
+      },
+      "material-material": {
+        "p": 2,
+        "q": 12,
+        "draw": 2
+      },
+      "material-control": {
+        "p": 3,
+        "q": 5,
+        "draw": 8
+      },
+      "material-guard": {
+        "p": 3,
+        "q": 8,
+        "draw": 5
+      },
+      "control-control": {
+        "p": 4,
+        "q": 10,
+        "draw": 2
+      },
+      "control-guard": {
+        "p": 4,
+        "q": 3,
+        "draw": 9
+      },
+      "guard-guard": {
+        "p": 0,
+        "q": 6,
+        "draw": 10
+      }
+    },
+    "avg": 36.54
+  },
+  "shieldC": {
+    "initial": {
+      "legal": 18,
+      "kingMoves": 3,
+      "captures": 0
+    },
+    "games": 160,
+    "first": 59,
+    "second": 22,
+    "draw": 79,
+    "totalPly": 5660,
+    "short": 4,
+    "goals": 16,
+    "mates": 65,
+    "firstMoves": {
+      "P:27": 120,
+      "S:21": 40
+    },
+    "scores": {
+      "race": {
+        "wins": 9,
+        "losses": 25,
+        "draws": 46
+      },
+      "material": {
+        "wins": 20,
+        "losses": 22,
+        "draws": 38
+      },
+      "control": {
+        "wins": 31,
+        "losses": 16,
+        "draws": 33
+      },
+      "guard": {
+        "wins": 21,
+        "losses": 18,
+        "draws": 41
+      }
+    },
+    "policyPairs": {
+      "race-race": {
+        "p": 2,
+        "q": 2,
+        "draw": 12
+      },
+      "race-material": {
+        "p": 1,
+        "q": 5,
+        "draw": 10
+      },
+      "race-control": {
+        "p": 0,
+        "q": 11,
+        "draw": 5
+      },
+      "race-guard": {
+        "p": 4,
+        "q": 5,
+        "draw": 7
+      },
+      "material-material": {
+        "p": 8,
+        "q": 4,
+        "draw": 4
+      },
+      "material-control": {
+        "p": 0,
+        "q": 3,
+        "draw": 13
+      },
+      "material-guard": {
+        "p": 3,
+        "q": 6,
+        "draw": 7
+      },
+      "control-control": {
+        "p": 16,
+        "q": 0,
+        "draw": 0
+      },
+      "control-guard": {
+        "p": 1,
+        "q": 0,
+        "draw": 15
+      },
+      "guard-guard": {
+        "p": 6,
+        "q": 4,
+        "draw": 6
+      }
+    },
+    "avg": 35.38
+  },
+  "shieldCO": {
+    "initial": {
+      "legal": 16,
+      "kingMoves": 2,
+      "captures": 0
+    },
+    "games": 160,
+    "first": 40,
+    "second": 31,
+    "draw": 89,
+    "totalPly": 6140,
+    "short": 2,
+    "goals": 27,
+    "mates": 44,
+    "firstMoves": {
+      "P:25": 120,
+      "S:21": 40
+    },
+    "scores": {
+      "race": {
+        "wins": 11,
+        "losses": 28,
+        "draws": 41
+      },
+      "material": {
+        "wins": 16,
+        "losses": 9,
+        "draws": 55
+      },
+      "control": {
+        "wins": 24,
+        "losses": 15,
+        "draws": 41
+      },
+      "guard": {
+        "wins": 20,
+        "losses": 19,
+        "draws": 41
+      }
+    },
+    "policyPairs": {
+      "race-race": {
+        "p": 0,
+        "q": 6,
+        "draw": 10
+      },
+      "race-material": {
+        "p": 3,
+        "q": 6,
+        "draw": 7
+      },
+      "race-control": {
+        "p": 1,
+        "q": 9,
+        "draw": 6
+      },
+      "race-guard": {
+        "p": 1,
+        "q": 7,
+        "draw": 8
+      },
+      "material-material": {
+        "p": 0,
+        "q": 0,
+        "draw": 16
+      },
+      "material-control": {
+        "p": 6,
+        "q": 1,
+        "draw": 9
+      },
+      "material-guard": {
+        "p": 4,
+        "q": 5,
+        "draw": 7
+      },
+      "control-control": {
+        "p": 0,
+        "q": 8,
+        "draw": 8
+      },
+      "control-guard": {
+        "p": 6,
+        "q": 0,
+        "draw": 10
+      },
+      "guard-guard": {
+        "p": 6,
+        "q": 2,
+        "draw": 8
+      }
+    },
+    "avg": 38.38
+  }
+}

@@ -1,4 +1,4 @@
-# PokéDuelo · 1.3
+# PokéDuelo · 1.4
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -19,7 +19,9 @@ En **Nueva partida** se elige primero la modalidad y después el rival (dos juga
 | Asedio | Captura tres Pokémon que no sean el líder. |
 | Santuarios | Llega a 6 puntos: los Pokémon que no sean Pikachu suman un punto por cada santuario ocupado al empezar tu turno y sin estar en jaque. El segundo en mover empieza con 2 puntos para compensar la iniciativa, de forma explícita. |
 
-Los movimientos de las seis piezas y reglas de jaque son los mismos. Cada modalidad tiene su propio marcador y cada dificultad contra IA tiene marcador separado. La guía tiene pestañas Objetivo y Pokémon, miniaturas de tablero y diagramas de movimiento. Consulta [QA y equilibrio V1.3](QA-v13.md).
+**Copa espejo:** serie de seis duelos, dos de cada modalidad, alternando quién empieza para que los dos jugadores tengan exactamente una apertura en cada regla. Victoria = 2 puntos; tablas = 1 por jugador. Gana quien sume más tras las seis partidas. La copa guarda progreso y marcadores independientes, tanto 2P como contra IA.
+
+Los movimientos de las seis piezas y reglas de jaque son los mismos. Cada modalidad tiene su propio marcador y cada dificultad contra IA tiene marcador separado. La guía tiene pestañas Objetivo y Pokémon, miniaturas de tablero y diagramas de movimiento. Consulta [QA y equilibrio V1.3](QA-v13.md) y [auditoría de formaciones y Copa V1.4](QA-v14.md).
 
 ## Reglamento
 - Doce piezas, seis por equipo. Cada turno se mueve una pieza y se captura por sustitución. No se puede dejar al propio Pikachu en jaque.

@@ -1,0 +1,164 @@
+{
+  "line": {
+    "first": 12,
+    "second": 21,
+    "draw": 7,
+    "totalPly": 1269,
+    "short": 0,
+    "terminal": {
+      "mate": 11,
+      "repetition": 5,
+      "breakthrough": 22,
+      "quiet": 2
+    },
+    "legal": 1153,
+    "firstMoves": {
+      "P:26": 5,
+      "P:9": 6,
+      "C:26": 1
+    },
+    "policies": {
+      "normal-normal": {
+        "first": 2,
+        "second": 11,
+        "draw": 7
+      },
+      "easy-normal": {
+        "first": 10,
+        "second": 10,
+        "draw": 0
+      }
+    },
+    "avg": 31.73
+  },
+  "shieldC": {
+    "first": 12,
+    "second": 23,
+    "draw": 5,
+    "totalPly": 1281,
+    "short": 8,
+    "terminal": {
+      "mate": 13,
+      "quiet": 2,
+      "breakthrough": 22,
+      "repetition": 3
+    },
+    "legal": 1165,
+    "firstMoves": {
+      "P:27": 5,
+      "P:8": 6,
+      "P:25": 1
+    },
+    "policies": {
+      "normal-normal": {
+        "first": 2,
+        "second": 13,
+        "draw": 5
+      },
+      "easy-normal": {
+        "first": 10,
+        "second": 10,
+        "draw": 0
+      }
+    },
+    "avg": 32.02
+  },
+  "shieldCO": {
+    "first": 15,
+    "second": 13,
+    "draw": 12,
+    "totalPly": 1981,
+    "short": 0,
+    "terminal": {
+      "repetition": 5,
+      "quiet": 7,
+      "breakthrough": 24,
+      "mate": 4
+    },
+    "legal": 1865,
+    "firstMoves": {
+      "S:21": 4,
+      "S:14": 6,
+      "C:19": 1,
+      "S:29": 1
+    },
+    "policies": {
+      "normal-normal": {
+        "first": 5,
+        "second": 3,
+        "draw": 12
+      },
+      "easy-normal": {
+        "first": 10,
+        "second": 10,
+        "draw": 0
+      }
+    },
+    "avg": 49.52
+  },
+  "shieldCS": {
+    "first": 11,
+    "second": 16,
+    "draw": 13,
+    "totalPly": 1559,
+    "short": 0,
+    "terminal": {
+      "quiet": 9,
+      "breakthrough": 25,
+      "repetition": 4,
+      "mate": 2
+    },
+    "legal": 1443,
+    "firstMoves": {
+      "P:25": 5,
+      "P:10": 6,
+      "C:19": 1
+    },
+    "policies": {
+      "normal-normal": {
+        "first": 1,
+        "second": 6,
+        "draw": 13
+      },
+      "easy-normal": {
+        "first": 10,
+        "second": 10,
+        "draw": 0
+      }
+    },
+    "avg": 38.98
+  },
+  "shieldCR": {
+    "first": 14,
+    "second": 18,
+    "draw": 8,
+    "totalPly": 1721,
+    "short": 0,
+    "terminal": {
+      "breakthrough": 27,
+      "quiet": 6,
+      "mate": 5,
+      "repetition": 2
+    },
+    "legal": 1605,
+    "firstMoves": {
+      "P:27": 4,
+      "P:8": 6,
+      "R:21": 1,
+      "R:14": 1
+    },
+    "policies": {
+      "normal-normal": {
+        "first": 4,
+        "second": 8,
+        "draw": 8
+      },
+      "easy-normal": {
+        "first": 10,
+        "second": 10,
+        "draw": 0
+      }
+    },
+    "avg": 43.02
+  }
+}

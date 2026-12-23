@@ -10,5 +10,5 @@ for k,id in ids.items():
     img=Image.open(BytesIO(base64.b64decode(src[str(id)]))).convert('RGBA')
     img=img.crop(img.getbbox())
     b=BytesIO();img.save(b,format='PNG');sprites[k]='data:image/png;base64,'+base64.b64encode(b.getvalue()).decode()
-s=(p/'shell.html').read_text().replace('/*ENGINE*/',(p/'engine.js').read_text()).replace('/*BOT*/',(p/'bot.js').read_text()).replace('/*ASSETS*/','const Sprites='+json.dumps(sprites)+';').replace('/*UI*/',(p/'ui.js').read_text())
+s=(p/'shell.html').read_text().replace('/*ENGINE*/',(p/'engine.js').read_text()).replace('/*BOT*/',(p/'bot.js').read_text()).replace('/*CUP*/',(p/'cup.js').read_text()).replace('/*ASSETS*/','const Sprites='+json.dumps(sprites)+';').replace('/*UI*/',(p/'ui.js').read_text())
 (p/'index.html').write_text(s)
