@@ -1,0 +1,189 @@
+{
+  "wide": {
+    "games": 240,
+    "first": 76,
+    "second": 97,
+    "draw": 67,
+    "totalPly": 7950,
+    "short": 16,
+    "ends": {
+      "draw": 67,
+      "mate": 90,
+      "goal": 83
+    },
+    "scores": {
+      "race": {
+        "win": 45,
+        "loss": 53,
+        "draw": 22
+      },
+      "material": {
+        "win": 38,
+        "loss": 42,
+        "draw": 40
+      },
+      "control": {
+        "win": 54,
+        "loss": 42,
+        "draw": 24
+      },
+      "guard": {
+        "win": 36,
+        "loss": 36,
+        "draw": 48
+      }
+    },
+    "pairs": {
+      "race vs race": {
+        "p": 14,
+        "q": 8,
+        "draw": 2
+      },
+      "race vs material": {
+        "p": 7,
+        "q": 10,
+        "draw": 7
+      },
+      "race vs control": {
+        "p": 8,
+        "q": 14,
+        "draw": 2
+      },
+      "race vs guard": {
+        "p": 8,
+        "q": 7,
+        "draw": 9
+      },
+      "material vs material": {
+        "p": 4,
+        "q": 10,
+        "draw": 10
+      },
+      "material vs control": {
+        "p": 6,
+        "q": 12,
+        "draw": 6
+      },
+      "material vs guard": {
+        "p": 8,
+        "q": 9,
+        "draw": 7
+      },
+      "control vs control": {
+        "p": 12,
+        "q": 10,
+        "draw": 2
+      },
+      "control vs guard": {
+        "p": 6,
+        "q": 6,
+        "draw": 12
+      },
+      "guard vs guard": {
+        "p": 2,
+        "q": 12,
+        "draw": 10
+      }
+    },
+    "firstMoves": {
+      "P:27": 42,
+      "P:26": 42,
+      "P:25": 96,
+      "S:21": 60
+    },
+    "avg": 33.13
+  },
+  "narrow": {
+    "games": 240,
+    "first": 88,
+    "second": 80,
+    "draw": 72,
+    "totalPly": 8858,
+    "short": 7,
+    "ends": {
+      "goal": 47,
+      "draw": 72,
+      "mate": 121
+    },
+    "scores": {
+      "race": {
+        "win": 34,
+        "loss": 56,
+        "draw": 30
+      },
+      "material": {
+        "win": 33,
+        "loss": 46,
+        "draw": 41
+      },
+      "control": {
+        "win": 59,
+        "loss": 27,
+        "draw": 34
+      },
+      "guard": {
+        "win": 42,
+        "loss": 39,
+        "draw": 39
+      }
+    },
+    "pairs": {
+      "race vs race": {
+        "p": 10,
+        "q": 6,
+        "draw": 8
+      },
+      "race vs material": {
+        "p": 6,
+        "q": 12,
+        "draw": 6
+      },
+      "race vs control": {
+        "p": 2,
+        "q": 16,
+        "draw": 6
+      },
+      "race vs guard": {
+        "p": 10,
+        "q": 12,
+        "draw": 2
+      },
+      "material vs material": {
+        "p": 10,
+        "q": 4,
+        "draw": 10
+      },
+      "material vs control": {
+        "p": 1,
+        "q": 18,
+        "draw": 5
+      },
+      "material vs guard": {
+        "p": 6,
+        "q": 8,
+        "draw": 10
+      },
+      "control vs control": {
+        "p": 12,
+        "q": 8,
+        "draw": 4
+      },
+      "control vs guard": {
+        "p": 5,
+        "q": 4,
+        "draw": 15
+      },
+      "guard vs guard": {
+        "p": 8,
+        "q": 10,
+        "draw": 6
+      }
+    },
+    "firstMoves": {
+      "P:27": 90,
+      "P:26": 90,
+      "S:21": 60
+    },
+    "avg": 36.91
+  }
+}

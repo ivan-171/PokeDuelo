@@ -1,69 +1,70 @@
 {
-  "assertions": 26423,
+  "assertions": 29442,
   "summary": {
     "0": {
-      "first": 35,
-      "second": 49,
-      "draw": 96,
-      "totalPly": 19033,
-      "max": 224,
+      "first": 36,
+      "second": 30,
+      "draw": 114,
+      "totalPly": 21014,
+      "max": 246,
       "end": {
-        "breakthrough": 80,
-        "quiet": 87,
-        "repetition": 2,
-        "stalemate": 7,
-        "mate": 4
+        "breakthrough": 64,
+        "quiet": 108,
+        "mate": 2,
+        "stalemate": 4,
+        "repetition": 2
       },
       "movesBy": {
-        "R": 2094,
-        "P": 6901,
-        "C": 2525,
-        "A": 2081,
-        "O": 3027,
-        "S": 2405
+        "R": 2301,
+        "P": 8174,
+        "C": 2612,
+        "A": 2155,
+        "O": 3410,
+        "S": 2362
       },
-      "avgPly": 105.7
+      "avgPly": 116.7
     },
     "1": {
-      "first": 94,
-      "second": 86,
+      "first": 75,
+      "second": 105,
       "draw": 0,
-      "totalPly": 3200,
-      "max": 31,
+      "totalPly": 3893,
+      "max": 41,
       "end": {
-        "breakthrough": 180
+        "breakthrough": 179,
+        "mate": 1
       },
       "movesBy": {
-        "P": 1780,
-        "S": 462,
-        "R": 229,
-        "A": 337,
-        "O": 301,
-        "C": 91
+        "P": 2183,
+        "S": 479,
+        "A": 403,
+        "R": 258,
+        "O": 374,
+        "C": 196
       },
-      "avgPly": 17.8
+      "avgPly": 21.6
     },
     "2": {
-      "first": 18,
+      "first": 12,
       "second": 22,
-      "draw": 20,
-      "totalPly": 2011,
-      "max": 96,
+      "draw": 26,
+      "totalPly": 2356,
+      "max": 103,
       "end": {
-        "mate": 17,
-        "repetition": 19,
-        "breakthrough": 23,
-        "quiet": 1
+        "repetition": 23,
+        "breakthrough": 13,
+        "mate": 21,
+        "quiet": 3
       },
       "movesBy": {
-        "P": 813,
-        "O": 376,
-        "S": 218,
-        "A": 187,
-        "R": 216,
-        "C": 201
+        "P": 942,
+        "A": 253,
+        "C": 203,
+        "O": 399,
+        "R": 266,
+        "S": 293
       },
-      "avgPly": 33.5
+      "avgPly": 39.3
     }
   }
 }

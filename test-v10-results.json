@@ -1,0 +1,69 @@
+{
+  "assertions": 26423,
+  "summary": {
+    "0": {
+      "first": 35,
+      "second": 49,
+      "draw": 96,
+      "totalPly": 19033,
+      "max": 224,
+      "end": {
+        "breakthrough": 80,
+        "quiet": 87,
+        "repetition": 2,
+        "stalemate": 7,
+        "mate": 4
+      },
+      "movesBy": {
+        "R": 2094,
+        "P": 6901,
+        "C": 2525,
+        "A": 2081,
+        "O": 3027,
+        "S": 2405
+      },
+      "avgPly": 105.7
+    },
+    "1": {
+      "first": 94,
+      "second": 86,
+      "draw": 0,
+      "totalPly": 3200,
+      "max": 31,
+      "end": {
+        "breakthrough": 180
+      },
+      "movesBy": {
+        "P": 1780,
+        "S": 462,
+        "R": 229,
+        "A": 337,
+        "O": 301,
+        "C": 91
+      },
+      "avgPly": 17.8
+    },
+    "2": {
+      "first": 18,
+      "second": 22,
+      "draw": 20,
+      "totalPly": 2011,
+      "max": 96,
+      "end": {
+        "mate": 17,
+        "repetition": 19,
+        "breakthrough": 23,
+        "quiet": 1
+      },
+      "movesBy": {
+        "P": 813,
+        "O": 376,
+        "S": 218,
+        "A": 187,
+        "R": 216,
+        "C": 201
+      },
+      "avgPly": 33.5
+    }
+  }
+}

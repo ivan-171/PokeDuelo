@@ -1,0 +1,94 @@
+{
+  "flank": {
+    "games": 240,
+    "first": 76,
+    "second": 92,
+    "draw": 72,
+    "totalPly": 9607,
+    "short": 9,
+    "ends": {
+      "mate": 98,
+      "draw": 72,
+      "goal": 70
+    },
+    "scores": {
+      "race": {
+        "win": 20,
+        "loss": 58,
+        "draw": 42
+      },
+      "material": {
+        "win": 48,
+        "loss": 42,
+        "draw": 30
+      },
+      "control": {
+        "win": 52,
+        "loss": 25,
+        "draw": 43
+      },
+      "guard": {
+        "win": 48,
+        "loss": 43,
+        "draw": 29
+      }
+    },
+    "pairs": {
+      "race vs race": {
+        "p": 6,
+        "q": 2,
+        "draw": 16
+      },
+      "race vs material": {
+        "p": 3,
+        "q": 17,
+        "draw": 4
+      },
+      "race vs control": {
+        "p": 2,
+        "q": 22,
+        "draw": 0
+      },
+      "race vs guard": {
+        "p": 7,
+        "q": 11,
+        "draw": 6
+      },
+      "material vs material": {
+        "p": 10,
+        "q": 12,
+        "draw": 2
+      },
+      "material vs control": {
+        "p": 5,
+        "q": 12,
+        "draw": 7
+      },
+      "material vs guard": {
+        "p": 4,
+        "q": 5,
+        "draw": 15
+      },
+      "control vs control": {
+        "p": 6,
+        "q": 4,
+        "draw": 14
+      },
+      "control vs guard": {
+        "p": 8,
+        "q": 8,
+        "draw": 8
+      },
+      "guard vs guard": {
+        "p": 0,
+        "q": 24,
+        "draw": 0
+      }
+    },
+    "firstMoves": {
+      "P:25": 180,
+      "S:21": 60
+    },
+    "avg": 40.03
+  }
+}

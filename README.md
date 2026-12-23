@@ -1,10 +1,10 @@
-# PokéDuelo · 1.0
+# PokéDuelo · 1.1
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
 ## Reglamento
 - Doce piezas, seis por equipo. Cada turno se mueve una pieza y se captura por sustitución. No se puede dejar al propio Pikachu en jaque.
-- **Victoria:** jaque mate o llevar tu Pikachu a la última fila rival sin quedar en jaque. Los bordes azul y rojo de la arena marcan las metas correspondientes. No se captura al líder directamente.
+- **Victoria:** jaque mate o llevar tu Pikachu a una de las dos casillas centrales de la última fila rival sin quedar en jaque. Las banderas azules y rojas identifican las metas. Las partidas iniciadas en V1.0 conservan su reglamento anterior hasta la revancha. No se captura al líder directamente.
 - Tablas: ahogado, tercera repetición de posición con el mismo jugador al turno, o 40 jugadas individuales consecutivas sin captura.
 - Sin poderes aleatorios, tipos elementales, promoción, combos, monetización ni ventajas permanentes. Los equipos están enfrentados por simetría rotacional (180°). Las revanchas alternan la iniciativa.
 
@@ -20,13 +20,13 @@ Ajedrez táctico de 6×6 para dos personas en el mismo móvil. Abre `index.html`
 ## Proceso y criterios
 Orquestación → diseño → motor → análisis de balance → interfaz → pruebas → revisión → publicación. Cada versión futura parte de una copia de la última estable y solo se publica tras validarla. No se añaden reglas por el mero hecho de añadir contenido.
 
-Primer prototipo: únicamente mate. 180 simulaciones aleatorias: 175 tablas; 180 greedy-material: 180 tablas; 60 minimax somero: 46 tablas. Esto señalaba un problema de cierre sin peones. Se incorporó el objetivo alternativo de llegar a la última fila. Resultado V1.0 (políticas adaptadas para valorar avance del líder, no comparación causal estricta):
+Primer prototipo: únicamente mate. 180 simulaciones aleatorias: 175 tablas; 180 greedy-material: 180 tablas; 60 minimax somero: 46 tablas. Esto señalaba un problema de cierre sin peones. Se incorporó el objetivo alternativo de llegar a la última fila. Resultado histórico V1.0 (políticas adaptadas para valorar avance del líder, no comparación causal estricta):
 
 - Aleatoria, 180 partidas: 35 victorias del primero, 49 del segundo y 96 tablas. Media 105,7 jugadas individuales.
 - Greedy, 180: 94 / 86 / 0. Media 17,8.
 - Minimax a dos medias jugadas, 60: 18 / 22 / 20. Media 33,5.
-- Las 420 partidas y las comprobaciones dirigidas prueban propiedades del motor; no prueban optimalidad ni equilibrio perfecto. El bot no predice el comportamiento humano. Ver `test-results.json` y `ui-results.json`.
-- Criterio siguiente: estudiar apertura y estrategias (defensa, carrera, intercambio, control central) con parejas de semillas, ambos colores e iniciativa alterna; estimar incertidumbre y revisar jugadas que terminan demasiado pronto. Ninguna regla se cambia por una sola métrica.
+- Las 420 partidas y las comprobaciones dirigidas prueban propiedades del motor; no prueban optimalidad ni equilibrio perfecto. El bot no predice el comportamiento humano. Ver `test-v10-results.json` para el histórico y `test-results.json` para la versión vigente.
+- V1.1: el análisis de 400 partidas por variante llevó a restringir la conquista a dos casillas centrales. Menos carreras rápidas y más jaques mate, con un pequeño aumento de tablas. Ver [auditoría de balance](BALANCE-v11.md). Se mantiene la alternancia de iniciativa; no hay prueba de equilibrio perfecto.
 
 ## Fuentes de diseño
 - Jesse Schell, [The Art of Game Design: A Book of Lenses, 3.ª ed.](https://www.routledge.com/The-Art-of-Game-Design-A-Book-of-Lenses-Third-Edition/Schell/p/book/9781315208435), cap. 14: equilibrio de mecánicas; aplicado con simetría, contraestrategias e iteración.
