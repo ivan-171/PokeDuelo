@@ -1,0 +1,36 @@
+[
+  {
+    "rule": "shrines",
+    "w": 393,
+    "terminal": {
+      "over": true,
+      "winner": "b",
+      "reason": "shrines",
+      "check": false
+    },
+    "plies": 13,
+    "oldScoresKept": true,
+    "newScore": {
+      "a": 0,
+      "b": 1
+    },
+    "saved": true
+  },
+  {
+    "rule": "siege",
+    "w": 320,
+    "terminal": {
+      "over": true,
+      "winner": "b",
+      "reason": "siege",
+      "check": false
+    },
+    "plies": 12,
+    "oldScoresKept": true,
+    "newScore": {
+      "a": 0,
+      "b": 1
+    },
+    "saved": true
+  }
+]

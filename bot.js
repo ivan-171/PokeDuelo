@@ -7,11 +7,11 @@ const levels={easy:{depth:1,nodes:300,ms:100},normal:{depth:2,nodes:2500,ms:300}
 const name={easy:'Fácil',normal:'Normal',hard:'Difícil'};
 const MATE=100000;
 function evaluate(s,player){let v=0;for(let i=0;i<36;i++){let p=s.b[i];if(!p)continue;let t=p[1],side=p[0],sgn=side===player?1:-1,[x,y]=D.xy(i),adv=side==='a'?5-y:y;
-if(t==='P'){let gate=s.rules==='wide'?0:Math.min(Math.abs(x-2),Math.abs(x-3));v+=sgn*(adv*36-gate*11);let potential=D.targets(s.b,i).length;v+=sgn*potential*2;}
+if(t==='P'){let gate=s.rules==='wide'?0:Math.min(Math.abs(x-2),Math.abs(x-3));v+=sgn*((s.rules==='wide'||s.rules==='narrow'||!s.rules)?adv*36-gate*11:0);let potential=D.targets(s.b,i).length;v+=sgn*potential*2;}
 else{v+=sgn*(values[t]+(5-Math.abs(x-2.5)-Math.abs(y-2.5))*7);let k=s.b.indexOf(side+'P');if(k>=0){let [kx,ky]=D.xy(k);if(Math.max(Math.abs(x-kx),Math.abs(y-ky))===1)v+=sgn*7;}}
-}return v}
-function outcome(s,ms){let lm=D.other(s.turn),k=s.b.indexOf(lm+'P');if(k>=0&&Math.floor(k/6)===(lm==='a'?0:5)&&(s.rules==='wide'||!s.rules||[2,3].includes(k%6))&&!D.check(s.b,lm))return lm;
-if(!ms.length)return D.check(s.b,s.turn)?lm:'draw';
+}if(s.rules==='siege')v+=(D.captures(s,player)-D.captures(s,D.other(player)))*80;if(s.rules==='shrines'){let a=D.shrineCount(s,player),b=D.shrineCount(s,D.other(player));v+=(a-b)*185;v+=((s.hold?.[player]||0)-(s.hold?.[D.other(player)]||0))*245;}return v}
+function outcome(s,ms){let win=D.objectiveWinner(s);if(win)return win.winner;
+if(!ms.length)return D.check(s.b,s.turn)?D.other(s.turn):'draw';
 if(s.quiet>=40||s.reps[D.key(s)]>=3)return 'draw';return null}
 function choose(s,difficulty='normal',options={}){
 let level=levels[difficulty]||levels.normal, seed=(options.seed??Math.floor(Math.random()*4294967296))>>>0;

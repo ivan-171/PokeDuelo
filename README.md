@@ -1,4 +1,4 @@
-# PokéDuelo · 1.2
+# PokéDuelo · 1.3
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -10,9 +10,20 @@ Pulsa **Nueva partida** o el botón **2P/IA** junto al título. Elige dos jugado
 - Difícil: búsqueda minimax con poda alfa-beta y profundización iterativa, hasta cuatro jugadas individuales; límite temporal para responder en móvil. 
 - Local y gratuito: la búsqueda corre en un Web Worker del navegador, sin APIs ni modelos remotos. En dispositivos lentos devuelve la mejor jugada de la profundidad completada; se cancela al abrir menús o reiniciar.
 
+## Modalidades
+En **Nueva partida** se elige primero la modalidad y después el rival (dos jugadores o IA Fácil/Normal/Difícil). El marcador y las reglas de la partida existente se conservan hasta que confirmas otra.
+
+| Modalidad | Objetivo, además del jaque mate |
+|---|---|
+| Conquista | Lleva a Pikachu a una de las dos metas centrales rivales sin quedar en jaque. |
+| Asedio | Captura tres Pokémon que no sean el líder. |
+| Santuarios | Llega a 6 puntos: los Pokémon que no sean Pikachu suman un punto por cada santuario ocupado al empezar tu turno y sin estar en jaque. El segundo en mover empieza con 2 puntos para compensar la iniciativa, de forma explícita. |
+
+Los movimientos de las seis piezas y reglas de jaque son los mismos. Cada modalidad tiene su propio marcador y cada dificultad contra IA tiene marcador separado. La guía tiene pestañas Objetivo y Pokémon, miniaturas de tablero y diagramas de movimiento. Consulta [QA y equilibrio V1.3](QA-v13.md).
+
 ## Reglamento
 - Doce piezas, seis por equipo. Cada turno se mueve una pieza y se captura por sustitución. No se puede dejar al propio Pikachu en jaque.
-- **Victoria:** jaque mate o llevar tu Pikachu a una de las dos casillas centrales de la última fila rival sin quedar en jaque. Las banderas azules y rojas identifican las metas. Las partidas iniciadas en V1.0 conservan su reglamento anterior hasta la revancha. No se captura al líder directamente.
+- **Victoria:** jaque mate o cumplir el objetivo de la modalidad elegida; en Conquista, llevar tu Pikachu a una de las dos casillas centrales de la última fila rival sin quedar en jaque. Las banderas azules y rojas identifican las metas. Las partidas iniciadas en V1.0 conservan su reglamento anterior hasta la revancha. No se captura al líder directamente.
 - Tablas: ahogado, tercera repetición de posición con el mismo jugador al turno, o 40 jugadas individuales consecutivas sin captura.
 - Sin poderes aleatorios, tipos elementales, promoción, combos, monetización ni ventajas permanentes. Los equipos están enfrentados por simetría rotacional (180°). Las revanchas alternan la iniciativa.
 
@@ -43,7 +54,7 @@ Primer prototipo: únicamente mate. 180 simulaciones aleatorias: 175 tablas; 180
 - Apple, [Designing for games](https://developer.apple.com/design/human-interface-guidelines/designing-for-games/): controles táctiles legibles, adaptación a pantallas y zonas seguras. Tablero sin menús superpuestos; acciones de al menos 44 px en pantallas móviles medidas.
 
 ## Pruebas del rival
-`bot-test.js` y `bot-tournament.js` verifican decisiones legales y dificultad creciente con varias aperturas. Los resultados son comparaciones entre bots, no una calificación de la fuerza frente a jugadores humanos. `bot-browser.cjs` prueba los tres niveles en cuatro tamaños de pantalla; `bot-full-game.cjs` comprueba una partida completa, cancelación de búsqueda, guardado de marcador, revancha y preservación de la partida anterior. El motor de reglas de 1.1 no cambia.
+`bot-test.js` y `bot-tournament.js` verifican decisiones legales y dificultad creciente con varias aperturas. Los resultados son comparaciones entre bots, no una calificación de la fuerza frente a jugadores humanos. `bot-browser.cjs` prueba los tres niveles en cuatro tamaños de pantalla; `bot-full-game.cjs` comprueba una partida completa, cancelación de búsqueda, guardado de marcador, revancha y preservación de la partida anterior. El reglamento de Conquista de 1.1 se conserva. Los resultados de la V1.2 describen la versión histórica; las nuevas pruebas están en QA-v13.md.
 
 ## Desarrollo
 `node test.js` ejecuta pruebas y simulaciones deterministas. `python build.py` requiere Pillow y compone el HTML autocontenido a partir del motor, UI, plantilla y sprites. Se incluyen sprites originales de Pokémon Blanco y Negro obtenidos de [PokéAPI/sprites](https://github.com/PokeAPI/sprites/tree/master/sprites/pokemon/versions/generation-v/black-white) (IDs 25, 95, 65, 78, 123, 94), sin alteración de sus dibujos, recortados por transparencia para ajustarlos a las fichas. Pokémon y los sprites son propiedad de sus titulares; proyecto de aficionado no oficial, no comercial. La publicación en Pages es públicamente accesible.

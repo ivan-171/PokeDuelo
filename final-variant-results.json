@@ -1,0 +1,30 @@
+{
+  "legacyGames": 120,
+  "legacyPlies": 13284,
+  "stats": {
+    "siege": {
+      "first": 11,
+      "second": 11,
+      "draw": 2,
+      "totalPly": 528,
+      "terminal": {
+        "siege": 21,
+        "repetition": 2,
+        "mate": 1
+      },
+      "legal": 480,
+      "short": 0
+    },
+    "shrines": {
+      "first": 11,
+      "second": 13,
+      "draw": 0,
+      "totalPly": 407,
+      "terminal": {
+        "shrines": 24
+      },
+      "legal": 359,
+      "short": 2
+    }
+  }
+}

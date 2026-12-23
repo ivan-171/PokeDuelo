@@ -1,0 +1,13 @@
+const D=require('./engine.js'),Old=require('./engine-1.2.js'),B=require('./bot.js'),assert=require('node:assert/strict');
+function fixture(p,turn='a',rules='narrow',hold={a:0,b:0}){let b=Array(36).fill(null);for(let [i,t] of p)b[i]=t;return{b,turn,rules,hold,quiet:0,ply:0,reps:{},last:null}}
+const eq=assert.deepEqual;let s=D.initial('a','shrines');eq(s.hold,{a:0,b:2});eq(D.initial('b','shrines').hold,{a:2,b:0});
+s=fixture([[32,'aP'],[30,'aO'],[31,'aR'],[33,'aC'],[34,'aA'],[35,'aS'],[3,'bP'],[24,'bC'],[7,'bO'],[11,'bR']],'a','siege');let n=D.play(s,30,24);eq(D.status(n).winner,'a');eq(D.status(n).reason,'siege');
+s=fixture([[26,'aP'],[14,'aS'],[20,'aC'],[3,'bP'],[0,'bO'],[5,'bR'],[4,'bA'],[13,'bS'],[23,'bC']],'a','shrines',{a:4,b:2});let q=D.play(s,14,15);eq(D.status(q).over,false);let z=D.play(q,0,6);eq(z.hold.a,6);eq(D.status(z).reason,'shrines');eq(D.status(z).winner,'a');eq(D.status(D.reflect(z)).winner,'b');
+// Pikachu on shrine not counted; score differs in repetition key.
+s=fixture([[20,'aP'],[15,'aO'],[0,'bP'],[1,'bC']],'a','shrines');eq(D.shrineCount(s,'a'),1);assert.notEqual(D.key(s),D.key({...s,hold:{a:1,b:0}}));
+let legacy=0,legal=0;let rng=seed=>()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296);
+for(let rule of ['wide','narrow'])for(let i=0;i<60;i++){let a=Old.initial(i%2?'a':'b',rule),b=D.initial(a.turn,rule),r=rng(3911+i*97);for(let t=0;t<220;t++){eq(D.status(b),Old.status(a));eq(D.moves(b),Old.moves(a));if(D.status(b).over)break;let ms=D.moves(b),m=ms[Math.floor(r()*ms.length)];a=Old.play(a,...m);b=D.play(b,...m);eq(D.key(b),Old.key(a));legacy++}}
+const stats={};for(let rule of ['siege','shrines']){let results={first:0,second:0,draw:0,totalPly:0,terminal:{},legal:0,short:0};for(let i=0;i<24;i++){let opener=i%2?'b':'a',s=D.initial(opener,rule),r=rng(65131+Math.floor(i/2)*17239);for(let j=0;j<(Math.floor(i/2)%3)*2;j++){let ms=D.moves(s);if(D.status(s).over)break;s=D.play(s,...ms[Math.floor(r()*ms.length)])}
+let levels=i<12?['normal','hard']:['easy','normal'],by={a:levels[Math.floor(i/2)%2],b:levels[1-Math.floor(i/2)%2]},max=200;for(let t=0;t<max&&!D.status(s).over;t++){let o=B.choose(s,by[s.turn],{seed:2217+i*5473+t*179,ms:10000});assert.ok(o.move&&D.legal(s,o.move[0]).includes(o.move[1]));s=D.play(s,...o.move);results.legal++}
+let end=D.status(s),reason=end.over?end.reason:'cap';results.terminal[reason]=(results.terminal[reason]||0)+1;if(end.winner===opener)results.first++;else if(end.winner)results.second++;else results.draw++;results.totalPly+=s.ply;if(s.ply<12)results.short++;}
+stats[rule]=results;console.log(rule,JSON.stringify(results));}require('fs').writeFileSync('final-variant-results.json',JSON.stringify({legacyGames:120,legacyPlies:legacy,stats},null,2))

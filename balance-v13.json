@@ -1,0 +1,451 @@
+{
+  "variants-discovery.json": {
+    "legacyGames": 120,
+    "legacyPlies": 13284,
+    "tests": 41057,
+    "modes": {
+      "siege": {
+        "first": 34,
+        "second": 35,
+        "draw": 11,
+        "totalPly": 2224,
+        "short": 7,
+        "terminal": {
+          "repetition": 10,
+          "siege": 69,
+          "quiet": 1
+        },
+        "legal": 1984,
+        "policies": {
+          "normal": {
+            "first": 18,
+            "second": 11,
+            "draw": 11
+          },
+          "easy": {
+            "first": 16,
+            "second": 24,
+            "draw": 0
+          }
+        },
+        "startChecks": 0,
+        "avg": 27.8
+      },
+      "siege4": {
+        "first": 26,
+        "second": 39,
+        "draw": 15,
+        "totalPly": 2888,
+        "short": 0,
+        "terminal": {
+          "repetition": 11,
+          "siege": 64,
+          "mate": 1,
+          "quiet": 4
+        },
+        "legal": 2648,
+        "policies": {
+          "normal": {
+            "first": 11,
+            "second": 14,
+            "draw": 15
+          },
+          "easy": {
+            "first": 15,
+            "second": 25,
+            "draw": 0
+          }
+        },
+        "startChecks": 0,
+        "avg": 36.1
+      },
+      "shrines": {
+        "first": 28,
+        "second": 20,
+        "draw": 32,
+        "totalPly": 3958,
+        "short": 4,
+        "terminal": {
+          "shrines": 47,
+          "repetition": 14,
+          "quiet": 18,
+          "mate": 1
+        },
+        "legal": 3718,
+        "policies": {
+          "normal": {
+            "first": 12,
+            "second": 9,
+            "draw": 19
+          },
+          "easy": {
+            "first": 16,
+            "second": 11,
+            "draw": 13
+          }
+        },
+        "startChecks": 0,
+        "avg": 49.48
+      },
+      "narrow": {
+        "first": 33,
+        "second": 36,
+        "draw": 11,
+        "totalPly": 3461,
+        "short": 0,
+        "terminal": {
+          "mate": 15,
+          "breakthrough": 54,
+          "quiet": 5,
+          "repetition": 6
+        },
+        "legal": 3221,
+        "policies": {
+          "normal": {
+            "first": 10,
+            "second": 20,
+            "draw": 10
+          },
+          "easy": {
+            "first": 23,
+            "second": 16,
+            "draw": 1
+          }
+        },
+        "startChecks": 0,
+        "avg": 43.26
+      }
+    }
+  },
+  "variants-hold-discovery.json": {
+    "legacyGames": 120,
+    "legacyPlies": 13284,
+    "tests": 40578,
+    "modes": {
+      "shrines": {
+        "first": 51,
+        "second": 28,
+        "draw": 1,
+        "totalPly": 1751,
+        "short": 1,
+        "terminal": {
+          "shrines": 79,
+          "repetition": 1
+        },
+        "legal": 1511,
+        "policies": {
+          "normal": {
+            "first": 26,
+            "second": 13,
+            "draw": 1
+          },
+          "easy": {
+            "first": 25,
+            "second": 15,
+            "draw": 0
+          }
+        },
+        "startChecks": 0,
+        "avg": 21.89
+      },
+      "shrines6": {
+        "first": 49,
+        "second": 25,
+        "draw": 6,
+        "totalPly": 2220,
+        "short": 1,
+        "terminal": {
+          "shrines": 74,
+          "repetition": 3,
+          "quiet": 3
+        },
+        "legal": 1980,
+        "policies": {
+          "normal": {
+            "first": 26,
+            "second": 12,
+            "draw": 2
+          },
+          "easy": {
+            "first": 23,
+            "second": 13,
+            "draw": 4
+          }
+        },
+        "startChecks": 0,
+        "avg": 27.75
+      }
+    }
+  },
+  "shrine-balance-20.json": {
+    "0": {
+      "first": 39,
+      "second": 38,
+      "draw": 3,
+      "totalPly": 1763,
+      "short": 2,
+      "terminal": {
+        "shrines": 77,
+        "repetition": 1,
+        "quiet": 2
+      },
+      "legal": 1523,
+      "policies": {
+        "normal": {
+          "first": 23,
+          "second": 16,
+          "draw": 1
+        },
+        "easy": {
+          "first": 16,
+          "second": 22,
+          "draw": 2
+        }
+      },
+      "avg": 22.04
+    },
+    "1": {
+      "first": 38,
+      "second": 41,
+      "draw": 1,
+      "totalPly": 1601,
+      "short": 4,
+      "terminal": {
+        "shrines": 79,
+        "quiet": 1
+      },
+      "legal": 1361,
+      "policies": {
+        "normal": {
+          "first": 23,
+          "second": 17,
+          "draw": 0
+        },
+        "easy": {
+          "first": 15,
+          "second": 24,
+          "draw": 1
+        }
+      },
+      "avg": 20.01
+    },
+    "2": {
+      "first": 34,
+      "second": 46,
+      "draw": 0,
+      "totalPly": 1378,
+      "short": 8,
+      "terminal": {
+        "shrines": 80
+      },
+      "legal": 1138,
+      "policies": {
+        "normal": {
+          "first": 19,
+          "second": 21,
+          "draw": 0
+        },
+        "easy": {
+          "first": 15,
+          "second": 25,
+          "draw": 0
+        }
+      },
+      "avg": 17.23
+    }
+  },
+  "shrine-balance-200.json": {
+    "0": {
+      "first": 95,
+      "second": 59,
+      "draw": 6,
+      "totalPly": 3606,
+      "short": 8,
+      "terminal": {
+        "shrines": 148,
+        "repetition": 3,
+        "mate": 6,
+        "quiet": 3
+      },
+      "legal": 3126,
+      "policies": {
+        "normal": {
+          "first": 54,
+          "second": 23,
+          "draw": 3
+        },
+        "easy": {
+          "first": 41,
+          "second": 36,
+          "draw": 3
+        }
+      },
+      "avg": 22.54
+    },
+    "1": {
+      "first": 88,
+      "second": 69,
+      "draw": 3,
+      "totalPly": 3468,
+      "short": 17,
+      "terminal": {
+        "shrines": 151,
+        "mate": 6,
+        "quiet": 3
+      },
+      "legal": 2988,
+      "policies": {
+        "normal": {
+          "first": 49,
+          "second": 31,
+          "draw": 0
+        },
+        "easy": {
+          "first": 39,
+          "second": 38,
+          "draw": 3
+        }
+      },
+      "avg": 21.68
+    }
+  },
+  "shrine-six-200.json": {
+    "1": {
+      "first": 85,
+      "second": 72,
+      "draw": 3,
+      "totalPly": 3973,
+      "short": 5,
+      "terminal": {
+        "shrines": 151,
+        "mate": 6,
+        "quiet": 3
+      },
+      "legal": 3493,
+      "policies": {
+        "normal": {
+          "first": 51,
+          "second": 29,
+          "draw": 0
+        },
+        "easy": {
+          "first": 34,
+          "second": 43,
+          "draw": 3
+        }
+      },
+      "avg": 24.83
+    }
+  },
+  "shrine-six-500.json": {
+    "1": {
+      "first": 95,
+      "second": 63,
+      "draw": 2,
+      "totalPly": 3991,
+      "short": 1,
+      "terminal": {
+        "shrines": 157,
+        "repetition": 2,
+        "mate": 1
+      },
+      "legal": 3511,
+      "policies": {
+        "normal": {
+          "first": 52,
+          "second": 26,
+          "draw": 2
+        },
+        "easy": {
+          "first": 43,
+          "second": 37,
+          "draw": 0
+        }
+      },
+      "avg": 24.94
+    },
+    "2": {
+      "first": 82,
+      "second": 77,
+      "draw": 1,
+      "totalPly": 3624,
+      "short": 7,
+      "terminal": {
+        "shrines": 158,
+        "repetition": 1,
+        "mate": 1
+      },
+      "legal": 3144,
+      "policies": {
+        "normal": {
+          "first": 44,
+          "second": 35,
+          "draw": 1
+        },
+        "easy": {
+          "first": 38,
+          "second": 42,
+          "draw": 0
+        }
+      },
+      "avg": 22.65
+    }
+  },
+  "siege-confirm.json": {
+    "first": 77,
+    "second": 58,
+    "draw": 25,
+    "totalPly": 4242,
+    "short": 6,
+    "terminal": {
+      "repetition": 20,
+      "siege": 132,
+      "mate": 3,
+      "quiet": 5
+    },
+    "legal": 3762,
+    "policies": {
+      "normal": {
+        "first": 34,
+        "second": 21,
+        "draw": 25
+      },
+      "easy": {
+        "first": 43,
+        "second": 37,
+        "draw": 0
+      }
+    },
+    "avg": 26.51
+  },
+  "final-variant-results.json": {
+    "legacyGames": 120,
+    "legacyPlies": 13284,
+    "stats": {
+      "siege": {
+        "first": 11,
+        "second": 11,
+        "draw": 2,
+        "totalPly": 528,
+        "terminal": {
+          "siege": 21,
+          "repetition": 2,
+          "mate": 1
+        },
+        "legal": 480,
+        "short": 0
+      },
+      "shrines": {
+        "first": 11,
+        "second": 13,
+        "draw": 0,
+        "totalPly": 407,
+        "terminal": {
+          "shrines": 24
+        },
+        "legal": 359,
+        "short": 2
+      }
+    }
+  }
+}
