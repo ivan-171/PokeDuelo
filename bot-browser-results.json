@@ -1,0 +1,110 @@
+[
+  {
+    "w": 393,
+    "h": 852,
+    "level": "easy",
+    "depth": 1,
+    "nodes": 17,
+    "workers": 1,
+    "passed": true
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "level": "normal",
+    "depth": 2,
+    "nodes": 70,
+    "workers": 2,
+    "passed": true
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "level": "hard",
+    "depth": 4,
+    "nodes": 2486,
+    "workers": 3,
+    "passed": true
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "level": "easy",
+    "depth": 1,
+    "nodes": 17,
+    "workers": 1,
+    "passed": true
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "level": "normal",
+    "depth": 2,
+    "nodes": 70,
+    "workers": 2,
+    "passed": true
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "level": "hard",
+    "depth": 4,
+    "nodes": 2486,
+    "workers": 3,
+    "passed": true
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "level": "easy",
+    "depth": 1,
+    "nodes": 17,
+    "workers": 1,
+    "passed": true
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "level": "normal",
+    "depth": 2,
+    "nodes": 70,
+    "workers": 2,
+    "passed": true
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "level": "hard",
+    "depth": 4,
+    "nodes": 2486,
+    "workers": 3,
+    "passed": true
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "level": "easy",
+    "depth": 1,
+    "nodes": 17,
+    "workers": 1,
+    "passed": true
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "level": "normal",
+    "depth": 2,
+    "nodes": 70,
+    "workers": 2,
+    "passed": true
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "level": "hard",
+    "depth": 4,
+    "nodes": 2486,
+    "workers": 3,
+    "passed": true
+  }
+]

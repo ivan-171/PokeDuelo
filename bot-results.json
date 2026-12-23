@@ -1,0 +1,178 @@
+{
+  "matches": {
+    "easy vs normal": {
+      "wins": {
+        "easy": 0,
+        "normal": 8
+      },
+      "draws": 0,
+      "ply": 220,
+      "depths": {
+        "easy:1": 108,
+        "normal:2": 104,
+        "normal:1": 8
+      },
+      "maxMs": 24
+    },
+    "normal vs hard": {
+      "wins": {
+        "normal": 0,
+        "hard": 8
+      },
+      "draws": 0,
+      "ply": 400,
+      "depths": {
+        "normal:2": 198,
+        "hard:4": 186,
+        "hard:3": 8,
+        "hard:1": 8
+      },
+      "maxMs": 382
+    },
+    "easy vs hard": {
+      "wins": {
+        "easy": 0,
+        "hard": 8
+      },
+      "draws": 0,
+      "ply": 222,
+      "depths": {
+        "easy:1": 109,
+        "hard:4": 102,
+        "hard:3": 3,
+        "hard:1": 8
+      },
+      "maxMs": 487
+    }
+  },
+  "fixtures": 9,
+  "search": {
+    "easy": [
+      {
+        "ms": 14,
+        "depth": 1,
+        "nodes": 17
+      },
+      {
+        "ms": 1,
+        "depth": 1,
+        "nodes": 19
+      },
+      {
+        "ms": 2,
+        "depth": 1,
+        "nodes": 18
+      },
+      {
+        "ms": 2,
+        "depth": 1,
+        "nodes": 17
+      },
+      {
+        "ms": 2,
+        "depth": 1,
+        "nodes": 17
+      },
+      {
+        "ms": 1,
+        "depth": 1,
+        "nodes": 13
+      },
+      {
+        "ms": 3,
+        "depth": 1,
+        "nodes": 22
+      },
+      {
+        "ms": 1,
+        "depth": 1,
+        "nodes": 14
+      }
+    ],
+    "normal": [
+      {
+        "ms": 8,
+        "depth": 2,
+        "nodes": 67
+      },
+      {
+        "ms": 11,
+        "depth": 2,
+        "nodes": 82
+      },
+      {
+        "ms": 5,
+        "depth": 2,
+        "nodes": 66
+      },
+      {
+        "ms": 5,
+        "depth": 2,
+        "nodes": 63
+      },
+      {
+        "ms": 6,
+        "depth": 2,
+        "nodes": 79
+      },
+      {
+        "ms": 5,
+        "depth": 2,
+        "nodes": 78
+      },
+      {
+        "ms": 5,
+        "depth": 2,
+        "nodes": 82
+      },
+      {
+        "ms": 4,
+        "depth": 2,
+        "nodes": 71
+      }
+    ],
+    "hard": [
+      {
+        "ms": 169,
+        "depth": 4,
+        "nodes": 3113
+      },
+      {
+        "ms": 224,
+        "depth": 4,
+        "nodes": 3741
+      },
+      {
+        "ms": 39,
+        "depth": 4,
+        "nodes": 758
+      },
+      {
+        "ms": 287,
+        "depth": 4,
+        "nodes": 3908
+      },
+      {
+        "ms": 145,
+        "depth": 4,
+        "nodes": 2084
+      },
+      {
+        "ms": 43,
+        "depth": 4,
+        "nodes": 858
+      },
+      {
+        "ms": 137,
+        "depth": 4,
+        "nodes": 2968
+      },
+      {
+        "ms": 106,
+        "depth": 4,
+        "nodes": 2041
+      }
+    ]
+  },
+  "legal": 866
+}

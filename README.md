@@ -1,6 +1,14 @@
-# PokéDuelo · 1.1
+# PokéDuelo · 1.2
 
-Ajedrez táctico de 6×6 para dos personas en el mismo móvil. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
+Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
+
+## Rival local
+Pulsa **Nueva partida** o el botón **2P/IA** junto al título. Elige dos jugadores o Fácil, Normal o Difícil. En modo IA controlas Azul y el rival Rojo. El marcador es independiente para cada dificultad y no afecta al modo para dos. La IA usa el mismo motor y no tiene reglas ni información adicionales.
+
+- Fácil: evalúa una jugada, añade variación y se equivoca.
+- Normal: busca hasta dos jugadas individuales, incluyendo la respuesta del rival.
+- Difícil: búsqueda minimax con poda alfa-beta y profundización iterativa, hasta cuatro jugadas individuales; límite temporal para responder en móvil. 
+- Local y gratuito: la búsqueda corre en un Web Worker del navegador, sin APIs ni modelos remotos. En dispositivos lentos devuelve la mejor jugada de la profundidad completada; se cancela al abrir menús o reiniciar.
 
 ## Reglamento
 - Doce piezas, seis por equipo. Cada turno se mueve una pieza y se captura por sustitución. No se puede dejar al propio Pikachu en jaque.
@@ -33,6 +41,9 @@ Primer prototipo: únicamente mate. 180 simulaciones aleatorias: 175 tablas; 180
 - Katie Salen y Eric Zimmerman, [Rules of Play](https://mitpress.mit.edu/9780262240451/rules-of-play/): juego significativo; aplicado mostrando las consecuencias y las opciones de cada jugada.
 - Riot Games, [Clarity in League](https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/): jerarquía visual y siluetas; aplicado con tablero central, sprites reconocibles, marcas de equipo redundantes, destinos y jaque diferenciados.
 - Apple, [Designing for games](https://developer.apple.com/design/human-interface-guidelines/designing-for-games/): controles táctiles legibles, adaptación a pantallas y zonas seguras. Tablero sin menús superpuestos; acciones de al menos 44 px en pantallas móviles medidas.
+
+## Pruebas del rival
+`bot-test.js` y `bot-tournament.js` verifican decisiones legales y dificultad creciente con varias aperturas. Los resultados son comparaciones entre bots, no una calificación de la fuerza frente a jugadores humanos. `bot-browser.cjs` prueba los tres niveles en cuatro tamaños de pantalla; `bot-full-game.cjs` comprueba una partida completa, cancelación de búsqueda, guardado de marcador, revancha y preservación de la partida anterior. El motor de reglas de 1.1 no cambia.
 
 ## Desarrollo
 `node test.js` ejecuta pruebas y simulaciones deterministas. `python build.py` requiere Pillow y compone el HTML autocontenido a partir del motor, UI, plantilla y sprites. Se incluyen sprites originales de Pokémon Blanco y Negro obtenidos de [PokéAPI/sprites](https://github.com/PokeAPI/sprites/tree/master/sprites/pokemon/versions/generation-v/black-white) (IDs 25, 95, 65, 78, 123, 94), sin alteración de sus dibujos, recortados por transparencia para ajustarlos a las fichas. Pokémon y los sprites son propiedad de sus titulares; proyecto de aficionado no oficial, no comercial. La publicación en Pages es públicamente accesible.

@@ -1,0 +1,91 @@
+{
+  "easy vs normal": {
+    "wins": {
+      "easy": 0,
+      "normal": 24
+    },
+    "draws": 0,
+    "depths": {
+      "normal:2": 314,
+      "easy:1": 326,
+      "normal:1": 24
+    },
+    "maxMs": 29,
+    "totalPly": 664,
+    "legal": 664,
+    "starts": [
+      "b|bSbAbCbPbR------------bO--------------------------------aC--aOaRaP--aAaS",
+      "a|bSbAbCbP--------------bO------bR----------aS--------aP------aOaR--aCaA--",
+      "b|--bAbP--bRbObS--bC------------------------------aO----aP--aA--aR--aC--aS",
+      "a|bS--bCbP----------------------bR--bObAaO--------------aP--aA--aR--aC--aS",
+      "b|bS--bCbPbRbO----bA------------------aR----------------------aO--aPaCaAaS",
+      "a|bSbAbC--bR------bP----------------bO------------------aR----aOaP--aCaAaS",
+      "b|bS----bPbRbO----bC----------------bA------------------aR----aO--aPaCaAaS",
+      "a|----bCbPbRbObS--------------------------aR--bA----------aP------aOaCaAaS",
+      "b|bSbA--bPbRbO--bC--------------------------------aO------------aRaPaCaAaS",
+      "a|bSbA--bP--bO----bC----------------bR--------------------aC--aOaR--aPaAaS",
+      "b|bS--bC--bRbO------bP--------------------aP----------------aSaOaRbAaCaA--",
+      "a|bSbAbCbPbRbO--------------------aC--------------aO------------aRaP--aAaS"
+    ]
+  },
+  "normal vs hard": {
+    "wins": {
+      "normal": 0,
+      "hard": 20
+    },
+    "draws": 4,
+    "depths": {
+      "hard:4": 471,
+      "normal:2": 501,
+      "hard:3": 20,
+      "hard:1": 20
+    },
+    "maxMs": 570,
+    "totalPly": 1012,
+    "legal": 1012,
+    "starts": [
+      "b|bSbAbCbPbR------------bO--------------------------------aC--aOaRaP--aAaS",
+      "a|bSbAbCbP--------------bO------bR----------aS--------aP------aOaR--aCaA--",
+      "b|--bAbP--bRbObS--bC------------------------------aO----aP--aA--aR--aC--aS",
+      "a|bS--bCbP----------------------bR--bObAaO--------------aP--aA--aR--aC--aS",
+      "b|bS--bCbPbRbO----bA------------------aR----------------------aO--aPaCaAaS",
+      "a|bSbAbC--bR------bP----------------bO------------------aR----aOaP--aCaAaS",
+      "b|bS----bPbRbO----bC----------------bA------------------aR----aO--aPaCaAaS",
+      "a|----bCbPbRbObS--------------------------aR--bA----------aP------aOaCaAaS",
+      "b|bSbA--bPbRbO--bC--------------------------------aO------------aRaPaCaAaS",
+      "a|bSbA--bP--bO----bC----------------bR--------------------aC--aOaR--aPaAaS",
+      "b|bS--bC--bRbO------bP--------------------aP----------------aSaOaRbAaCaA--",
+      "a|bSbAbCbPbRbO--------------------aC--------------aO------------aRaP--aAaS"
+    ]
+  },
+  "easy vs hard": {
+    "wins": {
+      "easy": 0,
+      "hard": 24
+    },
+    "draws": 0,
+    "depths": {
+      "hard:4": 280,
+      "easy:1": 309,
+      "hard:3": 17,
+      "hard:1": 24
+    },
+    "maxMs": 514,
+    "totalPly": 630,
+    "legal": 630,
+    "starts": [
+      "b|bSbAbCbPbR------------bO--------------------------------aC--aOaRaP--aAaS",
+      "a|bSbAbCbP--------------bO------bR----------aS--------aP------aOaR--aCaA--",
+      "b|--bAbP--bRbObS--bC------------------------------aO----aP--aA--aR--aC--aS",
+      "a|bS--bCbP----------------------bR--bObAaO--------------aP--aA--aR--aC--aS",
+      "b|bS--bCbPbRbO----bA------------------aR----------------------aO--aPaCaAaS",
+      "a|bSbAbC--bR------bP----------------bO------------------aR----aOaP--aCaAaS",
+      "b|bS----bPbRbO----bC----------------bA------------------aR----aO--aPaCaAaS",
+      "a|----bCbPbRbObS--------------------------aR--bA----------aP------aOaCaAaS",
+      "b|bSbA--bPbRbO--bC--------------------------------aO------------aRaPaCaAaS",
+      "a|bSbA--bP--bO----bC----------------bR--------------------aC--aOaR--aPaAaS",
+      "b|bS--bC--bRbO------bP--------------------aP----------------aSaOaRbAaCaA--",
+      "a|bSbAbCbPbRbO--------------------aC--------------aO------------aRaP--aAaS"
+    ]
+  }
+}

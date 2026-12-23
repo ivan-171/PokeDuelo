@@ -1,0 +1,12 @@
+const {chromium}=require('playwright');const D=require('./engine.js'),assert=require('node:assert/strict'),path=require('node:path');
+(async()=>{let b=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{})}),res=[];
+for(let [w,h] of [[393,852],[320,568],[844,390],[1280,900]]){
+let page=await b.newPage({viewport:{width:w,height:h},isMobile:w<1000,hasTouch:w<1000});let errors=[],workers=0;page.on('pageerror',e=>errors.push(e.message));page.on('worker',()=>workers++);let click=loc=>w<1000?loc.tap():loc.click();await page.goto('file://'+path.resolve('index.html')+'?qa=1');
+for(let l of ['easy','normal','hard']){await click(page.locator('#mode'));assert.equal(await page.locator('input[name=game-mode]').count(),4);await page.locator('input[value="'+l+'"]').check();await page.screenshot({path:'qa-mode-'+w+'-'+l+'.png'});await click(page.locator('#confirm-reset'));assert.equal(await page.evaluate(()=>__qa.config().difficulty),l);assert.equal(await page.evaluate(()=>__qa.config().mode),'bot');assert.equal(await page.locator('#mode').innerText(),'IA');
+let [i,j]=await page.evaluate(()=>__qa.legal()[0]);await click(page.locator('[data-i="'+i+'"]'));await click(page.locator('[data-i="'+j+'"]'));await page.waitForFunction(()=>__qa.state().ply===2,{timeout:6000});let s=await page.evaluate(()=>__qa.state());assert.equal(s.turn,'a');let state=D.initial();state=D.play(state,i,j);assert.ok(D.legal(state,s.last.i).includes(s.last.j));let info=await page.evaluate(()=>__qa.botInfo());assert.ok(info.move);assert.ok(info.depth>=1);
+await page.screenshot({path:'qa-bot-'+w+'-'+l+'.png'});
+// Restore current match with no extra bot move
+await page.reload();assert.equal(await page.evaluate(()=>__qa.state().ply),2);
+res.push({w,h,level:l,depth:info.depth,nodes:info.nodes,workers,passed:true});}
+await click(page.locator('#mode'));await page.locator('input[value="local"]').check();await click(page.locator('#confirm-reset'));assert.equal(await page.evaluate(()=>__qa.config().mode),'local');assert.equal(await page.evaluate(()=>__qa.state().ply),0);let q=await page.evaluate(()=>__qa.legal()[0]);await click(page.locator('[data-i="'+q[0]+'"]'));await click(page.locator('[data-i="'+q[1]+'"]'));await page.waitForTimeout(1200);assert.equal(await page.evaluate(()=>__qa.state().ply),1);assert.deepEqual(errors,[]);await page.close();}
+await b.close();console.log(JSON.stringify(res,null,2))})().catch(e=>{console.error(e);process.exit(1)});
