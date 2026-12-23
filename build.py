@@ -1,0 +1,14 @@
+from pathlib import Path
+from PIL import Image
+from io import BytesIO
+import base64,json
+p=Path(__file__).parent
+ids={'P':25,'O':95,'A':65,'R':78,'C':123,'S':94}
+sprites={}
+for k,id in ids.items():
+    src=json.loads((p/'sprite-source.json').read_text())
+    img=Image.open(BytesIO(base64.b64decode(src[str(id)]))).convert('RGBA')
+    img=img.crop(img.getbbox())
+    b=BytesIO();img.save(b,format='PNG');sprites[k]='data:image/png;base64,'+base64.b64encode(b.getvalue()).decode()
+s=(p/'shell.html').read_text().replace('/*ENGINE*/',(p/'engine.js').read_text()).replace('/*ASSETS*/','const Sprites='+json.dumps(sprites)+';').replace('/*UI*/',(p/'ui.js').read_text())
+(p/'index.html').write_text(s)
