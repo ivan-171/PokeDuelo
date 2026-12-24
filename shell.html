@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#141e2a"><title>PokéDuelo · 6×6</title>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#102b30"><title>PokéDuelo · 6×6</title>
 <style>
 :root{color-scheme:dark;--ink:#f2e7cb;--muted:#a9adad;--gold:#e5c074;--blue:#73cdf1;--red:#f0a08c;--navy:#15202c;--line:#45505b}
 *{box-sizing:border-box}body{margin:0;background:#141e2a;color:var(--ink);font:16px Georgia,serif;min-height:100dvh;background-image:repeating-linear-gradient(45deg,transparent 0 12px,#ffffff03 12px 13px),radial-gradient(ellipse at 50% 40%,#314450 0,#141e2a 64%);padding:env(safe-area-inset-top) max(10px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(10px,env(safe-area-inset-left))}
@@ -28,13 +28,15 @@ header{display:flex;align-items:center;justify-content:space-between;gap:8px;bor
 @media(min-height:691px) and (orientation:portrait){.training-layout .review-board-wrap{max-width:340px}}
 @media(max-height:690px) and (orientation:portrait){.training-paper .training-layout .review-board-wrap{max-width:220px}.daily-entry{min-height:48px;padding:5px 8px}.daily-entry strong{font-size:15px}.training-paper .training-layout .training-info .training-instruction{margin:2px 0 4px}}
 @media(orientation:landscape) and (max-height:550px){.training-paper:has(.training-layout){width:min(100%,760px);max-height:96dvh;padding:10px 12px}.training-paper:has(.training-layout) h2{font-size:21px;margin:0 0 4px}.training-paper .training-layout{grid-template-columns:min(60vh,280px) 1fr;align-items:start;gap:12px}.training-paper .training-layout .review-board-wrap{max-width:min(60vh,280px);margin:0}.training-paper .training-layout .training-info .training-instruction{font-size:13px;margin:3px 0 5px}.training-paper .training-actions{margin-top:2px}.training-paper:has(.training-layout) .training-actions button{min-height:44px}}
+
+/*ARENA_THEME*/
 </style></head><body>
-<main><header><div><div class="eyebrow" id="arena-title">CONQUISTA · LOCAL</div><div class="brand">Poké<i>Duelo</i></div></div><div class="toolbar"><button class="icon modekey" id="mode" aria-label="Cambiar modo de juego" title="Modo de juego">2P</button><button class="icon" id="flip" aria-label="Girar tablero" title="Girar tablero">↻</button><button class="icon" id="rules" aria-label="Ver reglas" title="Reglas">?</button></div></header>
+<main><header><div><div class="eyebrow" id="arena-title">CONQUISTA · LOCAL</div><div class="brand">Poké<i>Duelo</i><small>6×6</small></div></div><div class="toolbar"><button class="icon modekey" id="mode" aria-label="Cambiar modo de juego" title="Modo de juego">2P</button><button class="icon" id="flip" aria-label="Girar tablero" title="Girar tablero">↻</button><button class="icon" id="rules" aria-label="Ver reglas" title="Reglas">?</button></div></header>
 <div id="player-b" class="player b"></div>
 <div class="arena"><div class="coords top" id="ct"></div><div class="coords left" id="cl"></div><div id="board" class="board" role="group" aria-label="Tablero de seis por seis"></div><div class="coords bottom" id="cb"></div><div class="coords right" id="cr"></div></div>
 <div id="player-a" class="player a"></div>
 <div id="turn" class="turn" aria-live="polite"></div><div id="cup-strip" class="cup-strip" hidden aria-label="Progreso de la copa"></div><div class="inspector" id="inspector"></div>
-<footer class="foot"><button class="plain" id="reset">Nueva partida</button><button class="plain" id="archive">Historial</button><button class="plain" id="sound">Sonido: no</button><span class="version">6×6 · v1.7</span></footer></main>
+<footer class="foot"><button class="plain" id="reset">Nueva partida</button><button class="plain" id="archive">Historial</button><button class="plain" id="sound">Sonido: no</button><span class="version">6×6 · v1.8</span></footer></main>
 <div class="modal" hidden id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><section class="paper" id="paper"></section></div><div id="toast" class="toast" hidden role="status"></div>
 <script id="engine-source">/*ENGINE*/</script><script id="bot-source">/*BOT*/</script><script>/*CUP*/</script><script>/*REPLAY*/</script><script>/*TRAINING*/</script><script>/*ASSETS*/</script><script>/*UI*/</script>
 </body></html>

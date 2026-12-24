@@ -1,0 +1,56 @@
+[
+  {
+    "element": "body",
+    "foreground": "#f7f3df",
+    "background": "#102b30",
+    "contrast": 13.36
+  },
+  {
+    "element": "paper",
+    "foreground": "#e2eee6",
+    "background": "#19393f",
+    "contrast": 10.37
+  },
+  {
+    "element": "primary",
+    "foreground": "#183036",
+    "background": "#ffcf61",
+    "contrast": 9.47
+  },
+  {
+    "element": "selected",
+    "foreground": "#203b3d",
+    "background": "#e8dfb9",
+    "contrast": 8.94
+  },
+  {
+    "element": "secondary",
+    "foreground": "#e6ead1",
+    "background": "#22474a",
+    "contrast": 8.25
+  },
+  {
+    "element": "blue",
+    "foreground": "#8edbff",
+    "background": "#294b4d",
+    "contrast": 6.22
+  },
+  {
+    "element": "red",
+    "foreground": "#ffad98",
+    "background": "#294b4d",
+    "contrast": 5.29
+  },
+  {
+    "element": "muted",
+    "foreground": "#cedbd5",
+    "background": "#102e34",
+    "contrast": 10.06
+  },
+  {
+    "element": "header",
+    "foreground": "#ffdc81",
+    "background": "#19393f",
+    "contrast": 9.31
+  }
+]

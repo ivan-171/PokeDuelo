@@ -1,0 +1,16 @@
+# QA 1.8 — Identidad visual de consola táctica
+**Prioridad de Iván:** no parecer una web genérica de IA; menús, tipografía, colores y feedback antes que funciones nuevas.
+
+## Decisiones de diseño
+- Superficie única, fondo petróleo discreto y tablero central de marfil/verde. Fichas con sprites pixelados intactos y bases azul/coral, marcas A/R y corona gráfica. El origen de última jugada queda discontinuo, destino marcado y captura con borde discontinuo; no se depende únicamente de color.
+- Barlow Condensed Bold (SIL OFL 1.1, [fuente original](https://github.com/google/fonts/tree/main/ofl/barlowcondensed)) embebida en WOFF, sin dependencia de red; Arial para texto explicativo. Jerarquía de título, acción principal amarilla y botones secundarios consistentes. SVG propios para modo, escudos, trofeo, libro, archivo, sonido, cambio de tablero y rival; no emoji como controles.
+- En escritorio y horizontal, el tablero tiene espacio central y los datos del duelo a los lados. En 320×568 se reduce el tablero para mantener controles accesibles sin ocultarlos. Se corrigió la superposición del botón de reglas en horizontal y las dificultades están en una sola fila. Menús, reglas, academia, diario, revisión, historial y resultados comparten tema. Animación de apertura breve, desactivada con preferencia de movimiento reducido.
+- Guías revisadas: [Apple Designing for games](https://developer.apple.com/design/human-interface-guidelines/designing-for-games/), [Apple Menus](https://developer.apple.com/design/human-interface-guidelines/menus), [Xbox Accessibility Guideline 102](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/102). Aplicación: diseño para cada orientación, feedback claro, objetivo visible y contraste de texto/controles, redundancia de forma y equipo. No se afirma conformidad total de accesibilidad.
+
+## Pruebas
+- Motor, bot, Copa, revisión y datos de Academia/diario no se modifican. El motor conserva SHA256 a8afb1074b6dd2db5b8d58e31d2f03710180e8c1a0bfd15dd961547df1ec7fe3.
+- `visual-audit-v18.cjs`: antes/después en 320×568, 393×852, 844×390 y 1280×900. Tablero, selección de modo/rival, reglas, academia, diario, historial, posición intacta tras navegación. Capturas inspeccionadas; pruebas de contraste y controles en resultados JSON.
+- Pruebas de regresión adicionales documentadas en JSON. Emulación Chromium táctil, no iPhone físico.
+- Resultado: 8 recorridos antes/después, 30 combinaciones modalidad/rival, 48 retos originales, cuatro retos diarios con cambio de fecha, teclado, Copa completa (6 duelos, 118 jugadas) y revisión/archivo, migración de V1.0, feedback de captura/santuario. Pruebas de Copa y revisión V1.8 consultan texto fuente para no confundir mayúsculas puramente visuales con errores de contenido; las reglas y aserciones se mantienen.
+- Las seis acciones de cabecera/pie miden al menos 44×44 CSS px en los cuatro tamaños; cero desbordamientos horizontales. Tablero principal 242/335/290/510 px de lado. En 320×568 las casillas son de ~40 px, compromiso explícito para que toda la partida siga visible.
+- Nueve pares representativos de colores tienen contraste WCAG calculado entre 5,29:1 y 13,36:1. No equivale a certificar toda la interfaz.

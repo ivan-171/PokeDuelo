@@ -1,0 +1,346 @@
+[
+  {
+    "ver": 17,
+    "w": 320,
+    "h": 568,
+    "board": {
+      "w": 268,
+      "h": 268
+    },
+    "controls": [
+      {
+        "label": "Cambiar modo de juego: dos jugadores",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Girar tablero",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Ver reglas",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Nueva partida",
+        "w": 96,
+        "h": 44
+      },
+      {
+        "label": "Historial",
+        "w": 61,
+        "h": 44
+      },
+      {
+        "label": "Sonido: no",
+        "w": 72,
+        "h": 44
+      }
+    ],
+    "overflow": false,
+    "originalStatePreserved": true
+  },
+  {
+    "ver": 17,
+    "w": 393,
+    "h": 852,
+    "board": {
+      "w": 336,
+      "h": 336
+    },
+    "controls": [
+      {
+        "label": "Cambiar modo de juego: dos jugadores",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Girar tablero",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Ver reglas",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Nueva partida",
+        "w": 96,
+        "h": 44
+      },
+      {
+        "label": "Historial",
+        "w": 61,
+        "h": 44
+      },
+      {
+        "label": "Sonido: no",
+        "w": 72,
+        "h": 44
+      }
+    ],
+    "overflow": false,
+    "originalStatePreserved": true
+  },
+  {
+    "ver": 17,
+    "w": 844,
+    "h": 390,
+    "board": {
+      "w": 304,
+      "h": 304
+    },
+    "controls": [
+      {
+        "label": "Cambiar modo de juego: dos jugadores",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Girar tablero",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Ver reglas",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Nueva partida",
+        "w": 96,
+        "h": 44
+      },
+      {
+        "label": "Historial",
+        "w": 61,
+        "h": 44
+      },
+      {
+        "label": "Sonido: no",
+        "w": 72,
+        "h": 44
+      }
+    ],
+    "overflow": false,
+    "originalStatePreserved": true
+  },
+  {
+    "ver": 17,
+    "w": 1280,
+    "h": 900,
+    "board": {
+      "w": 483,
+      "h": 483
+    },
+    "controls": [
+      {
+        "label": "Cambiar modo de juego: dos jugadores",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Girar tablero",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Ver reglas",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Nueva partida",
+        "w": 96,
+        "h": 44
+      },
+      {
+        "label": "Historial",
+        "w": 61,
+        "h": 44
+      },
+      {
+        "label": "Sonido: no",
+        "w": 72,
+        "h": 44
+      }
+    ],
+    "overflow": false,
+    "originalStatePreserved": true
+  },
+  {
+    "ver": 18,
+    "w": 320,
+    "h": 568,
+    "board": {
+      "w": 242,
+      "h": 242
+    },
+    "controls": [
+      {
+        "label": "Cambiar modo de juego: dos jugadores",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Girar tablero",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Ver reglas",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Nueva partida",
+        "w": 114,
+        "h": 44
+      },
+      {
+        "label": "Historial",
+        "w": 88,
+        "h": 44
+      },
+      {
+        "label": "Sonido: no",
+        "w": 88,
+        "h": 44
+      }
+    ],
+    "overflow": false,
+    "originalStatePreserved": true
+  },
+  {
+    "ver": 18,
+    "w": 393,
+    "h": 852,
+    "board": {
+      "w": 335,
+      "h": 335
+    },
+    "controls": [
+      {
+        "label": "Cambiar modo de juego: dos jugadores",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Girar tablero",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Ver reglas",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Nueva partida",
+        "w": 143,
+        "h": 44
+      },
+      {
+        "label": "Historial",
+        "w": 110,
+        "h": 44
+      },
+      {
+        "label": "Sonido: no",
+        "w": 110,
+        "h": 44
+      }
+    ],
+    "overflow": false,
+    "originalStatePreserved": true
+  },
+  {
+    "ver": 18,
+    "w": 844,
+    "h": 390,
+    "board": {
+      "w": 290,
+      "h": 290
+    },
+    "controls": [
+      {
+        "label": "Cambiar modo de juego: dos jugadores",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Girar tablero",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Ver reglas",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Nueva partida",
+        "w": 237,
+        "h": 44
+      },
+      {
+        "label": "Historial",
+        "w": 117,
+        "h": 44
+      },
+      {
+        "label": "Sonido: no",
+        "w": 117,
+        "h": 44
+      }
+    ],
+    "overflow": false,
+    "originalStatePreserved": true
+  },
+  {
+    "ver": 18,
+    "w": 1280,
+    "h": 900,
+    "board": {
+      "w": 510,
+      "h": 510
+    },
+    "controls": [
+      {
+        "label": "Cambiar modo de juego: dos jugadores",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Girar tablero",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Ver reglas",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "label": "Nueva partida",
+        "w": 253,
+        "h": 44
+      },
+      {
+        "label": "Historial",
+        "w": 124,
+        "h": 44
+      },
+      {
+        "label": "Sonido: no",
+        "w": 124,
+        "h": 44
+      }
+    ],
+    "overflow": false,
+    "originalStatePreserved": true
+  }
+]
