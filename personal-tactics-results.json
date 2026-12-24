@@ -1,0 +1,50 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "rule": "narrow",
+    "positions": 150,
+    "worker": false,
+    "fallback": true,
+    "alternative": true,
+    "exactReplay": true,
+    "readonly": true,
+    "cancel": false
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "rule": "siege",
+    "positions": 31,
+    "worker": true,
+    "fallback": false,
+    "alternative": true,
+    "exactReplay": true,
+    "readonly": true,
+    "cancel": true
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "rule": "shrines",
+    "positions": 158,
+    "worker": true,
+    "fallback": false,
+    "alternative": true,
+    "exactReplay": true,
+    "readonly": true,
+    "cancel": false
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "rule": "wide",
+    "positions": 120,
+    "worker": true,
+    "fallback": false,
+    "alternative": true,
+    "exactReplay": true,
+    "readonly": true,
+    "cancel": false
+  }
+]

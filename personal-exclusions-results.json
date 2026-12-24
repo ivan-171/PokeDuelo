@@ -1,0 +1,27 @@
+[
+  {
+    "kind": "local",
+    "noBadge": true,
+    "outcome": "breakthrough"
+  },
+  {
+    "kind": "cup",
+    "noBadge": true,
+    "outcome": "breakthrough"
+  },
+  {
+    "kind": "loss",
+    "noBadge": true,
+    "outcome": "breakthrough"
+  },
+  {
+    "kind": "draw",
+    "noBadge": true,
+    "outcome": "quiet"
+  },
+  {
+    "kind": "repeat",
+    "noBadge": true,
+    "outcome": "breakthrough"
+  }
+]

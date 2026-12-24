@@ -1,0 +1,58 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "download": true,
+    "preview": true,
+    "cancel": true,
+    "invalidRejected": 3,
+    "restore": true,
+    "recovery": true,
+    "reload": true,
+    "writeFailure": false,
+    "cup": false,
+    "terminal": false
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "download": true,
+    "preview": true,
+    "cancel": true,
+    "invalidRejected": 3,
+    "restore": true,
+    "recovery": true,
+    "reload": true,
+    "writeFailure": true,
+    "cup": true,
+    "terminal": false
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "download": true,
+    "preview": true,
+    "cancel": true,
+    "invalidRejected": 3,
+    "restore": true,
+    "recovery": true,
+    "reload": true,
+    "writeFailure": false,
+    "cup": false,
+    "terminal": false
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "download": true,
+    "preview": true,
+    "cancel": true,
+    "invalidRejected": 3,
+    "restore": true,
+    "recovery": true,
+    "reload": true,
+    "writeFailure": false,
+    "cup": false,
+    "terminal": true
+  }
+]

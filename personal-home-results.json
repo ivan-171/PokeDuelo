@@ -1,0 +1,46 @@
+[
+  {
+    "w": 320,
+    "h": 568,
+    "firstEntry": true,
+    "returnDirect": true,
+    "homeNavigation": true,
+    "activeDuelPreserved": true,
+    "cupPreserved": true,
+    "touchControls": 8,
+    "allVisible": true
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "firstEntry": true,
+    "returnDirect": true,
+    "homeNavigation": true,
+    "activeDuelPreserved": true,
+    "cupPreserved": true,
+    "touchControls": 8,
+    "allVisible": true
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "firstEntry": true,
+    "returnDirect": true,
+    "homeNavigation": true,
+    "activeDuelPreserved": true,
+    "cupPreserved": true,
+    "touchControls": 8,
+    "allVisible": true
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "firstEntry": true,
+    "returnDirect": true,
+    "homeNavigation": true,
+    "activeDuelPreserved": true,
+    "cupPreserved": true,
+    "touchControls": 8,
+    "allVisible": true
+  }
+]

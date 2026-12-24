@@ -1,4 +1,4 @@
-# PokéDuelo · 2.9
+# PokéDuelo · 3.0
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -109,3 +109,6 @@ En el menú principal, **Medallas**, o Historial → Palmarés. Nueve insignias 
 
 ## Momentos clave 2.9
 Tras acabar una partida o ronda de Copa, abre **Revisar partida → Analizar jugadas**, también desde Historial. Se reconstruye el duelo exacto y el motor enumera movimientos legales para comprobar si había un cierre inmediato (mate, conquista o tercera captura; cualquier resultado se comprueba según las reglas vigentes). Señala los cierres ejecutados y los disponibles pero no jugados, además de si se podía evitar la derrota inmediata del final. Una defensa no garantiza ganar ni evitar una derrota posterior. En Santuarios los puntos se asignan al comenzar el turno correspondiente: no se confunde una victoria rival con la del jugador que mueve. Cada momento muestra la jugada real y permite distinguir la alternativa hipotética, con origen y destino, o saltar a la repetición antes de esa jugada. Los análisis se realizan solo sobre duelos completos, en un proceso local cancelable con alternativa por lotes; se informa de cuántas posiciones se comprobaron si el cálculo queda parcial. No hay porcentaje de precisión ni evaluación de todas las estrategias, y no modifica ninguna partida, Copa, marcador, insignia ni reserva.
+
+## Entrenamiento personal 3.0
+En **Momentos clave**, toca Practicar junto a un cierre no jugado o una defensa disponible. Juegas la posición real de ese momento, del lado Azul o Rojo que correspondía. No aparece la solución hasta solicitar Pista, que marca una pieza; puedes elegir cualquier movimiento legal. El ejercicio acepta **todas** las soluciones verificadas: un cierre inmediato o una defensa que evita que el rival gane en su siguiente respuesta/inicio de turno, incluso si hay más de una. Si eliges mal, explica qué ocurrió y en una defensa puede mostrar una respuesta rival de cierre auténtica. Repite sin penalización o vuelve al análisis y a la repetición original. No genera retos en momentos sin defensa posible, no da ayuda durante una partida viva, y no modifica la partida, la Copa, el historial, los marcadores, las insignias, el diario ni la reserva. Funciona sin conexión.

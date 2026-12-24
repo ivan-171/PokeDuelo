@@ -1,0 +1,25 @@
+{
+  "challenges": 49,
+  "legalAttempts": 831,
+  "correct": 83,
+  "wrong": 748,
+  "illegal": 98,
+  "multiple": 30,
+  "team": {
+    "a": 24,
+    "b": 25
+  },
+  "rule": {
+    "wide": 4,
+    "narrow": 7,
+    "siege": 35,
+    "shrines": 3
+  },
+  "kinds": {
+    "missed": 43,
+    "defense": 6
+  },
+  "counterexamples": 46,
+  "rejected": 50,
+  "shrineRivalWin": 17
+}
