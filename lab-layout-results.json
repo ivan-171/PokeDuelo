@@ -1,0 +1,38 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "allVisible": true,
+    "highContrast": true,
+    "keyboard": true,
+    "orientationFixed": true
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "allVisible": true,
+    "highContrast": true,
+    "keyboard": true,
+    "orientationFixed": true
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "allVisible": true,
+    "highContrast": true,
+    "keyboard": true,
+    "orientationFixed": true
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "allVisible": true,
+    "highContrast": true,
+    "keyboard": true,
+    "orientationFixed": true
+  },
+  {
+    "botPaused": true,
+    "resumed": true
+  }
+]
