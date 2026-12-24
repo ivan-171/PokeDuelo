@@ -1,0 +1,376 @@
+{
+  "samples": 74,
+  "min": 6.61,
+  "out": [
+    {
+      "selector": ".archive-kicker",
+      "txt": "REGISTRO DE ARENAS",
+      "ratio": 8.64
+    },
+    {
+      "selector": "#modal-title",
+      "txt": "Historial de duelos",
+      "ratio": 11.33
+    },
+    {
+      "selector": ".archive-rail span",
+      "txt": "4/12 duelos guardados",
+      "ratio": 10.08
+    },
+    {
+      "selector": ".medal-archive-link",
+      "txt": "9/9 medallas ›",
+      "ratio": 7.95
+    },
+    {
+      "selector": ".archive-copy strong",
+      "txt": "Conquista",
+      "ratio": 8.69
+    },
+    {
+      "selector": ".archive-copy strong",
+      "txt": "Conquista",
+      "ratio": 9.93
+    },
+    {
+      "selector": ".archive-copy strong",
+      "txt": "Asedio",
+      "ratio": 8.69
+    },
+    {
+      "selector": ".archive-copy strong",
+      "txt": "Santuarios",
+      "ratio": 9.93
+    },
+    {
+      "selector": ".archive-copy small",
+      "txt": "2 jugadores · 30 jugadas",
+      "ratio": 7.61
+    },
+    {
+      "selector": ".archive-copy small",
+      "txt": "IA Normal · 160 jugadas",
+      "ratio": 8.69
+    },
+    {
+      "selector": ".archive-copy small",
+      "txt": "2 jugadores · 31 jugadas",
+      "ratio": 7.61
+    },
+    {
+      "selector": ".archive-copy small",
+      "txt": "IA Normal · 66 jugadas",
+      "ratio": 8.69
+    },
+    {
+      "selector": ".archive-end",
+      "txt": "Llegada a la meta",
+      "ratio": 7.47
+    },
+    {
+      "selector": ".archive-end",
+      "txt": "40 jugadas sin captura",
+      "ratio": 8.53
+    },
+    {
+      "selector": ".archive-end",
+      "txt": "Tres capturas",
+      "ratio": 7.47
+    },
+    {
+      "selector": ".archive-end",
+      "txt": "Jaque mate",
+      "ratio": 8.53
+    },
+    {
+      "selector": ".archive-result",
+      "txt": "Rojo gana›",
+      "ratio": 6.61
+    },
+    {
+      "selector": ".archive-result",
+      "txt": "Tablas›",
+      "ratio": 8.51
+    },
+    {
+      "selector": ".archive-result",
+      "txt": "Azul gana›",
+      "ratio": 7.06
+    },
+    {
+      "selector": ".archive-result",
+      "txt": "VictoriaAzul›",
+      "ratio": 8.06
+    },
+    {
+      "selector": ".archive-result small",
+      "txt": "Azul",
+      "ratio": 8.06
+    },
+    {
+      "selector": "#archive-close",
+      "txt": "Volver al tablero",
+      "ratio": 9.47
+    },
+    {
+      "selector": ".archive-kicker",
+      "txt": "REGISTRO DE ARENAS",
+      "ratio": 8.64
+    },
+    {
+      "selector": "#modal-title",
+      "txt": "Revisión de partida",
+      "ratio": 11.33
+    },
+    {
+      "selector": ".review-heading span",
+      "txt": "Conquista",
+      "ratio": 8.82
+    },
+    {
+      "selector": ".review-heading span",
+      "txt": "Rojo gana",
+      "ratio": 8.82
+    },
+    {
+      "selector": "#review-position",
+      "txt": "Jugada 30 de 30",
+      "ratio": 10.11
+    },
+    {
+      "selector": ".review-unit small",
+      "txt": "Rojo",
+      "ratio": 8.34
+    },
+    {
+      "selector": ".review-description strong",
+      "txt": "Pikachu · E2 → E1",
+      "ratio": 8.34
+    },
+    {
+      "selector": ".review-description>span",
+      "txt": "Llegada a la meta",
+      "ratio": 11.34
+    },
+    {
+      "selector": ".review-objective",
+      "txt": "",
+      "ratio": 8.82
+    },
+    {
+      "selector": ".review-controls button:enabled small",
+      "txt": "Inicio",
+      "ratio": 8.39
+    },
+    {
+      "selector": ".review-controls button:enabled small",
+      "txt": "Anterior",
+      "ratio": 8.39
+    },
+    {
+      "selector": ".review-actions button",
+      "txt": "Analizar jugadas",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".review-actions button",
+      "txt": "Volver",
+      "ratio": 9.47
+    },
+    {
+      "selector": ".archive-kicker",
+      "txt": "REGISTRO DE ARENAS",
+      "ratio": 8.64
+    },
+    {
+      "selector": "#modal-title",
+      "txt": "Revisión de partida",
+      "ratio": 11.33
+    },
+    {
+      "selector": ".review-heading span",
+      "txt": "Conquista",
+      "ratio": 8.82
+    },
+    {
+      "selector": ".review-heading span",
+      "txt": "Tablas",
+      "ratio": 8.82
+    },
+    {
+      "selector": "#review-position",
+      "txt": "Jugada 160 de 160",
+      "ratio": 10.11
+    },
+    {
+      "selector": ".review-unit small",
+      "txt": "Rojo",
+      "ratio": 8.34
+    },
+    {
+      "selector": ".review-description strong",
+      "txt": "Pikachu · E5 → F5",
+      "ratio": 8.34
+    },
+    {
+      "selector": ".review-description>span",
+      "txt": "40 jugadas sin captura",
+      "ratio": 11.34
+    },
+    {
+      "selector": ".review-objective",
+      "txt": "",
+      "ratio": 8.82
+    },
+    {
+      "selector": ".review-controls button:enabled small",
+      "txt": "Inicio",
+      "ratio": 8.39
+    },
+    {
+      "selector": ".review-controls button:enabled small",
+      "txt": "Anterior",
+      "ratio": 8.39
+    },
+    {
+      "selector": ".review-actions button",
+      "txt": "Analizar jugadas",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".review-actions button",
+      "txt": "Volver",
+      "ratio": 9.47
+    },
+    {
+      "selector": ".archive-kicker",
+      "txt": "REGISTRO DE ARENAS",
+      "ratio": 8.64
+    },
+    {
+      "selector": "#modal-title",
+      "txt": "Revisión de partida",
+      "ratio": 11.33
+    },
+    {
+      "selector": ".review-heading span",
+      "txt": "Asedio",
+      "ratio": 8.82
+    },
+    {
+      "selector": ".review-heading span",
+      "txt": "Azul gana",
+      "ratio": 8.82
+    },
+    {
+      "selector": "#review-position",
+      "txt": "Jugada 31 de 31",
+      "ratio": 10.11
+    },
+    {
+      "selector": ".review-unit small",
+      "txt": "Azul",
+      "ratio": 8.91
+    },
+    {
+      "selector": ".review-description strong",
+      "txt": "Alakazam · B4 → D6",
+      "ratio": 8.91
+    },
+    {
+      "selector": ".review-description>span",
+      "txt": "Captura: Scyther · Tres c",
+      "ratio": 11.34
+    },
+    {
+      "selector": ".review-objective",
+      "txt": "Capturas: Azul 3/3 · Rojo",
+      "ratio": 9.99
+    },
+    {
+      "selector": ".review-controls button:enabled small",
+      "txt": "Inicio",
+      "ratio": 8.39
+    },
+    {
+      "selector": ".review-controls button:enabled small",
+      "txt": "Anterior",
+      "ratio": 8.39
+    },
+    {
+      "selector": ".review-actions button",
+      "txt": "Analizar jugadas",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".review-actions button",
+      "txt": "Volver",
+      "ratio": 9.47
+    },
+    {
+      "selector": ".archive-kicker",
+      "txt": "REGISTRO DE ARENAS",
+      "ratio": 8.64
+    },
+    {
+      "selector": "#modal-title",
+      "txt": "Revisión de partida",
+      "ratio": 11.33
+    },
+    {
+      "selector": ".review-heading span",
+      "txt": "Santuarios",
+      "ratio": 8.82
+    },
+    {
+      "selector": ".review-heading span",
+      "txt": "Victoria",
+      "ratio": 8.82
+    },
+    {
+      "selector": "#review-position",
+      "txt": "Jugada 66 de 66",
+      "ratio": 10.11
+    },
+    {
+      "selector": ".review-unit small",
+      "txt": "Azul",
+      "ratio": 8.91
+    },
+    {
+      "selector": ".review-description strong",
+      "txt": "Gengar · B6 → A6",
+      "ratio": 8.91
+    },
+    {
+      "selector": ".review-description>span",
+      "txt": "¡Jaque! · Jaque mate",
+      "ratio": 11.34
+    },
+    {
+      "selector": ".review-objective",
+      "txt": "Santuarios: Azul 4/6 · Ro",
+      "ratio": 9.99
+    },
+    {
+      "selector": ".review-controls button:enabled small",
+      "txt": "Inicio",
+      "ratio": 8.39
+    },
+    {
+      "selector": ".review-controls button:enabled small",
+      "txt": "Anterior",
+      "ratio": 8.39
+    },
+    {
+      "selector": ".review-actions button",
+      "txt": "Analizar jugadas",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".review-actions button",
+      "txt": "Volver",
+      "ratio": 9.47
+    }
+  ]
+}

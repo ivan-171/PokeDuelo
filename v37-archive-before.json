@@ -1,0 +1,42 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "records": 12,
+    "frames": 36,
+    "boardWidth": 163,
+    "boardClipped": 0,
+    "controlClipped": 0,
+    "readonly": true
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "records": 12,
+    "frames": 36,
+    "boardWidth": 301,
+    "boardClipped": 0,
+    "controlClipped": 0,
+    "readonly": true
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "records": 12,
+    "frames": 36,
+    "boardWidth": 193.296875,
+    "boardClipped": 36,
+    "controlClipped": 0,
+    "readonly": true
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "records": 12,
+    "frames": 36,
+    "boardWidth": 301,
+    "boardClipped": 0,
+    "controlClipped": 0,
+    "readonly": true
+  }
+]

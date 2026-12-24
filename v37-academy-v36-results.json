@@ -1,0 +1,70 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "academyControls": 16,
+    "academyScroll": 0,
+    "minimumControl": [
+      44,
+      44
+    ],
+    "dailyControls": 5,
+    "dailyScroll": 0,
+    "boardWidth": 235,
+    "puzzleDirect": true,
+    "actualPreview": true,
+    "progress": true,
+    "reloaded": true
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "academyControls": 16,
+    "academyScroll": 0,
+    "minimumControl": [
+      51.421875,
+      44
+    ],
+    "dailyControls": 5,
+    "dailyScroll": 0,
+    "boardWidth": 310,
+    "puzzleDirect": true,
+    "actualPreview": true,
+    "progress": true,
+    "reloaded": true
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "academyControls": 16,
+    "academyScroll": 0,
+    "minimumControl": [
+      44,
+      44
+    ],
+    "dailyControls": 5,
+    "dailyScroll": 0,
+    "boardWidth": 220.59375,
+    "puzzleDirect": true,
+    "actualPreview": true,
+    "progress": true,
+    "reloaded": true
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "academyControls": 16,
+    "academyScroll": 0,
+    "minimumControl": [
+      44,
+      44
+    ],
+    "dailyControls": 5,
+    "dailyScroll": 0,
+    "boardWidth": 301,
+    "puzzleDirect": true,
+    "actualPreview": true,
+    "progress": true,
+    "reloaded": true
+  }
+]

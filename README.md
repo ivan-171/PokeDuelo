@@ -1,4 +1,4 @@
-# PokéDuelo · 3.6
+# PokéDuelo · 3.7
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -47,7 +47,9 @@ En **Nueva partida** se elige primero la modalidad y después el rival (dos juga
 
 Los movimientos de las seis piezas y reglas de jaque son los mismos. Cada modalidad tiene su propio marcador y cada dificultad contra IA tiene marcador separado. La guía tiene pestañas Objetivo y Pokémon, miniaturas de tablero y diagramas de movimiento. Consulta [QA y equilibrio V1.3](QA-v13.md) y [auditoría de formaciones y Copa V1.4](QA-v14.md).
 
-## Historial y revisión
+## Historial y revisión · 3.7
+Registro visual con miniaturas auténticas de la posición final, ganador/resultado, modo, rival y causa final. La reproducción muestra el Pokémon que movió, su equipo y las consecuencias comprobadas junto a una consola de navegación con teclas Inicio/Fin y flechas. Al volver al archivo, conserva la fila que estabas consultando. El tablero de revisión gana espacio en móviles pequeños y deja de recortarse en horizontal. Consulta [QA V3.7](QA-v37.md).
+
 Tras terminar un duelo, pulsa **Revisar partida** para avanzar o retroceder por las jugadas, ver capturas, jaques, puntos de Santuarios y resultado. **Historial** conserva las últimas 12 partidas completas en el dispositivo, incluidas las rondas nuevas de Copa. La reproducción usa el motor original y no modifica posición, progreso ni marcador. Una partida completa ya guardada de una versión anterior se rescata si sus movimientos permiten reconstruirla; no se inventan los movimientos de rondas antiguas que ya no tenían historial.
 El tablero diferencia la casilla de origen (marca discontinua) y destino (marco dorado), señala capturas y suma de puntos. Consulta [QA V1.5](QA-v15.md).
 

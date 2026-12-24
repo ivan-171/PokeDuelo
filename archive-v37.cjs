@@ -1,0 +1,28 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict'),path=require('node:path'),D=require('./engine.js'),R=require('./replay.js'),F=require('./tactics-fixtures.json'),{fixture}=require('./backup-test.js');
+const keys=['wide-executed','no-events','narrow-executed','narrow-missed','siege-executed','siege-missed','siege-defense','shrine-other-turn','shrines-defense','shrines-executed','shrines-missed','wide-missed'];
+const entries=keys.map((k,i)=>({...F[k].entry,id:'g-archive-'+i,mode:i%2?'bot':'local',difficulty:['easy','normal','hard'][i%3],cupRound:i%4===0?i%6+1:null}));for(let e of entries)assert(R.validated(e));
+const names={mate:'Jaque mate',stalemate:'Ahogado',repetition:'Triple repetición',quiet:'40 jugadas sin captura',breakthrough:'Llegada a la meta',siege:'Tres capturas',shrines:'Seis puntos de santuario'};
+(async()=>{let b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH}),rows=[],baseline=process.argv[2]==='before';
+for(let [width,height] of [[320,568],[393,852],[844,390],[1280,900]]){
+ let p=await b.newPage({viewport:{width,height},isMobile:width<1000,hasTouch:width<1000}),err=[];p.on('pageerror',e=>err.push(e.message));const tap=sel=>width<1000?p.locator(sel).tap():p.locator(sel).click();
+ const geometry=()=>p.evaluate(()=>{let root=document.querySelector('#paper'),r=root.getBoundingClientRect(),scroll=root.querySelector('.review-layout,.archive-list'),sr=scroll?.getBoundingClientRect()||r,box=e=>{let b=e.getBoundingClientRect();return {x:b.x,y:b.y,w:b.width,h:b.height,right:b.right,bottom:b.bottom}};return {paper:box(root),body:box(scroll),scroll:scroll.scrollHeight-scroll.clientHeight,hscroll:scroll.scrollWidth-scroll.clientWidth,board:root.querySelector('#review-board')?box(root.querySelector('#review-board')):null,controls:[...root.querySelectorAll('button,input')].filter(e=>e.getBoundingClientRect().width>0).map(e=>({id:e.id||e.dataset.archive,...box(e),enabled:!e.disabled,inBody:scroll.contains(e)}))}});
+ await p.goto('file://'+path.resolve(baseline?'baseline-index.html':'index.html')+'?qa=1');
+ let q=fixture('narrow','a',false,'g-archive-active');q.archive=[];q.prefs={autoFlip:false,contrast:false,reduceMotion:false};await p.evaluate(q=>{localStorage.clear();localStorage.setItem('pokeduelo-v1',JSON.stringify(q))},q);await p.reload();await tap('#archive');assert.equal(await p.locator('.archive-empty').count(),1);await p.screenshot({path:(baseline?'before':'after')+'-archive-empty-'+width+'.png'});await tap('#archive-close');
+ q.archive=entries;await p.evaluate(q=>localStorage.setItem('pokeduelo-v1',JSON.stringify(q)),q);await p.reload();const saved=await p.evaluate(()=>__qa.config()),state=await p.evaluate(()=>__qa.state());await tap('#archive');assert.equal(await p.locator('[data-archive]').count(),12);let ag=await geometry();assert(ag.hscroll<=1);await p.screenshot({path:(baseline?'before':'after')+'-archive-full-'+width+'.png'});
+ let boardSizes=[],clipped=0,controlClip=0,allFrames=0;
+ for(let i=0;i<entries.length;i++){
+  const e=entries[i],frames=R.validated(e),row=p.locator('[data-archive="'+i+'"]');
+  if(!baseline){assert.equal(await row.locator('.archive-end').textContent(),names[e.reason]);assert(await row.evaluate((el,w)=>el.classList.contains('archive-'+w),e.winner||'draw'));const miniature=await row.locator('.archive-mini i').evaluateAll(nodes=>nodes.map(el=>el.querySelector('img')?.className||null));assert.deepEqual(miniature,frames.at(-1).b.map(x=>x?'mini-unit '+x[0]:null));}
+  await tap('[data-archive="'+i+'"]');assert.equal(await p.locator('#review-position').textContent(),'Jugada '+e.plies+' de '+e.plies);
+  for(let ix of [e.plies,0,Math.floor(e.plies/2)]){
+   if(ix===0)await tap('#review-first');else if(ix!==e.plies)await p.locator('#review-range').fill(String(ix));
+   let f=frames[ix],real=await p.locator('#review-board .cell').evaluateAll(a=>a.map(e=>e.getAttribute('aria-label')));assert.equal(real.length,36);for(let z=0;z<36;z++){let unit=f.b[z];assert(unit?real[z].includes(D.names[D.type(unit)])&&real[z].includes(unit[0]==='a'?'Azul':'Rojo'):real[z].includes('vacía'))}
+   let g=await geometry(),frameClip=g.board.y<g.body.y-1||g.board.bottom>g.body.bottom+1;clipped+=frameClip;boardSizes.push(g.board.w);const ctl=g.controls.filter(c=>c.id.startsWith('review-'));let overlap=ctl.some(c=>c.inBody&&(c.y<g.body.y-1||c.bottom>g.body.bottom+1));controlClip+=overlap;allFrames++;if(!baseline){assert(!frameClip,JSON.stringify({width,height,i,ix,g}));assert(!overlap,JSON.stringify({width,height,i,ix,g}));assert(ctl.every(c=>c.w>=43.9&&c.h>=43.9),JSON.stringify({width,height,i,ix,ctl}));assert(g.hscroll<=1);assert.equal(await p.locator('#review-range').getAttribute('aria-valuetext'),'Jugada '+ix+' de '+e.plies);if(f.last?.capture)assert.match(await p.locator('#review-detail').textContent(),new RegExp('Captura: '+D.names[D.type(f.last.capture)]));if(D.status(f).check)assert.match(await p.locator('#review-detail').textContent(),/Jaque/)}
+   if(i===5&&ix===e.plies)await p.screenshot({path:(baseline?'before':'after')+'-archive-review-'+width+'.png'});
+  }
+  await tap('#review-back');if(!baseline){await p.waitForFunction(i=>document.activeElement?.dataset.archive===String(i),i);}
+ }
+ assert.deepEqual(await p.evaluate(()=>__qa.config()),saved);await tap('#archive-close');assert.deepEqual(await p.evaluate(()=>__qa.state()),state);assert.deepEqual(err,[]);rows.push({width,height,records:entries.length,frames:allFrames,boardWidth:Math.min(...boardSizes),boardClipped:clipped,controlClipped:controlClip,readonly:true});await p.close();
+}
+await b.close();console.log(JSON.stringify(rows,null,2))
+})().catch(e=>{console.error(e);process.exit(1)});
