@@ -689,3 +689,51 @@ main>footer.foot #reset{background:#f5ca6f;border-left:4px solid #fff0a9;border-
 }
 .cell:focus-visible>.key-cursor,.lab-cell:focus-visible>.key-cursor{display:block}
 .board .cell:focus-visible:not(.danger):not(.selected),.training-board .cell:focus-visible:not(.danger):not(.selected),.lab-cell:focus-visible{outline:none}
+
+/* V4.2: five distinct ranks, rival speech strip. */
+.mode-paper .difficulty-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:3px}
+.mode-paper .difficulty-grid .mode-radio{grid-column:span 2}
+.mode-paper .difficulty-grid .mode-radio:nth-last-child(-n+2){grid-column:span 3}
+.mode-paper .difficulty-grid .mode-radio span{font-size:14px;min-height:44px;padding:4px 2px}
+.mode-paper .difficulty-grid label:has([value=expert]) span{border-bottom:2px solid #c4a6e6;color:#f5ddff}
+.mode-paper .difficulty-grid label:has([value=extreme]) span{border-bottom:2px solid #f28f77;color:#ffd2c6}
+.mode-paper .difficulty-grid label:has([value=expert]:checked) span,.mode-paper .difficulty-grid label:has([value=extreme]:checked) span{color:#182f35}
+.rival-taunt{display:flex;gap:9px;align-items:center;min-height:60px;background:#372d35;border-left:3px solid #ffa993;border-bottom:1px solid #a67572;padding:5px 8px;color:#ffe8c8}
+.rival-taunt .rival-portrait{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;background:#272537}
+.rival-taunt img{width:46px;height:46px;object-fit:contain;image-rendering:pixelated}
+.rival-taunt small{display:block;color:#fcb5a5;font:700 10px/1.1 Arial,sans-serif;letter-spacing:.5px}
+.rival-taunt strong{display:block;font:700 20px/1.05 var(--head);margin-top:4px;color:#ffe8c8}
+@media(orientation:landscape) and (max-height:550px),(min-width:1000px) and (min-height:650px){.end-body:not(.cup-end) .rival-taunt{grid-column:2;grid-row:4}.end-body.cup-end .rival-taunt{grid-column:1/-1;grid-row:5}}
+@media(max-width:355px){.rival-taunt strong{font-size:18px}.rival-taunt .rival-portrait{width:38px;height:38px;flex-basis:38px}.rival-taunt img{width:36px;height:36px}}
+@media(max-height:690px) and (orientation:portrait){
+ .mode-paper:has(.reserve-ticket){max-height:98dvh;padding:8px 10px}
+ .mode-paper .mode-body:has(.reserve-ticket) .variant-tabs button{min-height:44px}
+ .mode-paper .mode-body:has(.reserve-ticket) .reserve-ticket{min-height:48px;margin-bottom:0;padding:3px 5px}
+ .mode-paper .mode-body:has(.reserve-ticket) .room-hint{margin:0 0 1px}
+ .mode-paper .mode-body:has(.reserve-ticket) .opponent-title{margin:2px 0}
+ .mode-paper:has(.reserve-ticket) .mode-actions{margin-top:3px}
+}
+@media(orientation:landscape) and (max-height:550px){
+ .mode-paper .mode-body:has(.reserve-ticket) #mode-preview{grid-row:3/5}
+ .mode-paper .mode-body:has(.reserve-ticket) .opponent-title:has(+.mode-radio){grid-row:1}
+ .mode-paper .mode-body:has(.reserve-ticket) .mode-body>.mode-radio{grid-row:2}
+ .mode-paper .mode-body:has(.reserve-ticket)>.mode-radio{grid-row:2}
+ .mode-paper .mode-body:has(.reserve-ticket) .opponent-title:has(+.difficulty-grid){grid-row:3}
+ .mode-paper .mode-body:has(.reserve-ticket) .difficulty-grid{grid-row:4}
+ .mode-paper .mode-body:has(.reserve-ticket) .difficulty-note{grid-row:5}
+ .mode-paper .mode-body:has(.reserve-ticket) .reserve-ticket{grid-column:1;grid-row:5/7;align-self:start;margin:2px 0}
+ .mode-paper .mode-body:has(.reserve-ticket) .room-hint{grid-column:2;grid-row:6;margin:2px 0}
+}
+@media(orientation:landscape) and (max-height:550px){
+ .mode-paper:has(.reserve-ticket){max-height:98dvh;padding:8px 10px}
+ .mode-paper .mode-body:has(.reserve-ticket) .variant-tabs button{min-height:48px}
+ .mode-paper .mode-body:has(.reserve-ticket) #mode-preview{grid-template-columns:65px minmax(0,1fr);padding:3px 0;gap:6px}
+ .mode-paper .mode-body:has(.reserve-ticket) #mode-preview .mini-board,.mode-paper .mode-body:has(.reserve-ticket) #mode-preview .cup-trophy{width:52px;height:52px}
+ .mode-paper .mode-body:has(.reserve-ticket) .arena-brief>small,.mode-paper .mode-body:has(.reserve-ticket) .arena-eyebrow,.mode-paper .mode-body:has(.reserve-ticket) .arena-goal{display:none}
+ .mode-paper .mode-body:has(.reserve-ticket) .arena-brief h3{font-size:20px;margin:0 0 2px}
+ .mode-paper .mode-body:has(.reserve-ticket) .opponent-title{margin:2px 0}
+ .mode-paper .mode-body:has(.reserve-ticket) .difficulty-note{margin:2px 0;font-size:11px}
+ .mode-paper .mode-body:has(.reserve-ticket) .reserve-ticket{grid-template-columns:46px minmax(0,1fr) auto;min-height:50px;padding:3px 5px;margin:1px 0}
+ .mode-paper .mode-body:has(.reserve-ticket) .reserve-board{width:46px;height:46px}
+ .mode-paper .mode-body:has(.reserve-ticket) .room-hint{font-size:11px}
+}

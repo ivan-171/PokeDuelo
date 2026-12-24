@@ -2,7 +2,7 @@
 (function(root){
 'use strict';
 const D=typeof module!=='undefined'?require('./engine.js'):root.Duel;
-const RULES=['wide','narrow','siege','shrines'],SIDES=['a','b'],LEVELS=['easy','normal','hard'],MAX=12;
+const RULES=['wide','narrow','siege','shrines'],SIDES=['a','b'],LEVELS=['easy','normal','hard','expert','extreme'],MAX=12;
 function frames(entry,{requireComplete=true}={}){
 if(!entry||!RULES.includes(entry.rules)||!SIDES.includes(entry.opener)||!Array.isArray(entry.history)||entry.history.length>500)return null;
 let s=D.initial(entry.opener,entry.rules),out=[s];

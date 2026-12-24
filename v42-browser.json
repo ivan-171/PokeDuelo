@@ -1,0 +1,107 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "levels": [
+      {
+        "level": "expert",
+        "depth": 5,
+        "nodes": 46400
+      },
+      {
+        "level": "extreme",
+        "depth": 6,
+        "nodes": 90816
+      }
+    ],
+    "migration": true,
+    "tauntAtThirdLoss": true,
+    "reloadNoDoubleCount": true,
+    "backup": true,
+    "medals": true
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "levels": [
+      {
+        "level": "expert",
+        "depth": 5,
+        "nodes": 44928
+      },
+      {
+        "level": "extreme",
+        "depth": 6,
+        "nodes": 97792
+      }
+    ],
+    "migration": true,
+    "tauntAtThirdLoss": true,
+    "reloadNoDoubleCount": true,
+    "backup": true,
+    "medals": true
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "levels": [
+      {
+        "level": "expert",
+        "depth": 5,
+        "nodes": 44288
+      },
+      {
+        "level": "extreme",
+        "depth": 6,
+        "nodes": 96256
+      }
+    ],
+    "migration": true,
+    "tauntAtThirdLoss": true,
+    "reloadNoDoubleCount": true,
+    "backup": true,
+    "medals": true
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "levels": [
+      {
+        "level": "expert",
+        "depth": 5,
+        "nodes": 47616
+      },
+      {
+        "level": "extreme",
+        "depth": 6,
+        "nodes": 86976
+      }
+    ],
+    "migration": true,
+    "tauntAtThirdLoss": true,
+    "reloadNoDoubleCount": true,
+    "backup": true,
+    "medals": true
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "levels": [
+      {
+        "level": "expert",
+        "depth": 5,
+        "nodes": 45568
+      },
+      {
+        "level": "extreme",
+        "depth": 6,
+        "nodes": 90240
+      }
+    ],
+    "migration": true,
+    "tauntAtThirdLoss": true,
+    "reloadNoDoubleCount": true,
+    "backup": true,
+    "medals": true
+  }
+]

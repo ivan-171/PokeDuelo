@@ -1,0 +1,323 @@
+{
+  "scenes": 140,
+  "controls_checked": 945,
+  "boards_checked": 42,
+  "clipped": 0,
+  "suites": {
+    "release-smoke": {
+      "firstVisit": true,
+      "localMove": true,
+      "fullAiDuel": {
+        "plies": 23,
+        "over": true,
+        "winner": "a",
+        "reason": "breakthrough",
+        "check": false
+      },
+      "archive": true,
+      "medal": 1,
+      "analysis": true,
+      "reserveRestored": true,
+      "returnVisit": true,
+      "academy": true,
+      "daily": true
+    },
+    "room-cup": [
+      {
+        "r": 0,
+        "variant": "narrow",
+        "opener": "a",
+        "terminal": {
+          "over": true,
+          "winner": "a",
+          "reason": "breakthrough",
+          "check": false
+        },
+        "plies": 29,
+        "score": {
+          "a": 2,
+          "b": 0
+        }
+      },
+      {
+        "r": 1,
+        "variant": "narrow",
+        "opener": "b",
+        "terminal": {
+          "over": true,
+          "winner": "b",
+          "reason": "breakthrough",
+          "check": false
+        },
+        "plies": 27,
+        "score": {
+          "a": 2,
+          "b": 2
+        }
+      },
+      {
+        "r": 2,
+        "variant": "siege",
+        "opener": "a",
+        "terminal": {
+          "over": true,
+          "winner": "a",
+          "reason": "siege",
+          "check": false
+        },
+        "plies": 13,
+        "score": {
+          "a": 4,
+          "b": 2
+        }
+      },
+      {
+        "r": 3,
+        "variant": "siege",
+        "opener": "b",
+        "terminal": {
+          "over": true,
+          "winner": "b",
+          "reason": "siege",
+          "check": false
+        },
+        "plies": 11,
+        "score": {
+          "a": 4,
+          "b": 4
+        }
+      },
+      {
+        "r": 4,
+        "variant": "shrines",
+        "opener": "a",
+        "terminal": {
+          "over": true,
+          "winner": "a",
+          "reason": "mate",
+          "check": true
+        },
+        "plies": 25,
+        "score": {
+          "a": 6,
+          "b": 4
+        }
+      },
+      {
+        "r": 5,
+        "variant": "shrines",
+        "opener": "b",
+        "terminal": {
+          "over": true,
+          "winner": "a",
+          "reason": "shrines",
+          "check": false
+        },
+        "plies": 13,
+        "score": {
+          "a": 8,
+          "b": 4
+        }
+      },
+      {
+        "w": 320,
+        "h": 568,
+        "cupAI": true,
+        "passed": true
+      },
+      {
+        "w": 844,
+        "h": 390,
+        "cupAI": true,
+        "passed": true
+      },
+      {
+        "w": 1280,
+        "h": 900,
+        "cupAI": true,
+        "passed": true
+      }
+    ],
+    "room-backup-browser": [
+      {
+        "width": 320,
+        "height": 568,
+        "download": true,
+        "preview": true,
+        "cancel": true,
+        "invalidRejected": 3,
+        "restore": true,
+        "recovery": true,
+        "reload": true,
+        "writeFailure": false,
+        "cup": false,
+        "terminal": false
+      },
+      {
+        "width": 393,
+        "height": 852,
+        "download": true,
+        "preview": true,
+        "cancel": true,
+        "invalidRejected": 3,
+        "restore": true,
+        "recovery": true,
+        "reload": true,
+        "writeFailure": true,
+        "cup": true,
+        "terminal": false
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "download": true,
+        "preview": true,
+        "cancel": true,
+        "invalidRejected": 3,
+        "restore": true,
+        "recovery": true,
+        "reload": true,
+        "writeFailure": false,
+        "cup": false,
+        "terminal": false
+      },
+      {
+        "width": 1280,
+        "height": 900,
+        "download": true,
+        "preview": true,
+        "cancel": true,
+        "invalidRejected": 3,
+        "restore": true,
+        "recovery": true,
+        "reload": true,
+        "writeFailure": false,
+        "cup": false,
+        "terminal": true
+      }
+    ],
+    "keyboard-match-v41": {
+      "localKeyboardGame": {
+        "plies": 25,
+        "over": true,
+        "winner": "a",
+        "reason": "siege",
+        "check": false
+      },
+      "archivePreserved": true,
+      "reviewReadonly": true,
+      "resultEscapeRestoresCell": true,
+      "aiReplyAndFocus": true
+    },
+    "pwa-browser-v42": [
+      {
+        "width": 320,
+        "height": 568,
+        "manifest": true,
+        "offlineReload": true,
+        "localMove": true,
+        "offlineAI": true,
+        "offlineDaily": true,
+        "offlineIntro": true,
+        "backupOffline": true,
+        "savePreserved": true,
+        "otherCacheIntact": true
+      },
+      {
+        "width": 375,
+        "height": 667,
+        "manifest": true,
+        "offlineReload": true,
+        "localMove": true,
+        "offlineAI": true,
+        "offlineDaily": true,
+        "offlineIntro": true,
+        "backupOffline": true,
+        "savePreserved": true,
+        "otherCacheIntact": true
+      },
+      {
+        "width": 393,
+        "height": 852,
+        "manifest": true,
+        "offlineReload": true,
+        "localMove": true,
+        "offlineAI": true,
+        "offlineDaily": true,
+        "offlineIntro": true,
+        "backupOffline": true,
+        "savePreserved": true,
+        "otherCacheIntact": true
+      },
+      {
+        "updateNoForcedReload": true,
+        "offlineUpdated": true,
+        "errorFallback": true,
+        "savesPreserved": true,
+        "otherCacheIntact": true
+      },
+      {
+        "width": 430,
+        "height": 932,
+        "manifest": true,
+        "offlineReload": true,
+        "localMove": true,
+        "offlineAI": true,
+        "offlineDaily": true,
+        "offlineIntro": true,
+        "backupOffline": true,
+        "savePreserved": true,
+        "otherCacheIntact": true
+      },
+      {
+        "width": 667,
+        "height": 375,
+        "manifest": true,
+        "offlineReload": true,
+        "localMove": true,
+        "offlineAI": true,
+        "offlineDaily": true,
+        "offlineIntro": true,
+        "backupOffline": true,
+        "savePreserved": true,
+        "otherCacheIntact": true
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "manifest": true,
+        "offlineReload": true,
+        "localMove": true,
+        "offlineAI": true,
+        "offlineDaily": true,
+        "offlineIntro": true,
+        "backupOffline": true,
+        "savePreserved": true,
+        "otherCacheIntact": true
+      },
+      {
+        "width": 1280,
+        "height": 900,
+        "manifest": true,
+        "offlineReload": true,
+        "localMove": true,
+        "offlineAI": true,
+        "offlineDaily": true,
+        "offlineIntro": true,
+        "backupOffline": true,
+        "savePreserved": true,
+        "otherCacheIntact": true
+      },
+      {
+        "tacticsOffline": true,
+        "readonly": true
+      },
+      {
+        "freshOfflineNoFalseClaim": true
+      },
+      {
+        "fileStandalone": true
+      }
+    ]
+  }
+}

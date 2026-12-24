@@ -1,4 +1,4 @@
-# PokéDuelo · 4.1
+# PokéDuelo · 4.2
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -27,7 +27,7 @@ Desde el menú o la guía, completa cuatro pasos sobre posiciones legales: mover
 Cada modalidad tiene su propio tablero y marco: Conquista en esmalte verde, Asedio en piedra y bronce con inlay recto, Santuarios en piedra violeta y ornamento diagonal. Las vistas previas, duelos, Academia, reto diario y revisión usan la modalidad correcta; el color de Azul y Rojo y las marcas de equipo no cambian. Las metas de Conquista se muestran mediante sus coordenadas, sin barra que sugiera una distancia de victoria falsa. Asedio y Santuarios muestran el contador exacto y fichas de progreso (3 capturas / 6 puntos); la bandeja de capturas y victorias se distingue del objetivo. El resultado muestra el progreso real de ambos lados. Consulta [QA V2.0](QA-v20.md).
 
 ## Rival local
-Pulsa **Nueva partida** o el botón **2P/IA** junto al título. Elige dos jugadores o Fácil, Normal o Difícil. En modo IA controlas Azul y el rival Rojo. El marcador es independiente para cada dificultad y no afecta al modo para dos. La IA usa el mismo motor y no tiene reglas ni información adicionales.
+Pulsa **Nueva partida** o el botón **2P/IA** junto al título. Elige dos jugadores o Fácil, Normal, Difícil, Muy difícil o Extremo. En modo IA controlas Azul y el rival Rojo. El marcador es independiente para cada dificultad y no afecta al modo para dos. La IA usa el mismo motor y no tiene reglas ni información adicionales.
 
 - Fácil: evalúa una jugada, añade variación y se equivoca.
 - Normal: busca hasta dos jugadas individuales, incluyendo la respuesta del rival.
@@ -142,3 +142,6 @@ Revisión de 20 pantallas y estados en siete tamaños de ventana. Se corrigen re
 
 ## Controles de teclado · 4.1
 Tab entra en el tablero una vez; las flechas recorren sus casillas en el sentido visual (también con giro), y Enter/Espacio seleccionan o intentan la jugada con las mismas reglas que el toque. Cuatro esquinas blancas distinguen el foco de teclado de la selección, jaque y destinos. Los tableros de práctica usan la misma navegación; la repetición sigue siendo de consulta. No cambia ninguna regla ni guardado. Consulta [QA V4.1](QA-v41.md).
+
+## Dificultades de élite y rival teatral · 4.2
+Muy difícil (hasta 6 medias jugadas, 100.000 nodos y 2,4 s) y Extremo (hasta 8, 300.000 nodos y 4,8 s) buscan más a fondo con ordenación por historial y cortes. Los límites no garantizan llegar siempre a la profundidad máxima. Los cinco niveles son locales, sin servicios externos, usan exactamente las mismas reglas y tienen marcadores independientes por arena. Las nueve medallas clásicas se conservan. El rival lanza una de 30 provocaciones al alcanzar cada tercera derrota en la misma arena y dificultad (en Copa cuentan las derrotas de esa Copa); solo aparece en un resultado de derrota contra IA. Todos los datos previos siguen disponibles: los archivos de guardado 1/2 se migran a versión 3 con los marcadores nuevos a cero. Consulta [QA V4.2](QA-v42.md).

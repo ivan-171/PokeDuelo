@@ -1,0 +1,8 @@
+{
+  "migration1": true,
+  "migration2": true,
+  "roundTripNewLevels": true,
+  "oldMedalsUnchanged": true,
+  "tauntMilestones": 450,
+  "unique": 30
+}

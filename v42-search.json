@@ -1,0 +1,326 @@
+[
+  {
+    "rule": "narrow",
+    "ply": 0,
+    "levels": {
+      "hard": {
+        "depth": 4,
+        "nodes": 2845,
+        "ms": 247,
+        "move": [
+          32,
+          26
+        ],
+        "score": -12
+      },
+      "expert": {
+        "depth": 5,
+        "nodes": 34496,
+        "ms": 2402,
+        "move": [
+          35,
+          21
+        ],
+        "score": 45
+      },
+      "extreme": {
+        "depth": 6,
+        "nodes": 81728,
+        "ms": 4804,
+        "move": [
+          32,
+          26
+        ],
+        "score": -14
+      }
+    }
+  },
+  {
+    "rule": "narrow",
+    "ply": 5,
+    "levels": {
+      "hard": {
+        "depth": 4,
+        "nodes": 4403,
+        "ms": 245,
+        "move": [
+          4,
+          15
+        ],
+        "score": -22
+      },
+      "expert": {
+        "depth": 5,
+        "nodes": 40064,
+        "ms": 2402,
+        "move": [
+          1,
+          15
+        ],
+        "score": 28
+      },
+      "extreme": {
+        "depth": 6,
+        "nodes": 81856,
+        "ms": 4803,
+        "move": [
+          4,
+          15
+        ],
+        "score": -26
+      }
+    }
+  },
+  {
+    "rule": "narrow",
+    "ply": 10,
+    "levels": {
+      "hard": {
+        "depth": 4,
+        "nodes": 681,
+        "ms": 52,
+        "move": [
+          12,
+          6
+        ],
+        "score": -309
+      },
+      "expert": {
+        "depth": 6,
+        "nodes": 19503,
+        "ms": 1014,
+        "move": [
+          12,
+          6
+        ],
+        "score": -313
+      },
+      "extreme": {
+        "depth": 7,
+        "nodes": 93184,
+        "ms": 4801,
+        "move": [
+          12,
+          6
+        ],
+        "score": -289
+      }
+    }
+  },
+  {
+    "rule": "siege",
+    "ply": 0,
+    "levels": {
+      "hard": {
+        "depth": 4,
+        "nodes": 9275,
+        "ms": 476,
+        "move": [
+          35,
+          21
+        ],
+        "score": -2
+      },
+      "expert": {
+        "depth": 5,
+        "nodes": 41472,
+        "ms": 2401,
+        "move": [
+          35,
+          21
+        ],
+        "score": 30
+      },
+      "extreme": {
+        "depth": 6,
+        "nodes": 83968,
+        "ms": 4803,
+        "move": [
+          34,
+          20
+        ],
+        "score": -16
+      }
+    }
+  },
+  {
+    "rule": "siege",
+    "ply": 5,
+    "levels": {
+      "hard": {
+        "depth": 4,
+        "nodes": 3220,
+        "ms": 185,
+        "move": [
+          2,
+          9
+        ],
+        "score": -12
+      },
+      "expert": {
+        "depth": 5,
+        "nodes": 38784,
+        "ms": 2403,
+        "move": [
+          3,
+          9
+        ],
+        "score": 19
+      },
+      "extreme": {
+        "depth": 6,
+        "nodes": 80384,
+        "ms": 4801,
+        "move": [
+          2,
+          9
+        ],
+        "score": -17
+      }
+    }
+  },
+  {
+    "rule": "siege",
+    "ply": 10,
+    "levels": {
+      "hard": {
+        "depth": 4,
+        "nodes": 4120,
+        "ms": 263,
+        "move": [
+          31,
+          27
+        ],
+        "score": -5
+      },
+      "expert": {
+        "depth": 5,
+        "nodes": 40576,
+        "ms": 2401,
+        "move": [
+          31,
+          27
+        ],
+        "score": 35
+      },
+      "extreme": {
+        "depth": 6,
+        "nodes": 79360,
+        "ms": 4804,
+        "move": [
+          31,
+          27
+        ],
+        "score": -5
+      }
+    }
+  },
+  {
+    "rule": "shrines",
+    "ply": 0,
+    "levels": {
+      "hard": {
+        "depth": 4,
+        "nodes": 4512,
+        "ms": 265,
+        "move": [
+          34,
+          13
+        ],
+        "score": -298
+      },
+      "expert": {
+        "depth": 5,
+        "nodes": 41152,
+        "ms": 2401,
+        "move": [
+          34,
+          20
+        ],
+        "score": -261
+      },
+      "extreme": {
+        "depth": 6,
+        "nodes": 77888,
+        "ms": 4802,
+        "move": [
+          31,
+          20
+        ],
+        "score": -336
+      }
+    }
+  },
+  {
+    "rule": "shrines",
+    "ply": 5,
+    "levels": {
+      "hard": {
+        "depth": 4,
+        "nodes": 4699,
+        "ms": 333,
+        "move": [
+          0,
+          14
+        ],
+        "score": -519
+      },
+      "expert": {
+        "depth": 5,
+        "nodes": 32640,
+        "ms": 2402,
+        "move": [
+          4,
+          8
+        ],
+        "score": -104
+      },
+      "extreme": {
+        "depth": 5,
+        "nodes": 70528,
+        "ms": 4805,
+        "move": [
+          4,
+          8
+        ],
+        "score": -104
+      }
+    }
+  },
+  {
+    "rule": "shrines",
+    "ply": 10,
+    "levels": {
+      "hard": {
+        "depth": 4,
+        "nodes": 6152,
+        "ms": 333,
+        "move": [
+          31,
+          27
+        ],
+        "score": 244
+      },
+      "expert": {
+        "depth": 6,
+        "nodes": 32258,
+        "ms": 1877,
+        "move": [
+          31,
+          27
+        ],
+        "score": 308
+      },
+      "extreme": {
+        "depth": 6,
+        "nodes": 84416,
+        "ms": 4802,
+        "move": [
+          31,
+          27
+        ],
+        "score": 308
+      }
+    }
+  }
+]
