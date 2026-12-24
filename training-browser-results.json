@@ -1,0 +1,42 @@
+[
+  {
+    "w": 320,
+    "h": 568,
+    "solved": 12,
+    "wrongAttempts": 12,
+    "hints": 12,
+    "shrinesReplies": 3,
+    "unchangedCup": true,
+    "reload": true
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "solved": 12,
+    "wrongAttempts": 12,
+    "hints": 12,
+    "shrinesReplies": 3,
+    "unchangedCup": true,
+    "reload": true
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "solved": 12,
+    "wrongAttempts": 12,
+    "hints": 12,
+    "shrinesReplies": 3,
+    "unchangedCup": true,
+    "reload": true
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "solved": 12,
+    "wrongAttempts": 12,
+    "hints": 12,
+    "shrinesReplies": 3,
+    "unchangedCup": true,
+    "reload": true
+  }
+]

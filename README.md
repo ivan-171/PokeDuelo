@@ -1,4 +1,4 @@
-# PokéDuelo · 1.5
+# PokéDuelo · 1.6
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -26,6 +26,9 @@ Los movimientos de las seis piezas y reglas de jaque son los mismos. Cada modali
 ## Historial y revisión
 Tras terminar un duelo, pulsa **Revisar partida** para avanzar o retroceder por las jugadas, ver capturas, jaques, puntos de Santuarios y resultado. **Historial** conserva las últimas 12 partidas completas en el dispositivo, incluidas las rondas nuevas de Copa. La reproducción usa el motor original y no modifica posición, progreso ni marcador. Una partida completa ya guardada de una versión anterior se rescata si sus movimientos permiten reconstruirla; no se inventan los movimientos de rondas antiguas que ya no tenían historial.
 El tablero diferencia la casilla de origen (marca discontinua) y destino (marco dorado), señala capturas y suma de puntos. Consulta [QA V1.5](QA-v15.md).
+
+## Academia de duelo
+En **Nueva partida → Entrenar** o desde **? → Entrenar**, resuelve 12 posiciones de partidas simuladas por el motor: tres mates en una, tres conquistas, tres terceras capturas y tres finales de santuarios. En el último grupo, la solución gana al iniciar tu siguiente turno ante cualquier respuesta legal del rival; puedes ver una respuesta de ejemplo. Cada reto tiene una única jugada ganadora dentro del horizonte comprobado. Elige Azul, toca una pieza y su destino, vuelve a intentar sin coste o pide una pista. El progreso se guarda localmente, sin afectar a la partida, Copa, historial o marcador. Consulta [QA V1.6](QA-v16.md).
 
 ## Reglamento
 - Doce piezas, seis por equipo. Cada turno se mueve una pieza y se captura por sustitución. No se puede dejar al propio Pikachu en jaque.

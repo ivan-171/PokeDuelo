@@ -1,0 +1,8 @@
+# QA 1.6 — Academia de duelo
+- 12 posiciones alcanzadas por secuencias legales desde la formación inicial, generadas con semilla fija y juego simulado (mezcla de IA fácil y movimientos legales aleatorios). Se guardan los prefijos completos, no posiciones inventadas.
+- Tres retos por objetivo: mate en una, conquista, tercera captura (Asedio), y victoria en Santuarios tras la respuesta rival. Cada reto comienza con Azul y antes de terminar el duelo.
+- Enumeración independiente de 197 movimientos legales iniciales y 549 respuestas legales rivales en Santuarios; exactamente un movimiento ganador comprobado para cada reto, contando también cualquier alternativa que gane por otra condición dentro del mismo horizonte. No implica solución única a más jugadas. Las tres soluciones de Santuarios tienen respectivamente 1, 12 y 10 respuestas legales, todas ganadoras para Azul al empezar su turno.
+- Motor intacto SHA256 a8afb1074b6dd2db5b8d58e31d2f03710180e8c1a0bfd15dd961547df1ec7fe3; regresión de reproducción 3.066 comprobaciones en 32 partidas y 725 posiciones.
+- El entrenamiento utiliza el mismo generador legal, ofrece explicación específica, pista de origen sin penalización, repetición y ejemplo de respuesta rival. Solo registra identificadores de retos superados, normalizados y sin duplicados. No cambia marcador, historial, estado o ronda de Copa. La IA de un duelo vuelve a funcionar al abandonar entrenamiento.
+- Evidencia reproducible: `node training-test.js` y `node replay-test.js`; `training-browser.cjs` y `training-ai.cjs` con Playwright/Chromium. Resultados JSON adjuntos al repositorio. Emulación táctil 320×568, 393×852, 844×390 y escritorio 1280×900, no iPhone físico.
+- No se cambia el equilibrio ni se infiere balance humano de la IA.
