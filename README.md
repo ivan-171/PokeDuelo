@@ -1,4 +1,4 @@
-# PokéDuelo · 3.7
+# PokéDuelo · 3.8
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -102,7 +102,9 @@ Primer prototipo: únicamente mate. 180 simulaciones aleatorias: 175 tablas; 180
 ## Opciones 2.1
 Giro por turno opcional para dos jugadores locales: el equipo que juega queda abajo; la pulsación de giro manual desactiva el automático. No se aplica contra IA, y la revisión y academia conservan Azul abajo. Contraste de tablero reforzado, movimiento reducido (también se respeta el sistema), y sonido existente. Se conservan las preferencias y las partidas. Acceso desde el menú principal. 
 
-## Arenario de práctica 2.2
+## Guía visual y arenario · 3.8
+Guía del objetivo integrada en el marco de consola, con la condición real del duelo (incluida Conquista 1.0, Copa y arranque de Santuarios) y reglas comunes en líneas breves. Laboratorio con los seis sprites originales, rol, nombre, movimiento conciso, coordenadas y posición interactiva más grande. Primer duelo y Academia siguen accesibles desde Objetivo. Consulta [QA V3.8](QA-v38.md).
+
 Desde **Reglas → Pokémon**, toca cualquiera de los seis sprites. El tablero de demostración permite probar un movimiento real, primero libre y luego con obstáculos. Las marcas de destino y captura provienen del mismo motor que el duelo. El aspa señala un destino que era accesible en la posición libre pero en la nueva configuración no es legal. Comprueba especialmente los saltos de Rapidash y Gengar, el bloqueo de Onix y Alakazam y la imposibilidad de meter a Pikachu en jaque. Es un escenario de enseñanza aislado con dos líderes, no una partida ni un reto con premio; repetir o cerrar no altera guardados, resultados ni progreso.
 
 ## Cuaderno de partida 2.3

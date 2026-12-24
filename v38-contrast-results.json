@@ -1,0 +1,1481 @@
+{
+  "samples": 295,
+  "min": 6.76,
+  "out": [
+    {
+      "selector": "#modal-title",
+      "txt": "Guía del duelo",
+      "ratio": 11.33
+    },
+    {
+      "selector": ".rule-tabs button",
+      "txt": "Objetivo",
+      "ratio": 6.76
+    },
+    {
+      "selector": ".rule-tabs button",
+      "txt": "Pokémon",
+      "ratio": 7.98
+    },
+    {
+      "selector": ".guide-brief small",
+      "txt": "CONQUISTA",
+      "ratio": 8.14
+    },
+    {
+      "selector": ".guide-brief strong",
+      "txt": "Una de dos metas",
+      "ratio": 10.97
+    },
+    {
+      "selector": ".guide-brief p",
+      "txt": "Lleva a Pikachu a una de ",
+      "ratio": 10.86
+    },
+    {
+      "selector": ".guide-rules p",
+      "txt": "Jaque mate · También gana",
+      "ratio": 10.91
+    },
+    {
+      "selector": ".guide-rules p",
+      "txt": "Un turno, una jugada · Ca",
+      "ratio": 10.91
+    },
+    {
+      "selector": ".guide-rules p",
+      "txt": "Protege a Pikachu · No pu",
+      "ratio": 10.91
+    },
+    {
+      "selector": ".guide-rules p",
+      "txt": "Tablas · Ahogado, tercera",
+      "ratio": 10.91
+    },
+    {
+      "selector": ".guide-rules p",
+      "txt": "Revancha · Alterna quién ",
+      "ratio": 10.91
+    },
+    {
+      "selector": ".guide-rules b",
+      "txt": "Jaque mate",
+      "ratio": 10.1
+    },
+    {
+      "selector": ".guide-rules b",
+      "txt": "Un turno, una jugada",
+      "ratio": 10.1
+    },
+    {
+      "selector": ".guide-rules b",
+      "txt": "Protege a Pikachu",
+      "ratio": 10.1
+    },
+    {
+      "selector": ".guide-rules b",
+      "txt": "Tablas",
+      "ratio": 10.1
+    },
+    {
+      "selector": ".guide-rules b",
+      "txt": "Revancha",
+      "ratio": 10.1
+    },
+    {
+      "selector": ".guide-learn button",
+      "txt": "Primer duelo · aprender j",
+      "ratio": 7.95
+    },
+    {
+      "selector": ".guide-learn button",
+      "txt": "Entrenar · 12 retos",
+      "ratio": 8.25
+    },
+    {
+      "selector": "#rule-close",
+      "txt": "Volver al tablero",
+      "ratio": 9.47
+    },
+    {
+      "selector": "#lab-role",
+      "txt": "Líder",
+      "ratio": 9.05
+    },
+    {
+      "selector": "#lab-name",
+      "txt": "Pikachu",
+      "ratio": 10.1
+    },
+    {
+      "selector": "#lab-count",
+      "txt": "8 movimientos",
+      "ratio": 10.81
+    },
+    {
+      "selector": "#lab-desc",
+      "txt": "Una casilla en cualquier ",
+      "ratio": 11.17
+    },
+    {
+      "selector": "#lab-feedback",
+      "txt": "Toca un destino marcado. ",
+      "ratio": 10.9
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Mover",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Capturar",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "× No legal",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Libre",
+      "ratio": 7.8
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Obstáculos",
+      "ratio": 8.64
+    },
+    {
+      "selector": "#lab-reset",
+      "txt": "",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "6",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "5",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "4",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "3",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "2",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "1",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "A",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "B",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "C",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "D",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "E",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "F",
+      "ratio": 8.81
+    },
+    {
+      "selector": "#lab-role",
+      "txt": "Líder",
+      "ratio": 9.05
+    },
+    {
+      "selector": "#lab-name",
+      "txt": "Pikachu",
+      "ratio": 10.1
+    },
+    {
+      "selector": "#lab-count",
+      "txt": "4 movimientos",
+      "ratio": 10.81
+    },
+    {
+      "selector": "#lab-desc",
+      "txt": "Una casilla en cualquier ",
+      "ratio": 11.17
+    },
+    {
+      "selector": "#lab-feedback",
+      "txt": "Scyther amenaza casillas:",
+      "ratio": 10.9
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Mover",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Capturar",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "× No legal",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Libre",
+      "ratio": 8.64
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Obstáculos",
+      "ratio": 7.8
+    },
+    {
+      "selector": "#lab-reset",
+      "txt": "",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "6",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "5",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "4",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "3",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "2",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "1",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "A",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "B",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "C",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "D",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "E",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "F",
+      "ratio": 8.81
+    },
+    {
+      "selector": "#lab-role",
+      "txt": "Control de líneas",
+      "ratio": 9.05
+    },
+    {
+      "selector": "#lab-name",
+      "txt": "Onix",
+      "ratio": 10.1
+    },
+    {
+      "selector": "#lab-count",
+      "txt": "8 movimientos",
+      "ratio": 10.81
+    },
+    {
+      "selector": "#lab-desc",
+      "txt": "Hasta 2 casillas rectas. ",
+      "ratio": 11.17
+    },
+    {
+      "selector": "#lab-feedback",
+      "txt": "Toca un destino marcado. ",
+      "ratio": 10.9
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Mover",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Capturar",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "× No legal",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Libre",
+      "ratio": 7.8
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Obstáculos",
+      "ratio": 8.64
+    },
+    {
+      "selector": "#lab-reset",
+      "txt": "",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "6",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "5",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "4",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "3",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "2",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "1",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "A",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "B",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "C",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "D",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "E",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "F",
+      "ratio": 8.81
+    },
+    {
+      "selector": "#lab-role",
+      "txt": "Control de líneas",
+      "ratio": 9.05
+    },
+    {
+      "selector": "#lab-name",
+      "txt": "Onix",
+      "ratio": 10.1
+    },
+    {
+      "selector": "#lab-count",
+      "txt": "6 movimientos",
+      "ratio": 10.81
+    },
+    {
+      "selector": "#lab-desc",
+      "txt": "Hasta 2 casillas rectas. ",
+      "ratio": 11.17
+    },
+    {
+      "selector": "#lab-feedback",
+      "txt": "Alakazam le corta el cami",
+      "ratio": 10.9
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Mover",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Capturar",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "× No legal",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Libre",
+      "ratio": 8.64
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Obstáculos",
+      "ratio": 7.8
+    },
+    {
+      "selector": "#lab-reset",
+      "txt": "",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "6",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "5",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "4",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "3",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "2",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "1",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "A",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "B",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "C",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "D",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "E",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "F",
+      "ratio": 8.81
+    },
+    {
+      "selector": "#lab-role",
+      "txt": "Ataque a distancia",
+      "ratio": 9.05
+    },
+    {
+      "selector": "#lab-name",
+      "txt": "Alakazam",
+      "ratio": 10.1
+    },
+    {
+      "selector": "#lab-count",
+      "txt": "8 movimientos",
+      "ratio": 10.81
+    },
+    {
+      "selector": "#lab-desc",
+      "txt": "Hasta 3 en diagonal. No s",
+      "ratio": 11.17
+    },
+    {
+      "selector": "#lab-feedback",
+      "txt": "Toca un destino marcado. ",
+      "ratio": 10.9
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Mover",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Capturar",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "× No legal",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Libre",
+      "ratio": 7.8
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Obstáculos",
+      "ratio": 8.64
+    },
+    {
+      "selector": "#lab-reset",
+      "txt": "",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "6",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "5",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "4",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "3",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "2",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "1",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "A",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "B",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "C",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "D",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "E",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "F",
+      "ratio": 8.81
+    },
+    {
+      "selector": "#lab-role",
+      "txt": "Ataque a distancia",
+      "ratio": 9.05
+    },
+    {
+      "selector": "#lab-name",
+      "txt": "Alakazam",
+      "ratio": 10.1
+    },
+    {
+      "selector": "#lab-count",
+      "txt": "6 movimientos",
+      "ratio": 10.81
+    },
+    {
+      "selector": "#lab-desc",
+      "txt": "Hasta 3 en diagonal. No s",
+      "ratio": 11.17
+    },
+    {
+      "selector": "#lab-feedback",
+      "txt": "Onix bloquea su diagonal.",
+      "ratio": 10.9
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Mover",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Capturar",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "× No legal",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Libre",
+      "ratio": 8.64
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Obstáculos",
+      "ratio": 7.8
+    },
+    {
+      "selector": "#lab-reset",
+      "txt": "",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "6",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "5",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "4",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "3",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "2",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "1",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "A",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "B",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "C",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "D",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "E",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "F",
+      "ratio": 8.81
+    },
+    {
+      "selector": "#lab-role",
+      "txt": "Salto en L",
+      "ratio": 9.05
+    },
+    {
+      "selector": "#lab-name",
+      "txt": "Rapidash",
+      "ratio": 10.1
+    },
+    {
+      "selector": "#lab-count",
+      "txt": "8 movimientos",
+      "ratio": 10.81
+    },
+    {
+      "selector": "#lab-desc",
+      "txt": "Salta en L: 2 casillas y ",
+      "ratio": 11.17
+    },
+    {
+      "selector": "#lab-feedback",
+      "txt": "Toca un destino marcado. ",
+      "ratio": 10.9
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Mover",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Capturar",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "× No legal",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Libre",
+      "ratio": 7.8
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Obstáculos",
+      "ratio": 8.64
+    },
+    {
+      "selector": "#lab-reset",
+      "txt": "",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "6",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "5",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "4",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "3",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "2",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "1",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "A",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "B",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "C",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "D",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "E",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "F",
+      "ratio": 8.81
+    },
+    {
+      "selector": "#lab-role",
+      "txt": "Salto en L",
+      "ratio": 9.05
+    },
+    {
+      "selector": "#lab-name",
+      "txt": "Rapidash",
+      "ratio": 10.1
+    },
+    {
+      "selector": "#lab-count",
+      "txt": "8 movimientos",
+      "ratio": 10.81
+    },
+    {
+      "selector": "#lab-desc",
+      "txt": "Salta en L: 2 casillas y ",
+      "ratio": 11.17
+    },
+    {
+      "selector": "#lab-feedback",
+      "txt": "Salta sobre sus aliados; ",
+      "ratio": 10.9
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Mover",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Capturar",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "× No legal",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Libre",
+      "ratio": 8.64
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Obstáculos",
+      "ratio": 7.8
+    },
+    {
+      "selector": "#lab-reset",
+      "txt": "",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "6",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "5",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "4",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "3",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "2",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "1",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "A",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "B",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "C",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "D",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "E",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "F",
+      "ratio": 8.81
+    },
+    {
+      "selector": "#lab-role",
+      "txt": "Escolta",
+      "ratio": 9.05
+    },
+    {
+      "selector": "#lab-name",
+      "txt": "Scyther",
+      "ratio": 10.1
+    },
+    {
+      "selector": "#lab-count",
+      "txt": "6 movimientos",
+      "ratio": 10.81
+    },
+    {
+      "selector": "#lab-desc",
+      "txt": "1 casilla vertical o diag",
+      "ratio": 11.17
+    },
+    {
+      "selector": "#lab-feedback",
+      "txt": "Toca un destino marcado. ",
+      "ratio": 10.9
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Mover",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Capturar",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "× No legal",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Libre",
+      "ratio": 7.8
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Obstáculos",
+      "ratio": 8.64
+    },
+    {
+      "selector": "#lab-reset",
+      "txt": "",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "6",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "5",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "4",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "3",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "2",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "1",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "A",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "B",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "C",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "D",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "E",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "F",
+      "ratio": 8.81
+    },
+    {
+      "selector": "#lab-role",
+      "txt": "Escolta",
+      "ratio": 9.05
+    },
+    {
+      "selector": "#lab-name",
+      "txt": "Scyther",
+      "ratio": 10.1
+    },
+    {
+      "selector": "#lab-count",
+      "txt": "5 movimientos",
+      "ratio": 10.81
+    },
+    {
+      "selector": "#lab-desc",
+      "txt": "1 casilla vertical o diag",
+      "ratio": 11.17
+    },
+    {
+      "selector": "#lab-feedback",
+      "txt": "Onix ocupa una casilla: n",
+      "ratio": 10.9
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Mover",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Capturar",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "× No legal",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Libre",
+      "ratio": 8.64
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Obstáculos",
+      "ratio": 7.8
+    },
+    {
+      "selector": "#lab-reset",
+      "txt": "",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "6",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "5",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "4",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "3",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "2",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "1",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "A",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "B",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "C",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "D",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "E",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "F",
+      "ratio": 8.81
+    },
+    {
+      "selector": "#lab-role",
+      "txt": "Infiltración",
+      "ratio": 9.05
+    },
+    {
+      "selector": "#lab-name",
+      "txt": "Gengar",
+      "ratio": 10.1
+    },
+    {
+      "selector": "#lab-count",
+      "txt": "7 movimientos",
+      "ratio": 10.81
+    },
+    {
+      "selector": "#lab-desc",
+      "txt": "1 recta o salto de 2 en d",
+      "ratio": 11.17
+    },
+    {
+      "selector": "#lab-feedback",
+      "txt": "Toca un destino marcado. ",
+      "ratio": 10.9
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Mover",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Capturar",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "× No legal",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Libre",
+      "ratio": 7.8
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Obstáculos",
+      "ratio": 8.64
+    },
+    {
+      "selector": "#lab-reset",
+      "txt": "",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "6",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "5",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "4",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "3",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "2",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "1",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "A",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "B",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "C",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "D",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "E",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "F",
+      "ratio": 8.81
+    },
+    {
+      "selector": "#lab-role",
+      "txt": "Infiltración",
+      "ratio": 9.05
+    },
+    {
+      "selector": "#lab-name",
+      "txt": "Gengar",
+      "ratio": 10.1
+    },
+    {
+      "selector": "#lab-count",
+      "txt": "7 movimientos",
+      "ratio": 10.81
+    },
+    {
+      "selector": "#lab-desc",
+      "txt": "1 recta o salto de 2 en d",
+      "ratio": 11.17
+    },
+    {
+      "selector": "#lab-feedback",
+      "txt": "Atraviesa a Onix y puede ",
+      "ratio": 10.9
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Mover",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "Capturar",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-key span",
+      "txt": "× No legal",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Libre",
+      "ratio": 8.64
+    },
+    {
+      "selector": ".lab-switch button",
+      "txt": "Obstáculos",
+      "ratio": 7.8
+    },
+    {
+      "selector": "#lab-reset",
+      "txt": "",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "6",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "5",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "4",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "3",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "2",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-ranks span",
+      "txt": "1",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "A",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "B",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "C",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "D",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "E",
+      "ratio": 8.81
+    },
+    {
+      "selector": ".lab-files span",
+      "txt": "F",
+      "ratio": 8.81
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "states": [
+      {
+        "rule": "wide",
+        "cup": false,
+        "scroll": 0,
+        "controls": 5
+      },
+      {
+        "rule": "narrow",
+        "cup": false,
+        "scroll": 0,
+        "controls": 5
+      },
+      {
+        "rule": "siege",
+        "cup": false,
+        "scroll": 0,
+        "controls": 5
+      },
+      {
+        "rule": "shrines",
+        "cup": false,
+        "scroll": 0,
+        "controls": 5
+      },
+      {
+        "rule": "narrow",
+        "cup": true,
+        "scroll": 0,
+        "controls": 5
+      }
+    ],
+    "labCases": [
+      {
+        "t": "P",
+        "block": false,
+        "board": 177,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "P",
+        "block": true,
+        "board": 177,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "O",
+        "block": false,
+        "board": 177,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "O",
+        "block": true,
+        "board": 177,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "A",
+        "block": false,
+        "board": 177,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "A",
+        "block": true,
+        "board": 177,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "R",
+        "block": false,
+        "board": 177,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "R",
+        "block": true,
+        "board": 177,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "C",
+        "block": false,
+        "board": 177,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "C",
+        "block": true,
+        "board": 177,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "S",
+        "block": false,
+        "board": 177,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "S",
+        "block": true,
+        "board": 177,
+        "clip": false,
+        "scroll": 0
+      }
+    ],
+    "readonly": true
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "states": [
+      {
+        "rule": "wide",
+        "cup": false,
+        "scroll": 0,
+        "controls": 5
+      },
+      {
+        "rule": "narrow",
+        "cup": false,
+        "scroll": 0,
+        "controls": 5
+      },
+      {
+        "rule": "siege",
+        "cup": false,
+        "scroll": 0,
+        "controls": 5
+      },
+      {
+        "rule": "shrines",
+        "cup": false,
+        "scroll": 0,
+        "controls": 5
+      },
+      {
+        "rule": "narrow",
+        "cup": true,
+        "scroll": 0,
+        "controls": 5
+      }
+    ],
+    "labCases": [
+      {
+        "t": "P",
+        "block": false,
+        "board": 259,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "P",
+        "block": true,
+        "board": 259,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "O",
+        "block": false,
+        "board": 259,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "O",
+        "block": true,
+        "board": 259,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "A",
+        "block": false,
+        "board": 259,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "A",
+        "block": true,
+        "board": 259,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "R",
+        "block": false,
+        "board": 259,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "R",
+        "block": true,
+        "board": 259,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "C",
+        "block": false,
+        "board": 259,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "C",
+        "block": true,
+        "board": 259,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "S",
+        "block": false,
+        "board": 259,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "S",
+        "block": true,
+        "board": 259,
+        "clip": false,
+        "scroll": 0
+      }
+    ],
+    "readonly": true
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "states": [
+      {
+        "rule": "wide",
+        "cup": false,
+        "scroll": 0,
+        "controls": 5
+      },
+      {
+        "rule": "narrow",
+        "cup": false,
+        "scroll": 0,
+        "controls": 5
+      },
+      {
+        "rule": "siege",
+        "cup": false,
+        "scroll": 0,
+        "controls": 5
+      },
+      {
+        "rule": "shrines",
+        "cup": false,
+        "scroll": 0,
+        "controls": 5
+      },
+      {
+        "rule": "narrow",
+        "cup": true,
+        "scroll": 0,
+        "controls": 5
+      }
+    ],
+    "labCases": [
+      {
+        "t": "P",
+        "block": false,
+        "board": 193,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "P",
+        "block": true,
+        "board": 193,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "O",
+        "block": false,
+        "board": 193,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "O",
+        "block": true,
+        "board": 193,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "A",
+        "block": false,
+        "board": 193,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "A",
+        "block": true,
+        "board": 193,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "R",
+        "block": false,
+        "board": 193,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "R",
+        "block": true,
+        "board": 193,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "C",
+        "block": false,
+        "board": 193,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "C",
+        "block": true,
+        "board": 193,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "S",
+        "block": false,
+        "board": 193,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "S",
+        "block": true,
+        "board": 193,
+        "clip": false,
+        "scroll": 0
+      }
+    ],
+    "readonly": true
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "states": [
+      {
+        "rule": "wide",
+        "cup": false,
+        "scroll": 0,
+        "controls": 5
+      },
+      {
+        "rule": "narrow",
+        "cup": false,
+        "scroll": 0,
+        "controls": 5
+      },
+      {
+        "rule": "siege",
+        "cup": false,
+        "scroll": 0,
+        "controls": 5
+      },
+      {
+        "rule": "shrines",
+        "cup": false,
+        "scroll": 0,
+        "controls": 5
+      },
+      {
+        "rule": "narrow",
+        "cup": true,
+        "scroll": 0,
+        "controls": 5
+      }
+    ],
+    "labCases": [
+      {
+        "t": "P",
+        "block": false,
+        "board": 285,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "P",
+        "block": true,
+        "board": 285,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "O",
+        "block": false,
+        "board": 285,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "O",
+        "block": true,
+        "board": 285,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "A",
+        "block": false,
+        "board": 285,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "A",
+        "block": true,
+        "board": 285,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "R",
+        "block": false,
+        "board": 285,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "R",
+        "block": true,
+        "board": 285,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "C",
+        "block": false,
+        "board": 285,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "C",
+        "block": true,
+        "board": 285,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "S",
+        "block": false,
+        "board": 285,
+        "clip": false,
+        "scroll": 0
+      },
+      {
+        "t": "S",
+        "block": true,
+        "board": 285,
+        "clip": false,
+        "scroll": 0
+      }
+    ],
+    "readonly": true
+  }
+]

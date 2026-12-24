@@ -1,0 +1,30 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "activeAndReservePreserved": true,
+    "keyboard": false,
+    "returnDirect": true
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "activeAndReservePreserved": true,
+    "keyboard": false,
+    "returnDirect": true
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "activeAndReservePreserved": true,
+    "keyboard": false,
+    "returnDirect": true
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "activeAndReservePreserved": true,
+    "keyboard": true,
+    "returnDirect": true
+  }
+]

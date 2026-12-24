@@ -1,0 +1,21 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict'),path=require('node:path'),D=require('./engine.js'),C=require('./cup.js'),{fixture}=require('./backup-test.js');
+(async()=>{let b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH}),rows=[],baseline=process.argv[2]==='before';
+for(let [width,height] of [[320,568],[393,852],[844,390],[1280,900]]){
+ let p=await b.newPage({viewport:{width,height},isMobile:width<1000,hasTouch:width<1000}),err=[];p.on('pageerror',e=>err.push(e.message));const tap=sel=>width<1000?p.locator(sel).tap():p.locator(sel).click();
+ const geometry=()=>p.evaluate(()=>{let root=document.querySelector('#paper'),scroll=document.querySelector('#rule-content'),r=scroll.getBoundingClientRect(),box=e=>{let b=e.getBoundingClientRect();return {x:b.x,y:b.y,w:b.width,h:b.height,right:b.right,bottom:b.bottom}};return {paper:box(root),body:box(scroll),scroll:scroll.scrollHeight-scroll.clientHeight,hscroll:scroll.scrollWidth-scroll.clientWidth,board:root.querySelector('#lab-grid')?box(root.querySelector('#lab-grid')):null,controls:[...root.querySelectorAll('button:not(.lab-cell)')].filter(e=>e.getBoundingClientRect().width>0).map(e=>({id:e.id||e.dataset.labType,...box(e),inBody:scroll.contains(e)})),sections:[...root.querySelectorAll('.lab-roster,.lab-grid,.lab-key,.lab-controls,#lab-feedback,.guide-hero,.guide-rules')].map(e=>({id:e.id||e.className,...box(e)}))}});
+ await p.goto('file://'+path.resolve(baseline?'baseline-index.html':'index.html')+'?qa=1');
+ let states=[],labCases=[];
+ for(let [rule,cup] of [['wide',null],['narrow',null],['siege',null],['shrines',null],['narrow',C.create('a')]]){
+  let q=fixture(rule,'a',false,'g-guide-'+rule+String(!!cup));q.prefs={autoFlip:false,contrast:false,reduceMotion:false};q.cup=cup;await p.evaluate(q=>{localStorage.clear();localStorage.setItem('pokeduelo-v1',JSON.stringify(q))},q);await p.reload();let saved=await p.evaluate(()=>__qa.config());await tap('#rules');let g=await geometry();
+  if(!baseline){let brief=await p.locator('.guide-brief').textContent();assert.match(brief,{wide:/Cualquier casilla final/,narrow:/Una de dos metas/,siege:/Tres capturas/,shrines:/Seis puntos/}[rule]);if(cup)assert.match(brief,/COPA 1\/6/);if(rule==='wide'){assert.equal(await p.locator('.guide-hero .mark').count(),6);assert.equal(await p.locator('.guide-hero .targetred').count(),6);assert(!brief.includes('dos metas centrales de la fila rival'))}if(rule==='narrow')assert.equal(await p.locator('.guide-hero .mark').count(),2);if(rule==='shrines')assert.equal(await p.locator('.guide-hero .shrine-mini').count(),2);assert.equal(g.hscroll,0);assert(g.controls.every(c=>c.w>=43.9&&c.h>=43.9&&c.x>=-1&&c.right<=width+1),JSON.stringify({width,height,rule,g}));}
+  await p.screenshot({path:(baseline?'before':'after')+'-guide-'+rule+(cup?'-cup':'')+'-'+width+'.png',animations:'disabled'});states.push({rule,cup:!!cup,scroll:g.scroll,controls:g.controls.length});
+  if(rule==='narrow'&&!cup){await tap('#rules-pieces');for(let t of D.types){await tap('[data-lab-type="'+t+'"]');for(let block of [false,true]){await tap(block?'#lab-block':'#lab-clear');let h=await geometry(),st=await p.evaluate(({t,block})=>__qa.labPosition(t,block),{t,block}),legal=D.legal(st,20);assert.equal(await p.locator('.lab-target').count(),legal.length);
+    let clip=h.sections.some(s=>s.y<h.body.y-1||s.bottom>h.body.bottom+1);if(!baseline){assert(!clip&&h.hscroll<=1&&h.controls.every(c=>c.w>=43.9&&c.h>=43.9),JSON.stringify({width,height,t,block,h}));assert.equal(await p.locator('#lab-name').textContent(),D.names[t]);assert.equal(await p.locator('#lab-count').textContent(),legal.length+' movimientos');assert.equal(await p.locator('.lab-ranks span').count(),6);}
+    labCases.push({t,block,board:h.board.w,clip,scroll:h.scroll});if(t==='S'&&block)await p.screenshot({path:(baseline?'before':'after')+'-guide-lab-'+width+'.png',animations:'disabled'});
+   }}await tap('#rules-objective');}
+  await tap('#rule-close');assert.deepEqual(await p.evaluate(()=>__qa.config()),saved);
+ }
+ assert.deepEqual(err,[]);rows.push({width,height,states,labCases,readonly:true});await p.close();
+}
+await b.close();console.log(JSON.stringify(rows,null,2))
+})().catch(e=>{console.error(e);process.exit(1)});
