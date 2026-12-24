@@ -1,0 +1,12 @@
+# V3.6 — Academia táctica
+## Diagnóstico y diseño
+En V3.5 Academia presentaba cuatro listas de tres botones grandes, sin identidad de las disciplinas. La entrada de hoy llevaba primero a una lista. En 320×568, el tablero de práctica medía 191 px. Se conservó la navegación existente y se introdujeron cuatro regletas de entrenamiento reconocibles por el nombre, color y emblema, números de reto, marca de superación y contador real. Los doce segmentos corresponden a los doce retos (no a un progreso ficticio). El acceso de hoy muestra el tablero inicial auténtico y abre directamente el ejercicio; «3 días» mantiene la agenda y permite repetir. Las fechas y el estado de cada reto se conservan. Se redujo la explicación repetitiva y creció el tablero de práctica en pantallas compactas. La agenda apaisada quedó sin desplazamiento tras detectar un desbordamiento vertical de 65 px en la primera revisión.
+
+## Evidencia
+- Comparación visual de la versión anterior frente a la nueva en 320×568, 393×852, 844×390 y 1280×900. Los 16 controles de Academia y los cinco de la agenda mantienen mínimo 44×44 px; no requieren scroll en esos tamaños. Los tableros de ejercicios miden 235, 310, 221 y 301 px frente a 191, 310, 205 y 291. Las casillas pequeñas de los ejercicios no alcanzan siempre 44 px: a 320×568 son aproximadamente 38,5 px, mejor que antes.
+- 64 mediciones de contraste textual en Academia, ejercicio, agenda y estado superado: mínimo 5,47:1. Se compara color CSS con fondo sólido correspondiente.
+- Acceso directo comprobado, miniaturas coinciden con la posición inicial calculada, progreso de dos retos previos, guardado de un diario, retorno, repetición y recarga.
+- Pruebas en Chromium con viewport/táctil emulado, no iPhone físico.
+- 48 resoluciones reales de Academia (12 × 4 tamaños) incluyendo 48 intentos no ganadores, 48 pistas y 12 ejemplos de respuesta de Santuarios. Cuatro recorridos diarios: solución, cambio de día sin alterar el reto abierto, repetir sin duplicar, recarga y retorno a Copa sin alterar partidas. Prueba de teclado con flechas, Enter y Espacio. Pruebas unitarias: 197 jugadas/549 respuestas de Academia, 485 jugadas/1279 respuestas de diario y 365 fechas.
+- Regresión: duelo completo contra IA (victoria en 21 jugadas), archivo, medalla, análisis, reserva, Academia, diario, Copa completa, backup/restauración y opciones.
+- PWA en cuatro tamaños: offline, IA y diario sin conexión, copia/retorno, actualización 3.6 → 3.7 simulada sin reinicio, cachés ajenas sin cambios. Motor SHA256 intacto.

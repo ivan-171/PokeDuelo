@@ -481,3 +481,50 @@ main>footer.foot #reset{background:#f5ca6f;border-left:4px solid #fff0a9;border-
 .board .slide-move .piece{z-index:7}.board .slide-move .last-capture-mark{z-index:8}
 .reduce-motion .capture-exit{display:none!important}
 @media(prefers-reduced-motion:reduce){.capture-exit{display:none!important}}
+
+/* V3.6: an engraved training roster, integrated with the tactical console. */
+.training-paper:has(.academy-body),.training-paper:has(.academy-days){border-radius:1px;border-color:#78998e;background:#16363c;box-shadow:0 5px #071e23,inset 0 0 0 3px #102e35;padding:14px}
+.academy-kicker{font:700 10px/1.1 Arial,sans-serif;letter-spacing:1.2px;color:#c1d9cc;margin-bottom:3px}
+.training-paper .academy-progress{display:flex;align-items:center;gap:12px;margin:6px 0 10px;color:#eadcb4;font-size:12px}
+.academy-progress b{font:700 22px/1 var(--head);color:#ffdc81}.academy-pips{flex:1;display:grid;grid-template-columns:repeat(12,1fr);gap:2px}.academy-pips i{height:8px;background:#41605b;border-bottom:1px solid #78958b;transform:skew(-12deg)}.academy-pips i.earned{background:#ffcf61;border-bottom-color:#b89a56}
+.academy-today{display:grid;grid-template-columns:minmax(0,1fr) 59px;gap:4px;padding-bottom:8px;border-bottom:2px solid #577f72}
+.academy-today .academy-calendar{min-width:0;min-height:44px;background:#28494c;border:0;border-left:2px solid #759389;border-radius:0;display:grid;place-content:center;gap:3px;color:#fff0bc;font:700 12px/1 var(--head)}
+.academy-calendar span+span{font-size:22px}
+.goal-mate{--discipline:#e4c078;--discipline-bg:#493c2d}.goal-breakthrough{--discipline:#a9d8bd;--discipline-bg:#254840}.goal-siege{--discipline:#f0b395;--discipline-bg:#503830}.goal-shrines{--discipline:#d5b9ef;--discipline-bg:#42354d}
+.training-paper .academy-mission{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:7px;min-height:66px;background:#29484a;border:0;border-left:3px solid var(--discipline);border-radius:0;box-shadow:inset 0 -2px #112c32;text-align:left;padding:5px 6px}
+.academy-mission .mission-title{min-width:0}.academy-mission small{color:var(--discipline);font-size:10px;line-height:1.1;margin:0 0 3px;letter-spacing:.3px}.academy-mission strong{font:700 19px/1.03 var(--head);color:#fff3ce;overflow-wrap:normal}.academy-mission .daily-state{color:#ffe09a;font:700 12px/1.05 Arial,sans-serif;white-space:normal;text-align:right}.academy-mission.done .daily-state{color:#d5f7bc}
+.academy-mini{width:52px;height:52px;display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(6,1fr);border:2px solid var(--discipline);padding:1px;background:#2c403c;box-shadow:0 2px #0e292c}.academy-mini i{position:relative;background:var(--light,#e2dec1);min-width:0;min-height:0}.academy-mini i.dark{background:var(--dark,#78948a)}.academy-mini img{width:100%;height:100%;image-rendering:pixelated;display:block;position:absolute;inset:0;object-fit:contain;filter:drop-shadow(0 1px #132f34)}.academy-mini img.a{background:#4f9bd640}.academy-mini img.b{background:#bc5b4240}
+.academy-lanes{display:grid;grid-template-columns:1fr;margin-top:3px;gap:0}
+.academy-lane{display:grid;grid-template-columns:minmax(0,1fr) minmax(136px,47%);align-items:center;gap:5px;padding:5px 0;border-bottom:1px solid #426961}
+.discipline-label{min-width:0;display:flex;align-items:center;gap:6px}.discipline-emblem{display:grid;place-items:center;flex:0 0 31px;width:31px;height:38px;clip-path:polygon(0 0,100% 0,100% 78%,50% 100%,0 78%);background:var(--discipline-bg);color:var(--discipline);border-top:2px solid var(--discipline)}.discipline-emblem .glyph{width:22px;height:22px}
+.discipline-label h3{margin:0;color:var(--discipline);font:700 21px/.95 var(--head);text-transform:uppercase}.discipline-label small{display:block;color:#d4e4d8;font:11px/1.15 Arial,sans-serif;margin-top:3px}
+.academy-lane .training-grid{gap:3px;min-width:0}.academy-lane .training-grid button{position:relative;min-width:44px;min-height:44px;display:flex;flex-direction:column;gap:0;border:0;border-bottom:3px solid #71948a;border-radius:0;background:#27494d;box-shadow:none;color:#f8eccb;font:700 22px/1 var(--head);padding:1px 2px}
+.academy-lane .training-grid button small{color:#c3d4c8;font:700 12px/1 Arial,sans-serif}.academy-lane .training-grid button.done{background:var(--discipline-bg);border-bottom-color:var(--discipline);color:var(--discipline)}.academy-lane .training-grid button.done small{color:var(--discipline)}
+.academy-body .training-note,.academy-days .training-note{margin-top:7px;font:12px/1.2 Arial,sans-serif}
+.academy-days .academy-mission{min-height:76px;margin:0 0 6px;grid-template-columns:58px minmax(0,1fr) auto}.academy-days .academy-mini{width:58px;height:58px}.academy-days .academy-mission:first-of-type{box-shadow:inset 0 -2px #112c32,inset 0 0 0 1px var(--discipline)}
+.academy-puzzle-title{display:flex;align-items:center;gap:7px;color:var(--discipline)!important}.academy-puzzle-title .glyph{color:var(--discipline);width:29px;height:29px;flex-shrink:0}.training-layout .training-info .training-instruction{border-left:3px solid #bba06b;padding-left:7px;margin:4px 0 6px}.training-layout .training-status{border-bottom:1px solid #577f72;padding-bottom:5px}.training-layout .training-feedback.success{border-left:3px solid #b5d68e;padding-left:7px}.training-layout .training-feedback.retry{border-left:3px solid #efa97d;padding-left:7px}
+.training-paper .training-actions button,.training-paper .training-nav button{min-height:44px}.training-paper .training-actions .primary{max-width:none;flex:none;font-size:18px;white-space:normal}
+@media(max-width:355px){.training-paper:has(.academy-body),.training-paper:has(.academy-days){padding:10px}.academy-today{grid-template-columns:minmax(0,1fr) 48px;gap:3px}.training-paper .academy-mission{grid-template-columns:42px minmax(0,1fr);gap:3px 6px;min-height:62px;padding:4px 5px}.academy-mission .academy-mini{width:42px;height:42px;grid-row:1/3;align-self:center}.academy-mission strong{font-size:18px}.academy-mission .daily-state{grid-column:2;text-align:left;font-size:11px}.academy-lane{grid-template-columns:minmax(0,1fr) 138px;gap:3px}.discipline-emblem{width:24px;flex-basis:24px;height:32px}.discipline-emblem .glyph{width:19px;height:19px}.discipline-label{gap:4px}.discipline-label h3{font-size:18px}.discipline-label small{font-size:10px}.academy-lane .training-grid{gap:3px}.training-paper .training-actions .primary{font-size:16px;padding:0 8px}.academy-days .academy-mission{grid-template-columns:48px minmax(0,1fr) auto;gap:6px}.academy-days .academy-mini{width:48px;height:48px;grid-row:auto}.academy-days .academy-mission .daily-state{grid-column:auto;text-align:right;max-width:60px}}
+@media(orientation:landscape) and (max-height:550px){.training-paper:has(.academy-body){width:min(100%,760px);max-height:96dvh;padding:9px 12px}.academy-lanes{grid-template-columns:1fr 1fr;gap:0 14px}.academy-lane{grid-template-columns:minmax(0,1fr) 138px}.training-paper .academy-progress{margin:2px 0 5px}.academy-kicker{margin:0}.training-paper:has(.academy-body) h2{margin:0;font-size:25px}.academy-today{padding-bottom:4px}.training-paper .academy-mission{min-height:52px;grid-template-columns:43px minmax(0,1fr) auto}.academy-mini{width:43px;height:43px}.academy-lane{padding:3px 0}.academy-puzzle-title .glyph{width:22px;height:22px}.training-layout .training-info .training-instruction{margin:2px 0 4px}}
+@media(min-width:1000px) and (min-height:650px){.training-paper:has(.academy-body){width:min(100%,640px)}.academy-lanes{grid-template-columns:1fr 1fr;gap:0 16px}.academy-lane{grid-template-columns:minmax(0,1fr) 138px}.training-paper:has(.training-layout){width:min(100%,760px)}.training-paper .training-layout{grid-template-columns:330px minmax(0,1fr);gap:18px}.training-paper .training-layout .review-board-wrap{max-width:330px;margin:0}}
+/* Keep the actual exercise board larger than the surrounding instructions. */
+@media(max-height:690px) and (orientation:portrait){
+ .training-paper:has(.training-layout){max-height:96dvh;padding:9px 10px}
+ .training-paper .training-layout .review-board-wrap{max-width:min(100%,264px)}
+ .training-paper:has(.training-layout) h2{font-size:25px;margin:0 0 3px}
+ .training-paper .training-layout{gap:4px}
+ .training-paper .training-layout .training-info .training-instruction{font-size:13px;margin:2px 0 4px}
+ .training-paper .training-layout .training-status{margin:2px 0}
+ .training-paper .training-layout .training-feedback{padding:4px 0}
+}
+@media(orientation:landscape) and (max-height:550px){
+ .training-paper .training-layout{grid-template-columns:min(64vh,284px) 1fr}
+ .training-paper .training-layout .review-board-wrap{max-width:min(64vh,284px)}
+}
+@media(orientation:landscape) and (max-height:550px){
+ .training-paper:has(.academy-days){width:min(100%,760px);max-height:96dvh;padding:9px 12px}
+ .training-paper:has(.academy-days) h2{margin:0;font-size:25px}
+ .training-paper .academy-days .academy-mission{min-height:50px;margin:0 0 3px;padding:3px 6px;grid-template-columns:42px minmax(0,1fr) auto}
+ .training-paper .academy-days .academy-mini{width:42px;height:42px}
+ .training-paper .academy-days>p{margin:3px 0;font-size:12px}
+}

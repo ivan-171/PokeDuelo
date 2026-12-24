@@ -1,0 +1,326 @@
+{
+  "samples": 64,
+  "min": 5.47,
+  "out": [
+    {
+      "selector": ".academy-kicker",
+      "txt": "ENTRENAMIENTO TÁCTICO",
+      "ratio": 8.64
+    },
+    {
+      "selector": "#modal-title",
+      "txt": "Academia de duelo",
+      "ratio": 11.33
+    },
+    {
+      "selector": ".academy-progress span:last-child",
+      "txt": "0/12 superados",
+      "ratio": 9.46
+    },
+    {
+      "selector": ".academy-progress b",
+      "txt": "0",
+      "ratio": 9.71
+    },
+    {
+      "selector": ".discipline-label h3",
+      "txt": "Jaque mate",
+      "ratio": 7.44
+    },
+    {
+      "selector": ".discipline-label h3",
+      "txt": "Conquista",
+      "ratio": 8.14
+    },
+    {
+      "selector": ".discipline-label h3",
+      "txt": "Captura",
+      "ratio": 7.12
+    },
+    {
+      "selector": ".discipline-label h3",
+      "txt": "Santuarios",
+      "ratio": 7.38
+    },
+    {
+      "selector": ".discipline-label small",
+      "txt": "Sin escapatoria · 0/3",
+      "ratio": 9.77
+    },
+    {
+      "selector": ".discipline-label small",
+      "txt": "Meta segura · 0/3",
+      "ratio": 9.77
+    },
+    {
+      "selector": ".discipline-label small",
+      "txt": "Tres rivales · 0/3",
+      "ratio": 9.77
+    },
+    {
+      "selector": ".discipline-label small",
+      "txt": "Seis puntos · 0/3",
+      "ratio": 9.77
+    },
+    {
+      "selector": ".training-grid button span",
+      "txt": "1",
+      "ratio": 8.32
+    },
+    {
+      "selector": ".training-grid button span",
+      "txt": "2",
+      "ratio": 8.32
+    },
+    {
+      "selector": ".training-grid button span",
+      "txt": "3",
+      "ratio": 8.32
+    },
+    {
+      "selector": ".training-grid button span",
+      "txt": "1",
+      "ratio": 8.32
+    },
+    {
+      "selector": ".training-grid button span",
+      "txt": "2",
+      "ratio": 8.32
+    },
+    {
+      "selector": ".training-grid button span",
+      "txt": "3",
+      "ratio": 8.32
+    },
+    {
+      "selector": ".training-grid button span",
+      "txt": "1",
+      "ratio": 8.32
+    },
+    {
+      "selector": ".training-grid button span",
+      "txt": "2",
+      "ratio": 8.32
+    },
+    {
+      "selector": ".training-grid button span",
+      "txt": "3",
+      "ratio": 8.32
+    },
+    {
+      "selector": ".training-grid button span",
+      "txt": "1",
+      "ratio": 8.32
+    },
+    {
+      "selector": ".training-grid button span",
+      "txt": "2",
+      "ratio": 8.32
+    },
+    {
+      "selector": ".training-grid button span",
+      "txt": "3",
+      "ratio": 8.32
+    },
+    {
+      "selector": ".training-grid button small",
+      "txt": "·",
+      "ratio": 6.32
+    },
+    {
+      "selector": ".training-grid button small",
+      "txt": "·",
+      "ratio": 6.32
+    },
+    {
+      "selector": ".training-grid button small",
+      "txt": "·",
+      "ratio": 6.32
+    },
+    {
+      "selector": ".training-grid button small",
+      "txt": "·",
+      "ratio": 6.32
+    },
+    {
+      "selector": ".training-grid button small",
+      "txt": "·",
+      "ratio": 6.32
+    },
+    {
+      "selector": ".training-grid button small",
+      "txt": "·",
+      "ratio": 6.32
+    },
+    {
+      "selector": ".training-grid button small",
+      "txt": "·",
+      "ratio": 6.32
+    },
+    {
+      "selector": ".training-grid button small",
+      "txt": "·",
+      "ratio": 6.32
+    },
+    {
+      "selector": ".training-grid button small",
+      "txt": "·",
+      "ratio": 6.32
+    },
+    {
+      "selector": ".training-grid button small",
+      "txt": "·",
+      "ratio": 6.32
+    },
+    {
+      "selector": ".training-grid button small",
+      "txt": "·",
+      "ratio": 6.32
+    },
+    {
+      "selector": ".training-grid button small",
+      "txt": "·",
+      "ratio": 6.32
+    },
+    {
+      "selector": ".daily-state",
+      "txt": "Jugar ›",
+      "ratio": 7.73
+    },
+    {
+      "selector": ".mission-title strong",
+      "txt": "Jaque mate en una",
+      "ratio": 8.94
+    },
+    {
+      "selector": ".mission-title small",
+      "txt": "RETO DE HOY · 24/12",
+      "ratio": 5.71
+    },
+    {
+      "selector": ".academy-calendar span",
+      "txt": "3 DÍAS",
+      "ratio": 8.59
+    },
+    {
+      "selector": ".academy-calendar span",
+      "txt": "›",
+      "ratio": 8.59
+    },
+    {
+      "selector": ".training-note",
+      "txt": "Una solución por reto. En",
+      "ratio": 10.82
+    },
+    {
+      "selector": ".training-actions button",
+      "txt": "Elegir duelo",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".training-actions button",
+      "txt": "Volver al tablero",
+      "ratio": 9.47
+    },
+    {
+      "selector": ".academy-puzzle-title",
+      "txt": "Jaque mate en una 1",
+      "ratio": 7.13
+    },
+    {
+      "selector": ".training-instruction",
+      "txt": "Encuentra el único movimi",
+      "ratio": 9.33
+    },
+    {
+      "selector": ".training-feedback.success",
+      "txt": "¡Bien! Gengar F1 → F2. Ro",
+      "ratio": 10.27
+    },
+    {
+      "selector": ".training-status",
+      "txt": "ACADEMIA · CONQUISTARETO ",
+      "ratio": 9.33
+    },
+    {
+      "selector": ".training-status",
+      "txt": "¡Jaque!",
+      "ratio": 9.33
+    },
+    {
+      "selector": "#training-next",
+      "txt": "Siguiente reto ›",
+      "ratio": 9.47
+    },
+    {
+      "selector": ".training-grid button.done span",
+      "txt": "1",
+      "ratio": 6.15
+    },
+    {
+      "selector": ".training-grid button.done small",
+      "txt": "✓",
+      "ratio": 6.15
+    },
+    {
+      "selector": ".mission-title small",
+      "txt": "HOY · 24/12",
+      "ratio": 5.71
+    },
+    {
+      "selector": ".mission-title small",
+      "txt": "AYER · 23/12",
+      "ratio": 5.67
+    },
+    {
+      "selector": ".mission-title small",
+      "txt": "ANTEAYER · 22/12",
+      "ratio": 5.47
+    },
+    {
+      "selector": ".mission-title strong",
+      "txt": "Jaque mate en una",
+      "ratio": 8.94
+    },
+    {
+      "selector": ".mission-title strong",
+      "txt": "Santuario decisivo",
+      "ratio": 8.94
+    },
+    {
+      "selector": ".mission-title strong",
+      "txt": "La tercera captura",
+      "ratio": 8.94
+    },
+    {
+      "selector": ".daily-state",
+      "txt": "Jugar ›",
+      "ratio": 7.73
+    },
+    {
+      "selector": ".daily-state",
+      "txt": "Jugar ›",
+      "ratio": 7.73
+    },
+    {
+      "selector": ".daily-state",
+      "txt": "Jugar ›",
+      "ratio": 7.73
+    },
+    {
+      "selector": ".training-note",
+      "txt": "28 posiciones en rotación",
+      "ratio": 10.82
+    },
+    {
+      "selector": ".academy-days>p",
+      "txt": "Una posición cada día. Re",
+      "ratio": 10.82
+    },
+    {
+      "selector": ".academy-days>p",
+      "txt": "28 posiciones en rotación",
+      "ratio": 10.82
+    }
+  ]
+}

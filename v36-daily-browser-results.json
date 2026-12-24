@@ -1,0 +1,46 @@
+[
+  {
+    "w": 320,
+    "h": 568,
+    "goal": "mate",
+    "midnightFrozen": true,
+    "repeatIdempotent": true,
+    "originalCupPreserved": true,
+    "academyPreserved": true,
+    "reload": true,
+    "boardPixels": 235
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "goal": "breakthrough",
+    "midnightFrozen": true,
+    "repeatIdempotent": true,
+    "originalCupPreserved": true,
+    "academyPreserved": true,
+    "reload": true,
+    "boardPixels": 310
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "goal": "siege",
+    "midnightFrozen": true,
+    "repeatIdempotent": true,
+    "originalCupPreserved": true,
+    "academyPreserved": true,
+    "reload": true,
+    "boardPixels": 221
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "goal": "shrines",
+    "midnightFrozen": true,
+    "repeatIdempotent": true,
+    "originalCupPreserved": true,
+    "academyPreserved": true,
+    "reload": true,
+    "boardPixels": 301
+  }
+]

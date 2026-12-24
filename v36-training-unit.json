@@ -1,0 +1,162 @@
+{
+  "puzzles": [
+    {
+      "id": "mate-1",
+      "rule": "narrow",
+      "sourcePlies": 31,
+      "pieces": 8,
+      "legal": 19,
+      "repliesExamined": 0,
+      "solution": [
+        35,
+        29
+      ],
+      "guaranteedReplies": 0
+    },
+    {
+      "id": "mate-2",
+      "rule": "narrow",
+      "sourcePlies": 38,
+      "pieces": 5,
+      "legal": 20,
+      "repliesExamined": 0,
+      "solution": [
+        16,
+        9
+      ],
+      "guaranteedReplies": 0
+    },
+    {
+      "id": "mate-3",
+      "rule": "narrow",
+      "sourcePlies": 12,
+      "pieces": 12,
+      "legal": 31,
+      "repliesExamined": 0,
+      "solution": [
+        30,
+        24
+      ],
+      "guaranteedReplies": 0
+    },
+    {
+      "id": "breakthrough-1",
+      "rule": "narrow",
+      "sourcePlies": 53,
+      "pieces": 2,
+      "legal": 5,
+      "repliesExamined": 0,
+      "solution": [
+        1,
+        2
+      ],
+      "guaranteedReplies": 0
+    },
+    {
+      "id": "breakthrough-2",
+      "rule": "narrow",
+      "sourcePlies": 58,
+      "pieces": 3,
+      "legal": 13,
+      "repliesExamined": 0,
+      "solution": [
+        10,
+        3
+      ],
+      "guaranteedReplies": 0
+    },
+    {
+      "id": "breakthrough-3",
+      "rule": "narrow",
+      "sourcePlies": 49,
+      "pieces": 4,
+      "legal": 6,
+      "repliesExamined": 0,
+      "solution": [
+        10,
+        3
+      ],
+      "guaranteedReplies": 0
+    },
+    {
+      "id": "siege-1",
+      "rule": "siege",
+      "sourcePlies": 18,
+      "pieces": 9,
+      "legal": 16,
+      "repliesExamined": 0,
+      "solution": [
+        20,
+        15
+      ],
+      "guaranteedReplies": 0
+    },
+    {
+      "id": "siege-2",
+      "rule": "siege",
+      "sourcePlies": 15,
+      "pieces": 8,
+      "legal": 13,
+      "repliesExamined": 0,
+      "solution": [
+        7,
+        8
+      ],
+      "guaranteedReplies": 0
+    },
+    {
+      "id": "siege-3",
+      "rule": "siege",
+      "sourcePlies": 14,
+      "pieces": 9,
+      "legal": 21,
+      "repliesExamined": 0,
+      "solution": [
+        14,
+        22
+      ],
+      "guaranteedReplies": 0
+    },
+    {
+      "id": "shrines-1",
+      "rule": "shrines",
+      "sourcePlies": 10,
+      "pieces": 10,
+      "legal": 27,
+      "repliesExamined": 273,
+      "solution": [
+        35,
+        21
+      ],
+      "guaranteedReplies": 1
+    },
+    {
+      "id": "shrines-2",
+      "rule": "shrines",
+      "sourcePlies": 37,
+      "pieces": 6,
+      "legal": 15,
+      "repliesExamined": 176,
+      "solution": [
+        22,
+        15
+      ],
+      "guaranteedReplies": 12
+    },
+    {
+      "id": "shrines-3",
+      "rule": "shrines",
+      "sourcePlies": 44,
+      "pieces": 4,
+      "legal": 11,
+      "repliesExamined": 100,
+      "solution": [
+        15,
+        20
+      ],
+      "guaranteedReplies": 10
+    }
+  ],
+  "legalMoves": 197,
+  "replies": 549
+}
