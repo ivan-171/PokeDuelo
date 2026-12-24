@@ -1,0 +1,8 @@
+# QA 1.7 — Reto diario
+- 28 nuevas posiciones legales certificadas, siete de cada objetivo. Semilla y prefijos completos reproducibles; ninguna repite tablero de las 12 originales ni entre las 28 nuevas. Motor sin cambios.
+- Enumeración independiente de 485 jugadas legales iniciales y 1.279 respuestas rivales en Santuarios; exactamente un movimiento ganador por reto dentro del horizonte definido, incluyendo alternativas ganadoras por otra condición. No prueba dificultad humana.
+- Fecha local convertida a día de calendario (no tiempo transcurrido). 365 fechas y todas las ventanas de 28 verificadas sin repetición; cambio de año, bisiesto y horario de verano. Se conservan 60 fechas válidas, sin duplicados. Hoy, ayer y anteayer son accesibles. Sin penalizaciones ni rachas.
+- Prueba real en Chromium táctil: 320×568, 393×852, 844×390 y 1280×900 escritorio, cuatro objetivos distintos. Movimiento incorrecto, pista, solución, repetición después de medianoche simulada (fecha inicial fija), nuevo día, logro persistente, Copa y 12 retos originales intactos; respuesta demostrativa en Santuarios. No iPhone físico.
+- En horizontal, tablero visible de 205 px (antes aproximadamente 147 px), objetivo a la derecha y controles sin ocultar el tablero. Las flechas del teclado desplazan foco, Enter/Espacio seleccionan. Revisión visual de capturas a cuatro tamaños.
+- Pruebas: `TZ=Europe/Zurich node daily-test.js`, `node training-test.js`, `daily-browser.cjs`, `training-browser.cjs` y `training-ai.cjs` mediante Playwright. Resultados JSON en repositorio.
+- No se cambia el equilibrio ni se infiere balance humano.

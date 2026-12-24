@@ -1,0 +1,318 @@
+{
+  "retos": 28,
+  "moves": 485,
+  "replies": 1279,
+  "dates": 365,
+  "cycle": 28,
+  "historyCap": 60,
+  "results": [
+    {
+      "id": "daily-mate-1",
+      "sourcePlies": 24,
+      "moves": 26,
+      "goal": "mate",
+      "solution": [
+        24,
+        18
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-breakthrough-1",
+      "sourcePlies": 65,
+      "moves": 17,
+      "goal": "breakthrough",
+      "solution": [
+        10,
+        3
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-siege-1",
+      "sourcePlies": 10,
+      "moves": 14,
+      "goal": "siege",
+      "solution": [
+        21,
+        14
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-shrines-1",
+      "sourcePlies": 12,
+      "moves": 13,
+      "goal": "shrines",
+      "solution": [
+        26,
+        20
+      ],
+      "replies": 16
+    },
+    {
+      "id": "daily-mate-2",
+      "sourcePlies": 70,
+      "moves": 21,
+      "goal": "mate",
+      "solution": [
+        16,
+        10
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-breakthrough-2",
+      "sourcePlies": 53,
+      "moves": 13,
+      "goal": "breakthrough",
+      "solution": [
+        7,
+        2
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-siege-2",
+      "sourcePlies": 29,
+      "moves": 20,
+      "goal": "siege",
+      "solution": [
+        7,
+        3
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-shrines-2",
+      "sourcePlies": 22,
+      "moves": 22,
+      "goal": "shrines",
+      "solution": [
+        29,
+        15
+      ],
+      "replies": 6
+    },
+    {
+      "id": "daily-mate-3",
+      "sourcePlies": 23,
+      "moves": 19,
+      "goal": "mate",
+      "solution": [
+        21,
+        11
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-breakthrough-3",
+      "sourcePlies": 53,
+      "moves": 13,
+      "goal": "breakthrough",
+      "solution": [
+        8,
+        2
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-siege-3",
+      "sourcePlies": 15,
+      "moves": 24,
+      "goal": "siege",
+      "solution": [
+        15,
+        5
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-shrines-3",
+      "sourcePlies": 23,
+      "moves": 11,
+      "goal": "shrines",
+      "solution": [
+        26,
+        20
+      ],
+      "replies": 15
+    },
+    {
+      "id": "daily-mate-4",
+      "sourcePlies": 10,
+      "moves": 27,
+      "goal": "mate",
+      "solution": [
+        26,
+        19
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-breakthrough-4",
+      "sourcePlies": 31,
+      "moves": 11,
+      "goal": "breakthrough",
+      "solution": [
+        7,
+        2
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-siege-4",
+      "sourcePlies": 22,
+      "moves": 17,
+      "goal": "siege",
+      "solution": [
+        18,
+        8
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-shrines-4",
+      "sourcePlies": 7,
+      "moves": 22,
+      "goal": "shrines",
+      "solution": [
+        18,
+        25
+      ],
+      "replies": 19
+    },
+    {
+      "id": "daily-mate-5",
+      "sourcePlies": 22,
+      "moves": 26,
+      "goal": "mate",
+      "solution": [
+        18,
+        20
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-breakthrough-5",
+      "sourcePlies": 22,
+      "moves": 14,
+      "goal": "breakthrough",
+      "solution": [
+        7,
+        2
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-siege-5",
+      "sourcePlies": 8,
+      "moves": 18,
+      "goal": "siege",
+      "solution": [
+        1,
+        6
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-shrines-5",
+      "sourcePlies": 11,
+      "moves": 4,
+      "goal": "shrines",
+      "solution": [
+        19,
+        18
+      ],
+      "replies": 19
+    },
+    {
+      "id": "daily-mate-6",
+      "sourcePlies": 19,
+      "moves": 18,
+      "goal": "mate",
+      "solution": [
+        33,
+        28
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-breakthrough-6",
+      "sourcePlies": 48,
+      "moves": 9,
+      "goal": "breakthrough",
+      "solution": [
+        7,
+        2
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-siege-6",
+      "sourcePlies": 10,
+      "moves": 20,
+      "goal": "siege",
+      "solution": [
+        1,
+        6
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-shrines-6",
+      "sourcePlies": 21,
+      "moves": 15,
+      "goal": "shrines",
+      "solution": [
+        26,
+        20
+      ],
+      "replies": 5
+    },
+    {
+      "id": "daily-mate-7",
+      "sourcePlies": 31,
+      "moves": 19,
+      "goal": "mate",
+      "solution": [
+        8,
+        20
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-breakthrough-7",
+      "sourcePlies": 52,
+      "moves": 9,
+      "goal": "breakthrough",
+      "solution": [
+        7,
+        2
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-siege-7",
+      "sourcePlies": 18,
+      "moves": 22,
+      "goal": "siege",
+      "solution": [
+        21,
+        7
+      ],
+      "replies": 0
+    },
+    {
+      "id": "daily-shrines-7",
+      "sourcePlies": 23,
+      "moves": 21,
+      "goal": "shrines",
+      "solution": [
+        19,
+        20
+      ],
+      "replies": 10
+    }
+  ]
+}

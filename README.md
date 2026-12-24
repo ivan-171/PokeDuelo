@@ -1,4 +1,4 @@
-# PokéDuelo · 1.6
+# PokéDuelo · 1.7
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -29,6 +29,9 @@ El tablero diferencia la casilla de origen (marca discontinua) y destino (marco 
 
 ## Academia de duelo
 En **Nueva partida → Entrenar** o desde **? → Entrenar**, resuelve 12 posiciones de partidas simuladas por el motor: tres mates en una, tres conquistas, tres terceras capturas y tres finales de santuarios. En el último grupo, la solución gana al iniciar tu siguiente turno ante cualquier respuesta legal del rival; puedes ver una respuesta de ejemplo. Cada reto tiene una única jugada ganadora dentro del horizonte comprobado. Elige Azul, toca una pieza y su destino, vuelve a intentar sin coste o pide una pista. El progreso se guarda localmente, sin afectar a la partida, Copa, historial o marcador. Consulta [QA V1.6](QA-v16.md).
+
+## Reto diario
+En Academia, abre **Reto diario**: 28 nuevas posiciones certificadas (siete por objetivo), una cada fecha local, en una rotación que no repite posición antes de completar 28 días. Hoy, ayer y anteayer se pueden jugar sin presión ni rachas. Si cambia la fecha mientras resuelves uno, conserva la posición y fecha hasta salir; repetir no duplica el logro. Guarda hasta 60 fechas superadas en el mismo dispositivo, separadas de los 12 retos de Academia, Copa y marcadores. Las flechas del teclado mueven el foco por las casillas; Enter/Espacio seleccionan. El tablero de entrenamiento horizontal tiene el objetivo y la información al lado. Consulta [QA V1.7](QA-v17.md).
 
 ## Reglamento
 - Doce piezas, seis por equipo. Cada turno se mueve una pieza y se captura por sustitución. No se puede dejar al propio Pikachu en jaque.
