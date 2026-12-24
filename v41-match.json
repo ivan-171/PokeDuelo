@@ -1,0 +1,13 @@
+{
+  "localKeyboardGame": {
+    "plies": 25,
+    "over": true,
+    "winner": "a",
+    "reason": "siege",
+    "check": false
+  },
+  "archivePreserved": true,
+  "reviewReadonly": true,
+  "resultEscapeRestoresCell": true,
+  "aiReplyAndFocus": true
+}

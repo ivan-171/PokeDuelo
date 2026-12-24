@@ -1,0 +1,1215 @@
+{
+  "scenes": 140,
+  "controls_checked": 917,
+  "boards_checked": 42,
+  "clipped_controls": 0,
+  "clipped_boards": 0,
+  "suites": {
+    "daily-keyboard": {
+      "arrows": true,
+      "focusAfterRedraw": true,
+      "enter": true,
+      "space": true,
+      "solved": "mate-1"
+    },
+    "initiation-browser": [
+      {
+        "w": 320,
+        "h": 568,
+        "controlCount": 9,
+        "steps": [
+          {
+            "i": 0,
+            "fullyVisible": true,
+            "solutions": 2
+          },
+          {
+            "i": 1,
+            "fullyVisible": true,
+            "solutions": 1
+          },
+          {
+            "i": 2,
+            "fullyVisible": true,
+            "solutions": 7
+          },
+          {
+            "i": 3,
+            "fullyVisible": true,
+            "solutions": 2
+          }
+        ],
+        "guideExit": true,
+        "saveUnchanged": true,
+        "returnDirect": true
+      },
+      {
+        "w": 393,
+        "h": 852,
+        "controlCount": 9,
+        "steps": [
+          {
+            "i": 0,
+            "fullyVisible": true,
+            "solutions": 2
+          },
+          {
+            "i": 1,
+            "fullyVisible": true,
+            "solutions": 1
+          },
+          {
+            "i": 2,
+            "fullyVisible": true,
+            "solutions": 7
+          },
+          {
+            "i": 3,
+            "fullyVisible": true,
+            "solutions": 2
+          }
+        ],
+        "guideExit": true,
+        "saveUnchanged": true,
+        "returnDirect": true
+      },
+      {
+        "w": 844,
+        "h": 390,
+        "controlCount": 9,
+        "steps": [
+          {
+            "i": 0,
+            "fullyVisible": true,
+            "solutions": 2
+          },
+          {
+            "i": 1,
+            "fullyVisible": true,
+            "solutions": 1
+          },
+          {
+            "i": 2,
+            "fullyVisible": true,
+            "solutions": 7
+          },
+          {
+            "i": 3,
+            "fullyVisible": true,
+            "solutions": 2
+          }
+        ],
+        "guideExit": true,
+        "saveUnchanged": true,
+        "returnDirect": true
+      },
+      {
+        "w": 1280,
+        "h": 900,
+        "controlCount": 9,
+        "steps": [
+          {
+            "i": 0,
+            "fullyVisible": true,
+            "solutions": 2
+          },
+          {
+            "i": 1,
+            "fullyVisible": true,
+            "solutions": 1
+          },
+          {
+            "i": 2,
+            "fullyVisible": true,
+            "solutions": 7
+          },
+          {
+            "i": 3,
+            "fullyVisible": true,
+            "solutions": 2
+          }
+        ],
+        "guideExit": true,
+        "saveUnchanged": true,
+        "returnDirect": true
+      }
+    ],
+    "guide-v38": [
+      {
+        "width": 320,
+        "height": 568,
+        "states": [
+          {
+            "rule": "wide",
+            "cup": false,
+            "scroll": 0,
+            "controls": 5
+          },
+          {
+            "rule": "narrow",
+            "cup": false,
+            "scroll": 0,
+            "controls": 5
+          },
+          {
+            "rule": "siege",
+            "cup": false,
+            "scroll": 0,
+            "controls": 5
+          },
+          {
+            "rule": "shrines",
+            "cup": false,
+            "scroll": 0,
+            "controls": 5
+          },
+          {
+            "rule": "narrow",
+            "cup": true,
+            "scroll": 0,
+            "controls": 5
+          }
+        ],
+        "labCases": [
+          {
+            "t": "P",
+            "block": false,
+            "board": 177,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "P",
+            "block": true,
+            "board": 177,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "O",
+            "block": false,
+            "board": 177,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "O",
+            "block": true,
+            "board": 177,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "A",
+            "block": false,
+            "board": 177,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "A",
+            "block": true,
+            "board": 177,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "R",
+            "block": false,
+            "board": 177,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "R",
+            "block": true,
+            "board": 177,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "C",
+            "block": false,
+            "board": 177,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "C",
+            "block": true,
+            "board": 177,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "S",
+            "block": false,
+            "board": 177,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "S",
+            "block": true,
+            "board": 177,
+            "clip": false,
+            "scroll": 0
+          }
+        ],
+        "readonly": true
+      },
+      {
+        "width": 393,
+        "height": 852,
+        "states": [
+          {
+            "rule": "wide",
+            "cup": false,
+            "scroll": 0,
+            "controls": 5
+          },
+          {
+            "rule": "narrow",
+            "cup": false,
+            "scroll": 0,
+            "controls": 5
+          },
+          {
+            "rule": "siege",
+            "cup": false,
+            "scroll": 0,
+            "controls": 5
+          },
+          {
+            "rule": "shrines",
+            "cup": false,
+            "scroll": 0,
+            "controls": 5
+          },
+          {
+            "rule": "narrow",
+            "cup": true,
+            "scroll": 0,
+            "controls": 5
+          }
+        ],
+        "labCases": [
+          {
+            "t": "P",
+            "block": false,
+            "board": 259,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "P",
+            "block": true,
+            "board": 259,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "O",
+            "block": false,
+            "board": 259,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "O",
+            "block": true,
+            "board": 259,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "A",
+            "block": false,
+            "board": 259,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "A",
+            "block": true,
+            "board": 259,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "R",
+            "block": false,
+            "board": 259,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "R",
+            "block": true,
+            "board": 259,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "C",
+            "block": false,
+            "board": 259,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "C",
+            "block": true,
+            "board": 259,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "S",
+            "block": false,
+            "board": 259,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "S",
+            "block": true,
+            "board": 259,
+            "clip": false,
+            "scroll": 0
+          }
+        ],
+        "readonly": true
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "states": [
+          {
+            "rule": "wide",
+            "cup": false,
+            "scroll": 0,
+            "controls": 5
+          },
+          {
+            "rule": "narrow",
+            "cup": false,
+            "scroll": 0,
+            "controls": 5
+          },
+          {
+            "rule": "siege",
+            "cup": false,
+            "scroll": 0,
+            "controls": 5
+          },
+          {
+            "rule": "shrines",
+            "cup": false,
+            "scroll": 0,
+            "controls": 5
+          },
+          {
+            "rule": "narrow",
+            "cup": true,
+            "scroll": 0,
+            "controls": 5
+          }
+        ],
+        "labCases": [
+          {
+            "t": "P",
+            "block": false,
+            "board": 193,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "P",
+            "block": true,
+            "board": 193,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "O",
+            "block": false,
+            "board": 193,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "O",
+            "block": true,
+            "board": 193,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "A",
+            "block": false,
+            "board": 193,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "A",
+            "block": true,
+            "board": 193,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "R",
+            "block": false,
+            "board": 193,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "R",
+            "block": true,
+            "board": 193,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "C",
+            "block": false,
+            "board": 193,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "C",
+            "block": true,
+            "board": 193,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "S",
+            "block": false,
+            "board": 193,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "S",
+            "block": true,
+            "board": 193,
+            "clip": false,
+            "scroll": 0
+          }
+        ],
+        "readonly": true
+      },
+      {
+        "width": 1280,
+        "height": 900,
+        "states": [
+          {
+            "rule": "wide",
+            "cup": false,
+            "scroll": 0,
+            "controls": 5
+          },
+          {
+            "rule": "narrow",
+            "cup": false,
+            "scroll": 0,
+            "controls": 5
+          },
+          {
+            "rule": "siege",
+            "cup": false,
+            "scroll": 0,
+            "controls": 5
+          },
+          {
+            "rule": "shrines",
+            "cup": false,
+            "scroll": 0,
+            "controls": 5
+          },
+          {
+            "rule": "narrow",
+            "cup": true,
+            "scroll": 0,
+            "controls": 5
+          }
+        ],
+        "labCases": [
+          {
+            "t": "P",
+            "block": false,
+            "board": 285,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "P",
+            "block": true,
+            "board": 285,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "O",
+            "block": false,
+            "board": 285,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "O",
+            "block": true,
+            "board": 285,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "A",
+            "block": false,
+            "board": 285,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "A",
+            "block": true,
+            "board": 285,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "R",
+            "block": false,
+            "board": 285,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "R",
+            "block": true,
+            "board": 285,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "C",
+            "block": false,
+            "board": 285,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "C",
+            "block": true,
+            "board": 285,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "S",
+            "block": false,
+            "board": 285,
+            "clip": false,
+            "scroll": 0
+          },
+          {
+            "t": "S",
+            "block": true,
+            "board": 285,
+            "clip": false,
+            "scroll": 0
+          }
+        ],
+        "readonly": true
+      }
+    ],
+    "academy-v36": [
+      {
+        "width": 320,
+        "height": 568,
+        "academyControls": 16,
+        "academyScroll": 0,
+        "minimumControl": [
+          44,
+          44
+        ],
+        "dailyControls": 5,
+        "dailyScroll": 0,
+        "boardWidth": 235,
+        "puzzleDirect": true,
+        "actualPreview": true,
+        "progress": true,
+        "reloaded": true
+      },
+      {
+        "width": 393,
+        "height": 852,
+        "academyControls": 16,
+        "academyScroll": 0,
+        "minimumControl": [
+          51.421875,
+          44
+        ],
+        "dailyControls": 5,
+        "dailyScroll": 0,
+        "boardWidth": 310,
+        "puzzleDirect": true,
+        "actualPreview": true,
+        "progress": true,
+        "reloaded": true
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "academyControls": 16,
+        "academyScroll": 0,
+        "minimumControl": [
+          44,
+          44
+        ],
+        "dailyControls": 5,
+        "dailyScroll": 0,
+        "boardWidth": 220.59375,
+        "puzzleDirect": true,
+        "actualPreview": true,
+        "progress": true,
+        "reloaded": true
+      },
+      {
+        "width": 1280,
+        "height": 900,
+        "academyControls": 16,
+        "academyScroll": 0,
+        "minimumControl": [
+          44,
+          44
+        ],
+        "dailyControls": 5,
+        "dailyScroll": 0,
+        "boardWidth": 301,
+        "puzzleDirect": true,
+        "actualPreview": true,
+        "progress": true,
+        "reloaded": true
+      }
+    ],
+    "personal-browser": [
+      {
+        "width": 320,
+        "height": 568,
+        "rule": "wide",
+        "team": "b",
+        "kind": "missed",
+        "solutions": 2,
+        "multipleAccepted": true,
+        "wrong": true,
+        "hint": true,
+        "retry": true,
+        "valid": true,
+        "readonly": true,
+        "keyboard": false
+      },
+      {
+        "width": 393,
+        "height": 852,
+        "rule": "siege",
+        "team": "b",
+        "kind": "defense",
+        "solutions": 3,
+        "multipleAccepted": true,
+        "wrong": true,
+        "hint": true,
+        "retry": true,
+        "valid": true,
+        "readonly": true,
+        "keyboard": false
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "rule": "shrines",
+        "team": "a",
+        "kind": "defense",
+        "solutions": 2,
+        "multipleAccepted": true,
+        "wrong": true,
+        "hint": true,
+        "retry": true,
+        "valid": true,
+        "readonly": true,
+        "keyboard": false
+      },
+      {
+        "width": 1280,
+        "height": 900,
+        "rule": "narrow",
+        "team": "b",
+        "kind": "missed",
+        "solutions": 1,
+        "multipleAccepted": false,
+        "wrong": true,
+        "hint": true,
+        "retry": true,
+        "valid": true,
+        "readonly": true,
+        "keyboard": true
+      }
+    ],
+    "archive-v37": [
+      {
+        "width": 320,
+        "height": 568,
+        "records": 12,
+        "frames": 36,
+        "boardWidth": 201,
+        "boardClipped": 0,
+        "controlClipped": 0,
+        "readonly": true
+      },
+      {
+        "width": 393,
+        "height": 852,
+        "records": 12,
+        "frames": 36,
+        "boardWidth": 301,
+        "boardClipped": 0,
+        "controlClipped": 0,
+        "readonly": true
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "records": 12,
+        "frames": 36,
+        "boardWidth": 212.796875,
+        "boardClipped": 0,
+        "controlClipped": 0,
+        "readonly": true
+      },
+      {
+        "width": 1280,
+        "height": 900,
+        "records": 12,
+        "frames": 36,
+        "boardWidth": 321,
+        "boardClipped": 0,
+        "controlClipped": 0,
+        "readonly": true
+      }
+    ],
+    "options-browser": [
+      {
+        "width": 320,
+        "height": 568,
+        "options": true,
+        "orientation": true,
+        "reload": true,
+        "training": true,
+        "manual": true,
+        "bot": true
+      },
+      {
+        "width": 393,
+        "height": 852,
+        "options": true,
+        "orientation": true,
+        "reload": true,
+        "training": true,
+        "manual": true,
+        "bot": true
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "options": true,
+        "orientation": true,
+        "reload": true,
+        "training": true,
+        "manual": true,
+        "bot": true
+      },
+      {
+        "width": 1280,
+        "height": 900,
+        "options": true,
+        "orientation": true,
+        "reload": true,
+        "training": true,
+        "manual": true,
+        "bot": true
+      }
+    ],
+    "release-smoke": {
+      "firstVisit": true,
+      "localMove": true,
+      "fullAiDuel": {
+        "plies": 39,
+        "over": true,
+        "winner": "a",
+        "reason": "breakthrough",
+        "check": false
+      },
+      "archive": true,
+      "medal": 1,
+      "analysis": true,
+      "reserveRestored": true,
+      "returnVisit": true,
+      "academy": true,
+      "daily": true
+    },
+    "room-cup": [
+      {
+        "r": 0,
+        "variant": "narrow",
+        "opener": "a",
+        "terminal": {
+          "over": true,
+          "winner": "a",
+          "reason": "breakthrough",
+          "check": false
+        },
+        "plies": 29,
+        "score": {
+          "a": 2,
+          "b": 0
+        }
+      },
+      {
+        "r": 1,
+        "variant": "narrow",
+        "opener": "b",
+        "terminal": {
+          "over": true,
+          "winner": "b",
+          "reason": "breakthrough",
+          "check": false
+        },
+        "plies": 27,
+        "score": {
+          "a": 2,
+          "b": 2
+        }
+      },
+      {
+        "r": 2,
+        "variant": "siege",
+        "opener": "a",
+        "terminal": {
+          "over": true,
+          "winner": "a",
+          "reason": "siege",
+          "check": false
+        },
+        "plies": 13,
+        "score": {
+          "a": 4,
+          "b": 2
+        }
+      },
+      {
+        "r": 3,
+        "variant": "siege",
+        "opener": "b",
+        "terminal": {
+          "over": true,
+          "winner": "b",
+          "reason": "siege",
+          "check": false
+        },
+        "plies": 11,
+        "score": {
+          "a": 4,
+          "b": 4
+        }
+      },
+      {
+        "r": 4,
+        "variant": "shrines",
+        "opener": "a",
+        "terminal": {
+          "over": true,
+          "winner": "a",
+          "reason": "mate",
+          "check": true
+        },
+        "plies": 25,
+        "score": {
+          "a": 6,
+          "b": 4
+        }
+      },
+      {
+        "r": 5,
+        "variant": "shrines",
+        "opener": "b",
+        "terminal": {
+          "over": true,
+          "winner": "a",
+          "reason": "shrines",
+          "check": false
+        },
+        "plies": 13,
+        "score": {
+          "a": 8,
+          "b": 4
+        }
+      },
+      {
+        "w": 320,
+        "h": 568,
+        "cupAI": true,
+        "passed": true
+      },
+      {
+        "w": 844,
+        "h": 390,
+        "cupAI": true,
+        "passed": true
+      },
+      {
+        "w": 1280,
+        "h": 900,
+        "cupAI": true,
+        "passed": true
+      }
+    ],
+    "room-result-v40": [
+      {
+        "width": 320,
+        "height": 568,
+        "safeDefaultFocus": true,
+        "enterCancels": true,
+        "previewSquares": 72,
+        "terminalReopened": true,
+        "logPreserved": true
+      },
+      {
+        "width": 375,
+        "height": 667,
+        "safeDefaultFocus": true,
+        "enterCancels": true,
+        "previewSquares": 72,
+        "terminalReopened": true,
+        "logPreserved": true
+      },
+      {
+        "width": 393,
+        "height": 852,
+        "safeDefaultFocus": true,
+        "enterCancels": true,
+        "previewSquares": 72,
+        "terminalReopened": true,
+        "logPreserved": true
+      },
+      {
+        "width": 430,
+        "height": 932,
+        "safeDefaultFocus": true,
+        "enterCancels": true,
+        "previewSquares": 72,
+        "terminalReopened": true,
+        "logPreserved": true
+      },
+      {
+        "width": 667,
+        "height": 375,
+        "safeDefaultFocus": true,
+        "enterCancels": true,
+        "previewSquares": 72,
+        "terminalReopened": true,
+        "logPreserved": true
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "safeDefaultFocus": true,
+        "enterCancels": true,
+        "previewSquares": 72,
+        "terminalReopened": true,
+        "logPreserved": true
+      },
+      {
+        "width": 1280,
+        "height": 900,
+        "safeDefaultFocus": true,
+        "enterCancels": true,
+        "previewSquares": 72,
+        "terminalReopened": true,
+        "logPreserved": true
+      }
+    ],
+    "room-backup-browser": [
+      {
+        "width": 320,
+        "height": 568,
+        "download": true,
+        "preview": true,
+        "cancel": true,
+        "invalidRejected": 3,
+        "restore": true,
+        "recovery": true,
+        "reload": true,
+        "writeFailure": false,
+        "cup": false,
+        "terminal": false
+      },
+      {
+        "width": 393,
+        "height": 852,
+        "download": true,
+        "preview": true,
+        "cancel": true,
+        "invalidRejected": 3,
+        "restore": true,
+        "recovery": true,
+        "reload": true,
+        "writeFailure": true,
+        "cup": true,
+        "terminal": false
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "download": true,
+        "preview": true,
+        "cancel": true,
+        "invalidRejected": 3,
+        "restore": true,
+        "recovery": true,
+        "reload": true,
+        "writeFailure": false,
+        "cup": false,
+        "terminal": false
+      },
+      {
+        "width": 1280,
+        "height": 900,
+        "download": true,
+        "preview": true,
+        "cancel": true,
+        "invalidRejected": 3,
+        "restore": true,
+        "recovery": true,
+        "reload": true,
+        "writeFailure": false,
+        "cup": false,
+        "terminal": true
+      }
+    ],
+    "pwa-browser-v41": [
+      {
+        "width": 320,
+        "height": 568,
+        "manifest": true,
+        "offlineReload": true,
+        "localMove": true,
+        "offlineAI": true,
+        "offlineDaily": true,
+        "offlineIntro": true,
+        "backupOffline": true,
+        "savePreserved": true,
+        "otherCacheIntact": true
+      },
+      {
+        "width": 375,
+        "height": 667,
+        "manifest": true,
+        "offlineReload": true,
+        "localMove": true,
+        "offlineAI": true,
+        "offlineDaily": true,
+        "offlineIntro": true,
+        "backupOffline": true,
+        "savePreserved": true,
+        "otherCacheIntact": true
+      },
+      {
+        "width": 393,
+        "height": 852,
+        "manifest": true,
+        "offlineReload": true,
+        "localMove": true,
+        "offlineAI": true,
+        "offlineDaily": true,
+        "offlineIntro": true,
+        "backupOffline": true,
+        "savePreserved": true,
+        "otherCacheIntact": true
+      },
+      {
+        "updateNoForcedReload": true,
+        "offlineUpdated": true,
+        "errorFallback": true,
+        "savesPreserved": true,
+        "otherCacheIntact": true
+      },
+      {
+        "width": 430,
+        "height": 932,
+        "manifest": true,
+        "offlineReload": true,
+        "localMove": true,
+        "offlineAI": true,
+        "offlineDaily": true,
+        "offlineIntro": true,
+        "backupOffline": true,
+        "savePreserved": true,
+        "otherCacheIntact": true
+      },
+      {
+        "width": 667,
+        "height": 375,
+        "manifest": true,
+        "offlineReload": true,
+        "localMove": true,
+        "offlineAI": true,
+        "offlineDaily": true,
+        "offlineIntro": true,
+        "backupOffline": true,
+        "savePreserved": true,
+        "otherCacheIntact": true
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "manifest": true,
+        "offlineReload": true,
+        "localMove": true,
+        "offlineAI": true,
+        "offlineDaily": true,
+        "offlineIntro": true,
+        "backupOffline": true,
+        "savePreserved": true,
+        "otherCacheIntact": true
+      },
+      {
+        "width": 1280,
+        "height": 900,
+        "manifest": true,
+        "offlineReload": true,
+        "localMove": true,
+        "offlineAI": true,
+        "offlineDaily": true,
+        "offlineIntro": true,
+        "backupOffline": true,
+        "savePreserved": true,
+        "otherCacheIntact": true
+      },
+      {
+        "tacticsOffline": true,
+        "readonly": true
+      },
+      {
+        "freshOfflineNoFalseClaim": true
+      },
+      {
+        "fileStandalone": true
+      }
+    ]
+  }
+}

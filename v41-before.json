@@ -1,0 +1,9 @@
+{
+  "mainBoardArrowRightFrom30": "30",
+  "mainBoardTabStops": 36,
+  "introArrowRight": {
+    "from": "30",
+    "to": "31"
+  },
+  "gap": true
+}

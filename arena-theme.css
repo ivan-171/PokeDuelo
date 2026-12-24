@@ -678,3 +678,14 @@ main>footer.foot #reset{background:#f5ca6f;border-left:4px solid #fff0a9;border-
  .options-paper .options-extras{margin-bottom:2px}
  .options-paper .option-footer{margin:0}
 }
+
+/* V4.1: keyboard cursor is a white four-corner viewfinder, not a move indicator. */
+.key-cursor{display:none;pointer-events:none;position:absolute;inset:5px;z-index:11;background:
+ linear-gradient(#fff,#fff) left top/9px 3px no-repeat,linear-gradient(#fff,#fff) left top/3px 9px no-repeat,
+ linear-gradient(#fff,#fff) right top/9px 3px no-repeat,linear-gradient(#fff,#fff) right top/3px 9px no-repeat,
+ linear-gradient(#fff,#fff) left bottom/9px 3px no-repeat,linear-gradient(#fff,#fff) left bottom/3px 9px no-repeat,
+ linear-gradient(#fff,#fff) right bottom/9px 3px no-repeat,linear-gradient(#fff,#fff) right bottom/3px 9px no-repeat;
+ filter:drop-shadow(1px 0 #101b20) drop-shadow(-1px 0 #101b20) drop-shadow(0 1px #101b20) drop-shadow(0 -1px #101b20)
+}
+.cell:focus-visible>.key-cursor,.lab-cell:focus-visible>.key-cursor{display:block}
+.board .cell:focus-visible:not(.danger):not(.selected),.training-board .cell:focus-visible:not(.danger):not(.selected),.lab-cell:focus-visible{outline:none}

@@ -1,4 +1,4 @@
-# PokéDuelo · 4.0
+# PokéDuelo · 4.1
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -139,3 +139,6 @@ Preferencias agrupadas y estados visibles; instalación opcional con comprobaci�
 
 ## Auditoría integral · 4.0
 Revisión de 20 pantallas y estados en siete tamaños de ventana. Se corrigen recortes del menú y controles en horizontal, se distinguen las dos partidas reales antes de descartar una, se enfoca Cancelar por defecto y se ofrece un acceso explícito a Ver resultado en el HUD cuando termina un encuentro. Sin mecánicas nuevas. Consulta [QA V4.0](QA-v40.md).
+
+## Controles de teclado · 4.1
+Tab entra en el tablero una vez; las flechas recorren sus casillas en el sentido visual (también con giro), y Enter/Espacio seleccionan o intentan la jugada con las mismas reglas que el toque. Cuatro esquinas blancas distinguen el foco de teclado de la selección, jaque y destinos. Los tableros de práctica usan la misma navegación; la repetición sigue siendo de consulta. No cambia ninguna regla ni guardado. Consulta [QA V4.1](QA-v41.md).
