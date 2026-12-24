@@ -1,0 +1,61 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "original": "duel",
+    "swap": true,
+    "restore": true,
+    "thirdCancel": true,
+    "explicitChoice": true,
+    "writeFailure": true,
+    "archive": true
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "original": "cup",
+    "swap": true,
+    "restore": true,
+    "thirdCancel": true,
+    "explicitChoice": true,
+    "writeFailure": false,
+    "archive": true
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "original": "cup",
+    "swap": true,
+    "restore": true,
+    "thirdCancel": true,
+    "explicitChoice": true,
+    "writeFailure": false,
+    "archive": true
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "original": "duel",
+    "swap": true,
+    "restore": true,
+    "thirdCancel": true,
+    "explicitChoice": true,
+    "writeFailure": false,
+    "archive": true
+  },
+  {
+    "level": "easy",
+    "parkedWorker": true,
+    "resumedWorker": true
+  },
+  {
+    "level": "normal",
+    "parkedWorker": true,
+    "resumedWorker": true
+  },
+  {
+    "level": "hard",
+    "parkedWorker": true,
+    "resumedWorker": true
+  }
+]

@@ -1,4 +1,4 @@
-# PokéDuelo · 2.7
+# PokéDuelo · 2.8
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -103,3 +103,6 @@ Estudio de Escaramuza: no integrado; consulta [el protocolo y resultados](SKIRMI
 
 ## Sala de partidas 2.7
 Puedes tener dos partidas: una activa y otra en reserva. Desde **Nueva partida**, elige modalidad/rival. Si hay una partida o Copa en curso y la plaza está libre, «Pausar y empezar» guarda su posición exacta y abre el nuevo duelo. En el menú principal o en Elegir duelo, toca **Continuar reserva** (mini-tablero, rival, jugadas, ronda/puntos si procede): se intercambian ambas si la actual está en curso. Una Copa puede pausarse entre rondas, y la IA no juega mientras está en reserva. Si quieres una tercera con dos partidas pendientes, eliges explícitamente cuál conservar o cancelas. Una partida terminada no ocupa plaza de reserva; permanece en Historial. No se duplican marcadores, progreso ni resultados. Las copias portables versión 2 incluyen ambas plazas; se pueden importar copias de la versión 1 sin perder datos. Todo sigue guardándose localmente; si falla el almacenamiento la operación no se confirma.
+
+## Palmarés 2.8
+En el menú principal, **Medallas**, o Historial → Palmarés. Nueve insignias dibujadas para las tres arenas: gana al menos un duelo independiente contra la IA en Fácil, Normal y Difícil en cada modalidad. No se bloquea el acceso a dificultades ni se exige racha. El botón Siguiente deja preseleccionado un objetivo pendiente, pero tú confirmas la nueva partida. La primera victoria en esa combinación muestra una insignia en el resultado; al conseguir las nueve, aparece Maestro de arenas. No cambian reglas ni fuerza de piezas: la colección se deriva de las victorias acumuladas de Azul contra IA (Conquista incluye las antiguas partidas de la regla 1.0); se muestran victorias y derrotas, no porcentaje de victorias porque no se guardan las tablas acumuladas. No cuentan Copa, local ni tablas. Las victorias antiguas válidas cuentan automáticamente y las copias/restauraciones incluyen los mismos marcadores. Las insignias no tienen coste, caducidad ni ventaja en combate.

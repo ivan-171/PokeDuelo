@@ -1,0 +1,63 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "manifest": true,
+    "offlineReload": true,
+    "localMove": true,
+    "offlineAI": true,
+    "offlineDaily": true,
+    "backupOffline": true,
+    "savePreserved": true,
+    "otherCacheIntact": true
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "manifest": true,
+    "offlineReload": true,
+    "localMove": true,
+    "offlineAI": true,
+    "offlineDaily": true,
+    "backupOffline": true,
+    "savePreserved": true,
+    "otherCacheIntact": true
+  },
+  {
+    "updateNoForcedReload": true,
+    "offlineUpdated": true,
+    "errorFallback": true,
+    "savesPreserved": true,
+    "otherCacheIntact": true
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "manifest": true,
+    "offlineReload": true,
+    "localMove": true,
+    "offlineAI": true,
+    "offlineDaily": true,
+    "backupOffline": true,
+    "savePreserved": true,
+    "otherCacheIntact": true
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "manifest": true,
+    "offlineReload": true,
+    "localMove": true,
+    "offlineAI": true,
+    "offlineDaily": true,
+    "backupOffline": true,
+    "savePreserved": true,
+    "otherCacheIntact": true
+  },
+  {
+    "freshOfflineNoFalseClaim": true
+  },
+  {
+    "fileStandalone": true
+  }
+]

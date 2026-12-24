@@ -1,0 +1,47 @@
+[
+  {
+    "rule": "narrow",
+    "level": "easy",
+    "exactBadge": true
+  },
+  {
+    "rule": "narrow",
+    "level": "normal",
+    "exactBadge": true
+  },
+  {
+    "rule": "narrow",
+    "level": "hard",
+    "exactBadge": true
+  },
+  {
+    "rule": "siege",
+    "level": "easy",
+    "exactBadge": true
+  },
+  {
+    "rule": "siege",
+    "level": "normal",
+    "exactBadge": true
+  },
+  {
+    "rule": "siege",
+    "level": "hard",
+    "exactBadge": true
+  },
+  {
+    "rule": "shrines",
+    "level": "easy",
+    "exactBadge": true
+  },
+  {
+    "rule": "shrines",
+    "level": "normal",
+    "exactBadge": true
+  },
+  {
+    "rule": "shrines",
+    "level": "hard",
+    "exactBadge": true
+  }
+]

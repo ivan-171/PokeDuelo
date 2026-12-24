@@ -1,0 +1,8 @@
+# QA V2.8 — Sala de insignias
+Plan: una insignia por combinación de las tres arenas y tres dificultades, derivada exclusivamente del marcador de victorias en duelos independientes contra IA. No inventar datos ni alterar equilibrio. No ventajas, caducidad ni rachas. Objetivo 9/9; medallas de bronce, plata y oro con emblemas vectoriales originales y estados redundantes.
+- 78 pruebas unitarias, incluidas las nueve combinaciones, primera victoria, repeticiones, derrota, tablas, Copa, local, datos antiguos y copia esquema 1/2.
+- 9 victorias en el navegador (historiales legales de Academia reconstruidos hasta la jugada decisiva); exactamente una insignia correspondiente, incluida victoria por santuarios al comenzar turno. Cinco exclusiones reales: victoria local, victoria Copa, derrota contra IA, tablas por 40 jugadas, repetición de victoria sin nueva insignia.
+- Cuatro recorridos visuales 320×568, 393×852, 844×390 y 1280×900, título, 0/9, indicador de nueva insignia, 9/9, preselección siguiente, revisión historial, persistencia y recarga sin repetir anuncio. Revisadas capturas; todos los nueve espacios y botones visibles; controles >=44 px (tolerancia subpíxel). No probado en iPhone físico.
+- 4 intercambios/3 niveles IA, 4 copias con reserva y recuperación, 9 migraciones, foco y pausa de IA, PWA offline con palmarés, actualización simulada y caché de otro juego intacta.
+- Hash idéntico motor, IA, Copa, Academia, y backup respecto a 2.7. No se añade campo al guardado y no se cambia ningún marcador.
+- 30 configuraciones de duelo/modalidad, tres rivales IA, navegación y persistencia superadas.
