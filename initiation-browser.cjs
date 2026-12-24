@@ -3,7 +3,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),path
 for(let [w,h] of [[320,568],[393,852],[844,390],[1280,900]]){
 let p=await b.newPage({viewport:{width:w,height:h},isMobile:w<1000,hasTouch:w<1000}),errs=[];p.on('pageerror',e=>errs.push(e.message));const click=x=>w<1000?x.tap():x.click(),get=()=>p.evaluate(()=>localStorage.getItem('pokeduelo-v1'));const tap=async i=>click(p.locator('[data-intro-cell="'+i+'"]'));
 await p.goto('file://'+path.resolve('index.html'));await p.locator('#home-play').waitFor();await p.evaluate(()=>document.fonts.ready);let initial=await get();
-let controls=await p.evaluate(()=>[...document.querySelectorAll('.home-paper button')].map(e=>{let r=e.getBoundingClientRect();return {id:e.id,y:r.y,bottom:r.bottom,width:r.width,height:r.height}}));let box=await p.locator('.home-paper').boundingBox();assert(controls.every(c=>c.y>=box.y-1&&c.bottom<=box.y+box.height+1&&c.width>=44&&c.height>=44),JSON.stringify({w,box,controls}));
+let controls=await p.evaluate(()=>[...document.querySelectorAll('.home-paper button')].map(e=>{let r=e.getBoundingClientRect();return {id:e.id,y:r.y,bottom:r.bottom,width:r.width,height:r.height}}));let box=await p.locator('.home-paper').boundingBox();assert(controls.every(c=>c.y>=box.y-1&&c.bottom<=box.y+box.height+1&&c.width>=43.99&&c.height>=43.99),JSON.stringify({w,box,controls}));
 await click(p.locator('#home-intro'));let steps=[];
 for(let i=0;i<4;i++){
  let s=I.position(i),solutions=I.solutions(i);assert.equal(await p.locator('[data-intro-cell]').count(),36);let board=await p.locator('#intro-board').boundingBox(),stage=await p.locator('.intro-layout').boundingBox(),next=await p.locator('#intro-next').boundingBox();

@@ -634,3 +634,47 @@ main>footer.foot #reset{background:#f5ca6f;border-left:4px solid #fff0a9;border-
 @media(orientation:landscape) and (max-height:550px){.backup-paper{width:min(100%,720px);max-height:96dvh;padding:8px 10px}.backup-paper .backup-compare{gap:6px}.backup-paper .backup-boardline{grid-template-columns:43px minmax(0,1fr);padding:1px 0 3px}.backup-boardline .archive-mini{width:43px;height:43px}.backup-paper .backup-caution{margin:3px 0}.backup-paper .option-footer{margin:0}.options-paper .option-row{min-height:58px}.options-paper .option-footer{margin-top:3px}}
 .backup-paper .backup-confirm-actions #backup-export{grid-column:1/-1;margin:0}
 @media(min-width:650px){.backup-paper .backup-confirm-actions{grid-template-columns:1fr 1fr 2fr}.backup-paper .backup-confirm-actions #backup-export{grid-column:auto}}
+
+/* V4.0: cross-screen fit and intentional save-slot choices. */
+.room-paper{border-radius:1px;border-color:#78998e;background:#16363c;box-shadow:0 5px #071e23,inset 0 0 0 3px #102e35;max-height:96dvh}
+.room-heading{border-bottom:1px solid #729486;padding-bottom:5px}.room-heading h2{margin:2px 0}.room-heading p{margin:4px 0;color:#ffd2c6;font-size:13px}
+.room-choice .room-save-choice{grid-template-columns:58px minmax(0,1fr);align-items:center;gap:8px;min-height:84px;background:#24464a;border:0;border-left:3px solid #d5bd85;border-bottom:1px solid #78998e;border-radius:0;padding:7px;box-shadow:none}
+.room-save-choice .archive-mini{width:58px;height:58px;--discipline:#edcd85}.room-save-choice>span:last-child{display:grid;gap:3px}.room-save-choice .room-slot{font:700 10px/1 Arial,sans-serif;color:#c1d9cc;letter-spacing:.6px}.room-match-detail{font:12px/1.2 Arial,sans-serif;color:#e3ece0}.room-save-choice .room-discard{color:#ffd2c6;font:700 12px/1.2 Arial,sans-serif}.room-paper #room-cancel{border-radius:0;margin:3px 0 0}
+.result-reopen{display:flex;align-items:center;justify-content:flex-start;gap:6px;min-height:44px;width:100%;padding:2px 4px;color:#ffe0a2;background:transparent;border:0;border-radius:0;text-align:left}.result-reopen .glyph{width:27px;height:27px;flex-shrink:0}.result-reopen>span{display:grid;gap:2px;min-width:0}.result-reopen small{font:11px/1.1 Arial,sans-serif;color:#dce7dc}.result-reopen i{font:700 24px/1 var(--head);font-style:normal;margin-left:auto}
+@media(orientation:landscape) and (max-height:550px){
+ main{height:100dvh;min-height:0;grid-template-rows:auto auto minmax(0,1fr) auto;gap:5px 7px}
+ main>.arena{grid-row:1/5}
+ main>footer.foot{grid-row:3/5;align-self:end;margin:0}
+ main>.inspector{grid-row:3/4;align-self:start}
+ main>#cup-strip:not([hidden]){grid-column:3;grid-row:4;align-self:end}
+ main>.player .captured{flex-wrap:wrap;overflow:visible;gap:2px}
+ main>.player .capture-tray{flex-wrap:wrap}
+ main>.player .objective-progress{max-width:100%;gap:2px}
+ main>.player .objective-stat{font-size:11px}
+ .home-paper:has(.reserve-ticket){padding:8px 10px;gap:4px 16px}
+ .home-paper:has(.reserve-ticket) .home-nav-kicker{margin:2px 0}
+ .home-paper:has(.reserve-ticket) .home-main{min-height:48px;padding:4px 8px;margin-bottom:2px}
+ .home-paper:has(.reserve-ticket) .reserve-ticket{min-height:54px;padding:3px 6px}
+ .home-paper:has(.reserve-ticket) .home-line{min-height:44px;padding:4px 6px}
+ .home-paper:has(.reserve-ticket) .home-tools{margin:3px 0 0}
+ .backup-paper:has(#backup-import) .backup-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-content:start;align-items:start;gap:4px 10px}
+ .backup-paper:has(#backup-import) .backup-current{grid-column:1;grid-row:1/5;align-self:start}
+ .backup-paper:has(#backup-import) #backup-export,.backup-paper:has(#backup-import) .backup-action,.backup-paper:has(#backup-import) #backup-status{grid-column:2;width:100%}
+ .room-paper{width:min(100%,700px);padding:10px}
+ .room-choice{grid-template-columns:1fr 1fr;gap:5px;margin:6px 0}
+ .room-choice .room-save-choice{grid-template-columns:48px minmax(0,1fr);padding:5px;gap:5px}
+ .room-save-choice .archive-mini{width:48px;height:48px}
+}
+@media(orientation:landscape) and (max-height:430px){
+ .options-paper{padding:8px 10px}
+ .options-paper .options-heading{padding-bottom:3px}
+ .options-paper .options-heading h2{font-size:24px;margin:0}
+ .options-paper .options-heading p{margin:2px 0}
+ .options-paper .options-section{padding:3px 0 1px}
+ .options-paper .options-list{gap:0 10px;margin-bottom:3px}
+ .options-paper .option-row,.options-paper:has(.app-option) .option-row{min-height:54px;padding:3px 5px}
+ .options-paper .option-row strong{font-size:18px}
+ .options-paper .option-row small{font-size:11px;margin-top:2px}
+ .options-paper .options-extras{margin-bottom:2px}
+ .options-paper .option-footer{margin:0}
+}

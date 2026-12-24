@@ -1,0 +1,638 @@
+{
+  "final-release-smoke": {
+    "firstVisit": true,
+    "localMove": true,
+    "fullAiDuel": {
+      "plies": 27,
+      "over": true,
+      "winner": "a",
+      "reason": "mate",
+      "check": true
+    },
+    "archive": true,
+    "medal": 1,
+    "analysis": true,
+    "reserveRestored": true,
+    "returnVisit": true,
+    "academy": true,
+    "daily": true
+  },
+  "final-room-cup": [
+    {
+      "r": 0,
+      "variant": "narrow",
+      "opener": "a",
+      "terminal": {
+        "over": true,
+        "winner": "a",
+        "reason": "breakthrough",
+        "check": false
+      },
+      "plies": 29,
+      "score": {
+        "a": 2,
+        "b": 0
+      }
+    },
+    {
+      "r": 1,
+      "variant": "narrow",
+      "opener": "b",
+      "terminal": {
+        "over": true,
+        "winner": "b",
+        "reason": "breakthrough",
+        "check": false
+      },
+      "plies": 27,
+      "score": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    {
+      "r": 2,
+      "variant": "siege",
+      "opener": "a",
+      "terminal": {
+        "over": true,
+        "winner": "a",
+        "reason": "siege",
+        "check": false
+      },
+      "plies": 13,
+      "score": {
+        "a": 4,
+        "b": 2
+      }
+    },
+    {
+      "r": 3,
+      "variant": "siege",
+      "opener": "b",
+      "terminal": {
+        "over": true,
+        "winner": "b",
+        "reason": "siege",
+        "check": false
+      },
+      "plies": 11,
+      "score": {
+        "a": 4,
+        "b": 4
+      }
+    },
+    {
+      "r": 4,
+      "variant": "shrines",
+      "opener": "a",
+      "terminal": {
+        "over": true,
+        "winner": "a",
+        "reason": "mate",
+        "check": true
+      },
+      "plies": 25,
+      "score": {
+        "a": 6,
+        "b": 4
+      }
+    },
+    {
+      "r": 5,
+      "variant": "shrines",
+      "opener": "b",
+      "terminal": {
+        "over": true,
+        "winner": "a",
+        "reason": "shrines",
+        "check": false
+      },
+      "plies": 13,
+      "score": {
+        "a": 8,
+        "b": 4
+      }
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "cupAI": true,
+      "passed": true
+    },
+    {
+      "w": 844,
+      "h": 390,
+      "cupAI": true,
+      "passed": true
+    },
+    {
+      "w": 1280,
+      "h": 900,
+      "cupAI": true,
+      "passed": true
+    }
+  ],
+  "final-room-result-direct": [
+    {
+      "width": 320,
+      "height": 568,
+      "safeDefaultFocus": true,
+      "enterCancels": true,
+      "previewSquares": 72,
+      "terminalReopened": true,
+      "logPreserved": true
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "safeDefaultFocus": true,
+      "enterCancels": true,
+      "previewSquares": 72,
+      "terminalReopened": true,
+      "logPreserved": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "safeDefaultFocus": true,
+      "enterCancels": true,
+      "previewSquares": 72,
+      "terminalReopened": true,
+      "logPreserved": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "safeDefaultFocus": true,
+      "enterCancels": true,
+      "previewSquares": 72,
+      "terminalReopened": true,
+      "logPreserved": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "safeDefaultFocus": true,
+      "enterCancels": true,
+      "previewSquares": 72,
+      "terminalReopened": true,
+      "logPreserved": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "safeDefaultFocus": true,
+      "enterCancels": true,
+      "previewSquares": 72,
+      "terminalReopened": true,
+      "logPreserved": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "safeDefaultFocus": true,
+      "enterCancels": true,
+      "previewSquares": 72,
+      "terminalReopened": true,
+      "logPreserved": true
+    }
+  ],
+  "final-room-backup-browser": [
+    {
+      "width": 320,
+      "height": 568,
+      "download": true,
+      "preview": true,
+      "cancel": true,
+      "invalidRejected": 3,
+      "restore": true,
+      "recovery": true,
+      "reload": true,
+      "writeFailure": false,
+      "cup": false,
+      "terminal": false
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "download": true,
+      "preview": true,
+      "cancel": true,
+      "invalidRejected": 3,
+      "restore": true,
+      "recovery": true,
+      "reload": true,
+      "writeFailure": true,
+      "cup": true,
+      "terminal": false
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "download": true,
+      "preview": true,
+      "cancel": true,
+      "invalidRejected": 3,
+      "restore": true,
+      "recovery": true,
+      "reload": true,
+      "writeFailure": false,
+      "cup": false,
+      "terminal": false
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "download": true,
+      "preview": true,
+      "cancel": true,
+      "invalidRejected": 3,
+      "restore": true,
+      "recovery": true,
+      "reload": true,
+      "writeFailure": false,
+      "cup": false,
+      "terminal": true
+    }
+  ],
+  "final-pwa-browser-v40": [
+    {
+      "width": 320,
+      "height": 568,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "updateNoForcedReload": true,
+      "offlineUpdated": true,
+      "errorFallback": true,
+      "savesPreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "tacticsOffline": true,
+      "readonly": true
+    },
+    {
+      "freshOfflineNoFalseClaim": true
+    },
+    {
+      "fileStandalone": true
+    }
+  ],
+  "final-initiation-browser": [
+    {
+      "w": 320,
+      "h": 568,
+      "controlCount": 9,
+      "steps": [
+        {
+          "i": 0,
+          "fullyVisible": true,
+          "solutions": 2
+        },
+        {
+          "i": 1,
+          "fullyVisible": true,
+          "solutions": 1
+        },
+        {
+          "i": 2,
+          "fullyVisible": true,
+          "solutions": 7
+        },
+        {
+          "i": 3,
+          "fullyVisible": true,
+          "solutions": 2
+        }
+      ],
+      "guideExit": true,
+      "saveUnchanged": true,
+      "returnDirect": true
+    },
+    {
+      "w": 393,
+      "h": 852,
+      "controlCount": 9,
+      "steps": [
+        {
+          "i": 0,
+          "fullyVisible": true,
+          "solutions": 2
+        },
+        {
+          "i": 1,
+          "fullyVisible": true,
+          "solutions": 1
+        },
+        {
+          "i": 2,
+          "fullyVisible": true,
+          "solutions": 7
+        },
+        {
+          "i": 3,
+          "fullyVisible": true,
+          "solutions": 2
+        }
+      ],
+      "guideExit": true,
+      "saveUnchanged": true,
+      "returnDirect": true
+    },
+    {
+      "w": 844,
+      "h": 390,
+      "controlCount": 9,
+      "steps": [
+        {
+          "i": 0,
+          "fullyVisible": true,
+          "solutions": 2
+        },
+        {
+          "i": 1,
+          "fullyVisible": true,
+          "solutions": 1
+        },
+        {
+          "i": 2,
+          "fullyVisible": true,
+          "solutions": 7
+        },
+        {
+          "i": 3,
+          "fullyVisible": true,
+          "solutions": 2
+        }
+      ],
+      "guideExit": true,
+      "saveUnchanged": true,
+      "returnDirect": true
+    },
+    {
+      "w": 1280,
+      "h": 900,
+      "controlCount": 9,
+      "steps": [
+        {
+          "i": 0,
+          "fullyVisible": true,
+          "solutions": 2
+        },
+        {
+          "i": 1,
+          "fullyVisible": true,
+          "solutions": 1
+        },
+        {
+          "i": 2,
+          "fullyVisible": true,
+          "solutions": 7
+        },
+        {
+          "i": 3,
+          "fullyVisible": true,
+          "solutions": 2
+        }
+      ],
+      "guideExit": true,
+      "saveUnchanged": true,
+      "returnDirect": true
+    }
+  ],
+  "final-room-contrast": {
+    "samples": 14,
+    "min": 6.86,
+    "out": [
+      {
+        "selector": "#modal-title",
+        "txt": "Dos partidas en curso",
+        "ratio": 11.33
+      },
+      {
+        "selector": ".room-heading p",
+        "txt": "Elige la que conservas. L",
+        "ratio": 9.4
+      },
+      {
+        "selector": ".room-slot",
+        "txt": "PARTIDA ACTUAL",
+        "ratio": 6.86
+      },
+      {
+        "selector": ".room-slot",
+        "txt": "EN RESERVA",
+        "ratio": 6.86
+      },
+      {
+        "selector": ".room-save-choice strong",
+        "txt": "Conservar Copa · ronda 2/",
+        "ratio": 8.5
+      },
+      {
+        "selector": ".room-save-choice strong",
+        "txt": "Conservar Santuarios",
+        "ratio": 8.5
+      },
+      {
+        "selector": ".room-match-detail",
+        "txt": "2 jugadores · 5 jugadas ·",
+        "ratio": 8.46
+      },
+      {
+        "selector": ".room-match-detail",
+        "txt": "2 jugadores · 5 jugadas ·",
+        "ratio": 8.46
+      },
+      {
+        "selector": ".room-discard",
+        "txt": "Descarta Santuarios",
+        "ratio": 7.46
+      },
+      {
+        "selector": ".room-discard",
+        "txt": "Descarta Copa · ronda 2/6",
+        "ratio": 7.46
+      },
+      {
+        "selector": "#room-cancel",
+        "txt": "Cancelar · seguir jugando",
+        "ratio": 9.47
+      },
+      {
+        "selector": "#result-reopen strong",
+        "txt": "Ver resultado",
+        "ratio": 9.6
+      },
+      {
+        "selector": "#result-reopen small",
+        "txt": "Triple repetición",
+        "ratio": 8.85
+      },
+      {
+        "selector": "#result-reopen i",
+        "txt": "›",
+        "ratio": 8.81
+      }
+    ]
+  },
+  "keyboard-gap": {
+    "mainBoardArrowRightFrom30": "30",
+    "mainBoardTabStops": 36,
+    "introArrowRight": {
+      "from": "30",
+      "to": "31"
+    },
+    "gap": true
+  },
+  "suites_passed": [
+    "release-smoke.cjs",
+    "room-cup.cjs",
+    "room-browser.cjs",
+    "room-result-v40.cjs",
+    "initiation-browser.cjs",
+    "settings-v39.cjs",
+    "room-backup-browser.cjs",
+    "options-browser.cjs",
+    "guide-v38.cjs",
+    "academy-v36.cjs",
+    "archive-v37.cjs",
+    "medals-browser.cjs",
+    "pwa-browser-v40.cjs",
+    "hud-real-v40.cjs",
+    "room-contrast-v40.cjs",
+    "final-variant-test.js",
+    "cup-test.js",
+    "daily-test.js",
+    "training-test.js",
+    "backup-test-v27.js",
+    "replay-test.js",
+    "bot-test.js",
+    "medals-test.cjs"
+  ],
+  "hud_views": [
+    {
+      "width": 320,
+      "height": 568,
+      "checks": 22
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "checks": 22
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "checks": 22
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "checks": 22
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "checks": 22
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "checks": 22
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "checks": 22
+    }
+  ]
+}

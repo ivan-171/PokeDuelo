@@ -30,4 +30,5 @@
 29. V3.7: archivo de duelos con posiciones finales reales, reproducción con tablero íntegro, equipo de cada jugada y cronología accesible, regreso a la fila consultada.
 30. V3.8: guía visual del objetivo, corrección de la vista Conquista 1.0, laboratorio con coordenadas y tablero íntegro, reglas concisas sin alterar la práctica.
 31. V3.9: ajustes e instalación coherentes con la consola, comparación gráfica de copias reales, aviso y acciones de recuperación siempre visibles.
-32. Cada iteración vuelve al análisis: desarrollar, probar reglas, validar interacción móvil realista, inspeccionar capturas, comparar métricas con la versión anterior, desplegar y verificar Pages. Mantener el proyecto separado de PokeChess y respetar los datos guardados. Continuar mientras el usuario quiera y el presupuesto de uso de Dot lo permita.
+32. V4.0: auditoría integral y corrección de recortes horizontales, elección segura de guardado y retorno claro al resultado.
+33. Cada iteración vuelve al análisis: desarrollar, probar reglas, validar interacción móvil realista, inspeccionar capturas, comparar métricas con la versión anterior, desplegar y verificar Pages. Mantener el proyecto separado de PokeChess y respetar los datos guardados. Continuar mientras el usuario quiera y el presupuesto de uso de Dot lo permita.

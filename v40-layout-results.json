@@ -1,0 +1,111 @@
+{
+  "before": {
+    "scenes": 140,
+    "controls_checked": 917,
+    "boards_checked": 42,
+    "defects": [
+      {
+        "width": 667,
+        "height": 375,
+        "scene": "board-first",
+        "controls": [
+          {
+            "id": "archive",
+            "x": 10,
+            "y": 337,
+            "w": 83,
+            "h": 44,
+            "clipped": true
+          },
+          {
+            "id": "sound",
+            "x": 94,
+            "y": 337,
+            "w": 83,
+            "h": 44,
+            "clipped": true
+          }
+        ],
+        "boards": []
+      },
+      {
+        "width": 667,
+        "height": 375,
+        "scene": "title-reserve",
+        "controls": [
+          {
+            "id": "home-history",
+            "x": 329,
+            "y": 330,
+            "w": 79,
+            "h": 44,
+            "clipped": true
+          },
+          {
+            "id": "home-guide",
+            "x": 409,
+            "y": 330,
+            "w": 79,
+            "h": 44,
+            "clipped": true
+          },
+          {
+            "id": "home-medals",
+            "x": 488,
+            "y": 330,
+            "w": 79,
+            "h": 44,
+            "clipped": true
+          },
+          {
+            "id": "home-options",
+            "x": 568,
+            "y": 330,
+            "w": 80,
+            "h": 44,
+            "clipped": true
+          }
+        ],
+        "boards": []
+      },
+      {
+        "width": 667,
+        "height": 375,
+        "scene": "backup",
+        "controls": [
+          {
+            "id": "backup-import",
+            "x": 23,
+            "y": 292,
+            "w": 621,
+            "h": 44,
+            "clipped": true
+          }
+        ],
+        "boards": []
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "scene": "backup",
+        "controls": [
+          {
+            "id": "backup-import",
+            "x": 110,
+            "y": 292,
+            "w": 624,
+            "h": 44,
+            "clipped": true
+          }
+        ],
+        "boards": []
+      }
+    ]
+  },
+  "after": {
+    "scenes": 140,
+    "controls_checked": 917,
+    "boards_checked": 42,
+    "defects": []
+  }
+}
