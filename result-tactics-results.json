@@ -1,0 +1,32 @@
+[
+  {
+    "key": "no-events",
+    "events": 0,
+    "cup": false,
+    "readonly": true
+  },
+  {
+    "key": "no-defense",
+    "events": 2,
+    "cup": false,
+    "readonly": true
+  },
+  {
+    "key": "narrow-executed",
+    "events": 2,
+    "cup": true,
+    "readonly": true
+  },
+  {
+    "key": "shrine-other-turn",
+    "events": 1,
+    "cup": false,
+    "readonly": true
+  },
+  {
+    "key": "long-report",
+    "events": 28,
+    "cup": false,
+    "readonly": true
+  }
+]

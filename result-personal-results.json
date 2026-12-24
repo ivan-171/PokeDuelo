@@ -1,0 +1,62 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "rule": "wide",
+    "team": "b",
+    "kind": "missed",
+    "solutions": 2,
+    "multipleAccepted": true,
+    "wrong": true,
+    "hint": true,
+    "retry": true,
+    "valid": true,
+    "readonly": true,
+    "keyboard": false
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "rule": "siege",
+    "team": "b",
+    "kind": "defense",
+    "solutions": 3,
+    "multipleAccepted": true,
+    "wrong": true,
+    "hint": true,
+    "retry": true,
+    "valid": true,
+    "readonly": true,
+    "keyboard": false
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "rule": "shrines",
+    "team": "a",
+    "kind": "defense",
+    "solutions": 2,
+    "multipleAccepted": true,
+    "wrong": true,
+    "hint": true,
+    "retry": true,
+    "valid": true,
+    "readonly": true,
+    "keyboard": false
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "rule": "narrow",
+    "team": "b",
+    "kind": "missed",
+    "solutions": 1,
+    "multipleAccepted": false,
+    "wrong": true,
+    "hint": true,
+    "retry": true,
+    "valid": true,
+    "readonly": true,
+    "keyboard": true
+  }
+]

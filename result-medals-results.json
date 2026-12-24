@@ -1,0 +1,42 @@
+[
+  {
+    "w": 320,
+    "h": 568,
+    "mode": "narrow",
+    "level": "easy",
+    "badge": true,
+    "preserved": true,
+    "layout": true,
+    "finalGoal": false
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "mode": "siege",
+    "level": "normal",
+    "badge": true,
+    "preserved": true,
+    "layout": true,
+    "finalGoal": false
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "mode": "shrines",
+    "level": "hard",
+    "badge": true,
+    "preserved": true,
+    "layout": true,
+    "finalGoal": false
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "mode": "narrow",
+    "level": "hard",
+    "badge": true,
+    "preserved": true,
+    "layout": true,
+    "finalGoal": true
+  }
+]

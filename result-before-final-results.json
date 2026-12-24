@@ -1,0 +1,1166 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "key": "win",
+    "st": {
+      "over": true,
+      "winner": "a",
+      "reason": "siege",
+      "check": false
+    },
+    "points": null,
+    "title": "¡HAS GANADO!",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 272,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 133,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 133,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "key": "loss",
+    "st": {
+      "over": true,
+      "winner": "b",
+      "reason": "mate",
+      "check": true
+    },
+    "points": null,
+    "title": "GANA LA IA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 272,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 133,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 133,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "key": "draw",
+    "st": {
+      "over": true,
+      "winner": null,
+      "reason": "quiet",
+      "check": false
+    },
+    "points": null,
+    "title": "TABLAS",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 272,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 133,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 133,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "key": "local-red",
+    "st": {
+      "over": true,
+      "winner": "b",
+      "reason": "breakthrough",
+      "check": false
+    },
+    "points": null,
+    "title": "ROJO GANA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 272,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 133,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 133,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "key": "shrines",
+    "st": {
+      "over": true,
+      "winner": "a",
+      "reason": "shrines",
+      "check": false
+    },
+    "points": null,
+    "title": "¡HAS GANADO!",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 272,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 133,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 133,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "key": "cup-round",
+    "st": {
+      "over": true,
+      "winner": "b",
+      "reason": "mate",
+      "check": true
+    },
+    "points": {
+      "a": 0,
+      "b": 2
+    },
+    "title": "ROJO GANA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 272,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 87,
+        "height": 61
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 87,
+        "height": 61
+      },
+      {
+        "id": "cup-menu",
+        "within": true,
+        "width": 87,
+        "height": 61
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "key": "cup-final",
+    "st": {
+      "over": true,
+      "winner": "b",
+      "reason": "shrines",
+      "check": false
+    },
+    "points": {
+      "a": 8,
+      "b": 4
+    },
+    "title": "AZUL GANA LA COPA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 272,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 87,
+        "height": 61
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 87,
+        "height": 61
+      },
+      {
+        "id": "cup-menu",
+        "within": true,
+        "width": 87,
+        "height": 61
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "key": "cup-draw",
+    "st": {
+      "over": true,
+      "winner": null,
+      "reason": "quiet",
+      "check": false
+    },
+    "points": {
+      "a": 6,
+      "b": 6
+    },
+    "title": "COPA EMPATADA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 272,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 87,
+        "height": 61
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 87,
+        "height": 61
+      },
+      {
+        "id": "cup-menu",
+        "within": true,
+        "width": 87,
+        "height": 61
+      }
+    ]
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "key": "win",
+    "st": {
+      "over": true,
+      "winner": "a",
+      "reason": "siege",
+      "check": false
+    },
+    "points": null,
+    "title": "¡HAS GANADO!",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 339,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 167,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 167,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "key": "loss",
+    "st": {
+      "over": true,
+      "winner": "b",
+      "reason": "mate",
+      "check": true
+    },
+    "points": null,
+    "title": "GANA LA IA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 339,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 167,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 167,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "key": "draw",
+    "st": {
+      "over": true,
+      "winner": null,
+      "reason": "quiet",
+      "check": false
+    },
+    "points": null,
+    "title": "TABLAS",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 339,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 167,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 167,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "key": "local-red",
+    "st": {
+      "over": true,
+      "winner": "b",
+      "reason": "breakthrough",
+      "check": false
+    },
+    "points": null,
+    "title": "ROJO GANA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 339,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 167,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 167,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "key": "shrines",
+    "st": {
+      "over": true,
+      "winner": "a",
+      "reason": "shrines",
+      "check": false
+    },
+    "points": null,
+    "title": "¡HAS GANADO!",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 339,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 167,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 167,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "key": "cup-round",
+    "st": {
+      "over": true,
+      "winner": "b",
+      "reason": "mate",
+      "check": true
+    },
+    "points": {
+      "a": 0,
+      "b": 2
+    },
+    "title": "ROJO GANA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 339,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 110,
+        "height": 46
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 110,
+        "height": 46
+      },
+      {
+        "id": "cup-menu",
+        "within": true,
+        "width": 110,
+        "height": 46
+      }
+    ]
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "key": "cup-final",
+    "st": {
+      "over": true,
+      "winner": "b",
+      "reason": "shrines",
+      "check": false
+    },
+    "points": {
+      "a": 8,
+      "b": 4
+    },
+    "title": "AZUL GANA LA COPA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 339,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 110,
+        "height": 46
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 110,
+        "height": 46
+      },
+      {
+        "id": "cup-menu",
+        "within": true,
+        "width": 110,
+        "height": 46
+      }
+    ]
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "key": "cup-draw",
+    "st": {
+      "over": true,
+      "winner": null,
+      "reason": "quiet",
+      "check": false
+    },
+    "points": {
+      "a": 6,
+      "b": 6
+    },
+    "title": "COPA EMPATADA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 339,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 110,
+        "height": 46
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 110,
+        "height": 46
+      },
+      {
+        "id": "cup-menu",
+        "within": true,
+        "width": 110,
+        "height": 46
+      }
+    ]
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "key": "win",
+    "st": {
+      "over": true,
+      "winner": "a",
+      "reason": "siege",
+      "check": false
+    },
+    "points": null,
+    "title": "¡HAS GANADO!",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 406,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 200,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 200,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "key": "loss",
+    "st": {
+      "over": true,
+      "winner": "b",
+      "reason": "mate",
+      "check": true
+    },
+    "points": null,
+    "title": "GANA LA IA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 406,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 200,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 200,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "key": "draw",
+    "st": {
+      "over": true,
+      "winner": null,
+      "reason": "quiet",
+      "check": false
+    },
+    "points": null,
+    "title": "TABLAS",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 406,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 200,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 200,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "key": "local-red",
+    "st": {
+      "over": true,
+      "winner": "b",
+      "reason": "breakthrough",
+      "check": false
+    },
+    "points": null,
+    "title": "ROJO GANA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 406,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 200,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 200,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "key": "shrines",
+    "st": {
+      "over": true,
+      "winner": "a",
+      "reason": "shrines",
+      "check": false
+    },
+    "points": null,
+    "title": "¡HAS GANADO!",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 406,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 200,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 200,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "key": "cup-round",
+    "st": {
+      "over": true,
+      "winner": "b",
+      "reason": "mate",
+      "check": true
+    },
+    "points": {
+      "a": 0,
+      "b": 2
+    },
+    "title": "ROJO GANA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 406,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 132,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 132,
+        "height": 44
+      },
+      {
+        "id": "cup-menu",
+        "within": true,
+        "width": 132,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "key": "cup-final",
+    "st": {
+      "over": true,
+      "winner": "b",
+      "reason": "shrines",
+      "check": false
+    },
+    "points": {
+      "a": 8,
+      "b": 4
+    },
+    "title": "AZUL GANA LA COPA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 406,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 132,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 132,
+        "height": 44
+      },
+      {
+        "id": "cup-menu",
+        "within": true,
+        "width": 132,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "key": "cup-draw",
+    "st": {
+      "over": true,
+      "winner": null,
+      "reason": "quiet",
+      "check": false
+    },
+    "points": {
+      "a": 6,
+      "b": 6
+    },
+    "title": "COPA EMPATADA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 406,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 132,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 132,
+        "height": 44
+      },
+      {
+        "id": "cup-menu",
+        "within": true,
+        "width": 132,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "key": "win",
+    "st": {
+      "over": true,
+      "winner": "a",
+      "reason": "siege",
+      "check": false
+    },
+    "points": null,
+    "title": "¡HAS GANADO!",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 406,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 200,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 200,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "key": "loss",
+    "st": {
+      "over": true,
+      "winner": "b",
+      "reason": "mate",
+      "check": true
+    },
+    "points": null,
+    "title": "GANA LA IA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 406,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 200,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 200,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "key": "draw",
+    "st": {
+      "over": true,
+      "winner": null,
+      "reason": "quiet",
+      "check": false
+    },
+    "points": null,
+    "title": "TABLAS",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 406,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 200,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 200,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "key": "local-red",
+    "st": {
+      "over": true,
+      "winner": "b",
+      "reason": "breakthrough",
+      "check": false
+    },
+    "points": null,
+    "title": "ROJO GANA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 406,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 200,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 200,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "key": "shrines",
+    "st": {
+      "over": true,
+      "winner": "a",
+      "reason": "shrines",
+      "check": false
+    },
+    "points": null,
+    "title": "¡HAS GANADO!",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 406,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 200,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 200,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "key": "cup-round",
+    "st": {
+      "over": true,
+      "winner": "b",
+      "reason": "mate",
+      "check": true
+    },
+    "points": {
+      "a": 0,
+      "b": 2
+    },
+    "title": "ROJO GANA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 406,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 132,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 132,
+        "height": 44
+      },
+      {
+        "id": "cup-menu",
+        "within": true,
+        "width": 132,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "key": "cup-final",
+    "st": {
+      "over": true,
+      "winner": "b",
+      "reason": "shrines",
+      "check": false
+    },
+    "points": {
+      "a": 8,
+      "b": 4
+    },
+    "title": "AZUL GANA LA COPA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 406,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 132,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 132,
+        "height": 44
+      },
+      {
+        "id": "cup-menu",
+        "within": true,
+        "width": 132,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "key": "cup-draw",
+    "st": {
+      "over": true,
+      "winner": null,
+      "reason": "quiet",
+      "check": false
+    },
+    "points": {
+      "a": 6,
+      "b": 6
+    },
+    "title": "COPA EMPATADA",
+    "result": [
+      {
+        "id": "again",
+        "within": true,
+        "width": 406,
+        "height": 48
+      },
+      {
+        "id": "review-current",
+        "within": true,
+        "width": 132,
+        "height": 44
+      },
+      {
+        "id": "look",
+        "within": true,
+        "width": 132,
+        "height": 44
+      },
+      {
+        "id": "cup-menu",
+        "within": true,
+        "width": 132,
+        "height": 44
+      }
+    ]
+  }
+]

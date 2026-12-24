@@ -1,0 +1,38 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "keyboard": true,
+    "contrastMin": 6.62,
+    "samples": 18,
+    "reducedMotion": true,
+    "saveUnchanged": true
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "keyboard": true,
+    "contrastMin": 6.62,
+    "samples": 18,
+    "reducedMotion": true,
+    "saveUnchanged": true
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "keyboard": true,
+    "contrastMin": 6.62,
+    "samples": 18,
+    "reducedMotion": true,
+    "saveUnchanged": true
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "keyboard": true,
+    "contrastMin": 6.62,
+    "samples": 18,
+    "reducedMotion": true,
+    "saveUnchanged": true
+  }
+]
