@@ -1,4 +1,4 @@
-# PokéDuelo · 2.4
+# PokéDuelo · 2.5
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -93,3 +93,6 @@ Pulsa **Jugadas** en la banda de información del tablero. Puedes consultar la p
 En Safari iPhone abre [PokéDuelo](https://ivan-171.github.io/PokeDuelo/), Compartir → Añadir a pantalla de inicio y, si aparece, activa Abrir como app web. En Android o escritorio usa la opción de instalación del navegador. La ayuda está en Menú → Opciones → Instalar / sin conexión. Tras abrir con internet y confirmar que figura «Listo para abrir sin conexión», podrás reabrir el juego aunque no haya red mientras el dispositivo conserve la caché. Los duelos, IA local, Academia y retos diarios no dependen de servicios externos.
 El guardado sigue siendo local; la versión instalada y el navegador pueden tener guardados independientes. El HTML descargado continúa siendo totalmente autocontenido. Las actualizaciones llegan al reabrir en línea, sin recargar forzosamente ni tocar los guardados.
 Fuentes: [Apple: añadir web a pantalla de inicio](https://support.apple.com/es-es/guide/iphone/iphea86e5236/ios), [Chrome: depuración de apps web](https://developer.chrome.com/docs/devtools/progressive-web-apps).
+
+## Copias locales 2.5
+En Menú → Opciones → Copias, descarga un archivo JSON de tu guardado completo (duelo, marcadores, Copa, archivo, Academia, diario y opciones). Para trasladarlo a otra instalación, abre Copias allí, importa el archivo y revisa ambos resúmenes antes de pulsar «Reemplazar guardado». El guardado del dispositivo se sustituye, no se combina; el anterior queda en una única recuperación local. Puedes descargar el actual antes de sustituirlo. No se envía nada a un servidor; tanto la exportación como la restauración funcionan offline. Solo se aceptan copias válidas y de formato compatible de hasta 256 KiB. No se exige instalar la app para jugar.
