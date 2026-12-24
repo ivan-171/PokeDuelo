@@ -1,0 +1,926 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "measurements": [
+      {
+        "label": "narrow-P",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 553.140625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-O",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 553.140625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-A",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 553.140625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-R",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 553.140625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-C",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 553.140625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-S",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 553.140625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-P",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 553.140625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-O",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 553.140625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-A",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 553.140625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-R",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 553.140625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-C",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 553.140625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-S",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 553.140625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-P",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 553.140625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-O",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 553.140625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-A",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 553.140625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-R",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 553.140625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-C",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 553.140625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-S",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 553.140625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "check",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 565.78125,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "capture",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 555,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "ai-moved",
+        "cell": [
+          44.328125,
+          44.328125
+        ],
+        "footerBottom": 555,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "cup-flip",
+        "cell": [
+          40.65625,
+          40.65625
+        ],
+        "footerBottom": 560,
+        "controls": 8,
+        "coords": true
+      }
+    ],
+    "realCapture": true,
+    "checkEscaped": true,
+    "ai": true,
+    "cupFlip": true,
+    "preserved": true
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "measurements": [
+      {
+        "label": "narrow-P",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 796.546875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-O",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 796.546875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-A",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 796.546875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-R",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 796.546875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-C",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 796.546875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-S",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 796.546875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-P",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 796.546875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-O",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 796.546875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-A",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 796.546875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-R",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 796.546875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-C",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 796.546875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-S",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 796.546875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-P",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 796.546875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-O",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 796.546875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-A",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 796.546875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-R",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 796.546875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-C",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 796.546875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-S",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 796.546875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "check",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 804.015625,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "capture",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 793.875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "ai-moved",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 793.875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "cup-flip",
+        "cell": [
+          55.15625,
+          55.15625
+        ],
+        "footerBottom": 812.875,
+        "controls": 8,
+        "coords": true
+      }
+    ],
+    "realCapture": true,
+    "checkEscaped": true,
+    "ai": true,
+    "cupFlip": true,
+    "preserved": true
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "measurements": [
+      {
+        "label": "narrow-P",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-O",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-A",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-R",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-C",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-S",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-P",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-O",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-A",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-R",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-C",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-S",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-P",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-O",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-A",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-R",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-C",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-S",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "check",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "capture",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "ai-moved",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "cup-flip",
+        "cell": [
+          47.65625,
+          47.65625
+        ],
+        "footerBottom": 377.1875,
+        "controls": 8,
+        "coords": true
+      }
+    ],
+    "realCapture": true,
+    "checkEscaped": true,
+    "ai": true,
+    "cupFlip": true,
+    "preserved": true
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "measurements": [
+      {
+        "label": "narrow-P",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-O",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-A",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-R",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-C",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "narrow-S",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-P",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-O",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-A",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-R",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-C",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "siege-S",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-P",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-O",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-A",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-R",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-C",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "shrines-S",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "check",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "capture",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "ai-moved",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      },
+      {
+        "label": "cup-flip",
+        "cell": [
+          84.328125,
+          84.328125
+        ],
+        "footerBottom": 737.6875,
+        "controls": 8,
+        "coords": true
+      }
+    ],
+    "realCapture": true,
+    "checkEscaped": true,
+    "ai": true,
+    "cupFlip": true,
+    "preserved": true
+  }
+]

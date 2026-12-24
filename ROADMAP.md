@@ -25,4 +25,5 @@
 24. V3.2: nuevo diseño de entrada y selector visual de arena, sin reglas nuevas. Comparación de pantallas antes/después, contraste y verificación de botones con dos partidas pendientes.
 25. V3.3: pantallas finales de arena y Copa, resultados, razón, capturas y marcador reales, las seis rondas visibles; celebración sin recompensas ficticias.
 26. V3.4: revisión del tablero y HUD, más superficie táctil en móvil pequeño, coordenadas recuperadas, turno/jaque y capturas visibles. Se conservan reglas y estado.
-27. Cada iteración vuelve al análisis: desarrollar, probar reglas, validar interacción móvil realista, inspeccionar capturas, comparar métricas con la versión anterior, desplegar y verificar Pages. Mantener el proyecto separado de PokeChess y respetar los datos guardados. Continuar mientras el usuario quiera y el presupuesto de uso de Dot lo permita.
+27. V3.5: contacto visual de captura, retirada breve del sprite real, llegada y bandeja; sin destello de casilla, bloqueo de turnos ni nuevo audio.
+28. Cada iteración vuelve al análisis: desarrollar, probar reglas, validar interacción móvil realista, inspeccionar capturas, comparar métricas con la versión anterior, desplegar y verificar Pages. Mantener el proyecto separado de PokeChess y respetar los datos guardados. Continuar mientras el usuario quiera y el presupuesto de uso de Dot lo permita.

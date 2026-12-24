@@ -475,3 +475,9 @@ main>footer.foot #reset{background:#f5ca6f;border-left:4px solid #fff0a9;border-
  main>.arena .coords.left{left:0}main>.arena .coords.right{right:0}
 }
 .high-contrast main>.arena .piece em{min-width:16px;height:16px;line-height:12px;font-size:12px;border:2px solid #16262e}
+
+/* V3.5: the captured sprite exits beneath the incoming piece, without flashing the cell. */
+.board .capture-exit{position:absolute;width:78%;height:75%;bottom:18%;left:11%;object-fit:contain;object-position:center bottom;image-rendering:pixelated;z-index:1;pointer-events:none;filter:drop-shadow(0 1px 0 #0008)}
+.board .slide-move .piece{z-index:7}.board .slide-move .last-capture-mark{z-index:8}
+.reduce-motion .capture-exit{display:none!important}
+@media(prefers-reduced-motion:reduce){.capture-exit{display:none!important}}

@@ -1,0 +1,42 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "options": true,
+    "orientation": true,
+    "reload": true,
+    "training": true,
+    "manual": true,
+    "bot": true
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "options": true,
+    "orientation": true,
+    "reload": true,
+    "training": true,
+    "manual": true,
+    "bot": true
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "options": true,
+    "orientation": true,
+    "reload": true,
+    "training": true,
+    "manual": true,
+    "bot": true
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "options": true,
+    "orientation": true,
+    "reload": true,
+    "training": true,
+    "manual": true,
+    "bot": true
+  }
+]

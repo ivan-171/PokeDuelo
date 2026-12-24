@@ -1,0 +1,434 @@
+[
+  {
+    "w": 320,
+    "h": 568,
+    "rule": "narrow",
+    "team": "a",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 320,
+      "h": 568,
+      "max": 320,
+      "inspector": 505.140625,
+      "log": 265,
+      "count": 262,
+      "rule": 262,
+      "board": 373
+    }
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "rule": "narrow",
+    "team": "b",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 320,
+      "h": 568,
+      "max": 320,
+      "inspector": 505.140625,
+      "log": 265,
+      "count": 262,
+      "rule": 262,
+      "board": 372
+    }
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "rule": "siege",
+    "team": "a",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 320,
+      "h": 568,
+      "max": 320,
+      "inspector": 505.140625,
+      "log": 265,
+      "count": 262,
+      "rule": 262,
+      "board": 373
+    }
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "rule": "siege",
+    "team": "b",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 320,
+      "h": 568,
+      "max": 320,
+      "inspector": 505.140625,
+      "log": 265,
+      "count": 262,
+      "rule": 262,
+      "board": 372
+    }
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "rule": "shrines",
+    "team": "a",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 320,
+      "h": 568,
+      "max": 320,
+      "inspector": 505.140625,
+      "log": 265,
+      "count": 262,
+      "rule": 262,
+      "board": 373
+    }
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "rule": "shrines",
+    "team": "b",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 320,
+      "h": 568,
+      "max": 320,
+      "inspector": 505.140625,
+      "log": 265,
+      "count": 262,
+      "rule": 262,
+      "board": 372
+    }
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "narrow",
+    "team": "a",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 393,
+      "h": 852,
+      "max": 393,
+      "inspector": 730.546875,
+      "log": 335,
+      "count": 331,
+      "rule": 331,
+      "board": 530.1875
+    }
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "narrow",
+    "team": "b",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 393,
+      "h": 852,
+      "max": 393,
+      "inspector": 730.546875,
+      "log": 335,
+      "count": 331,
+      "rule": 331,
+      "board": 530.1875
+    }
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "siege",
+    "team": "a",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 393,
+      "h": 852,
+      "max": 393,
+      "inspector": 730.546875,
+      "log": 335,
+      "count": 331,
+      "rule": 331,
+      "board": 530.1875
+    }
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "siege",
+    "team": "b",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 393,
+      "h": 852,
+      "max": 393,
+      "inspector": 730.546875,
+      "log": 335,
+      "count": 331,
+      "rule": 331,
+      "board": 530.1875
+    }
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "shrines",
+    "team": "a",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 393,
+      "h": 852,
+      "max": 393,
+      "inspector": 730.546875,
+      "log": 335,
+      "count": 331,
+      "rule": 331,
+      "board": 530.1875
+    }
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "shrines",
+    "team": "b",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 393,
+      "h": 852,
+      "max": 393,
+      "inspector": 730.546875,
+      "log": 335,
+      "count": 331,
+      "rule": 331,
+      "board": 530.1875
+    }
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "rule": "narrow",
+    "team": "a",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 844,
+      "h": 390,
+      "max": 844,
+      "inspector": 237.015625,
+      "log": 774,
+      "count": 774,
+      "rule": 774,
+      "board": 306
+    }
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "rule": "narrow",
+    "team": "b",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 844,
+      "h": 390,
+      "max": 844,
+      "inspector": 237.015625,
+      "log": 774,
+      "count": 774,
+      "rule": 774,
+      "board": 306
+    }
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "rule": "siege",
+    "team": "a",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 844,
+      "h": 390,
+      "max": 844,
+      "inspector": 237.015625,
+      "log": 774,
+      "count": 774,
+      "rule": 774,
+      "board": 306
+    }
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "rule": "siege",
+    "team": "b",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 844,
+      "h": 390,
+      "max": 844,
+      "inspector": 237.015625,
+      "log": 774,
+      "count": 774,
+      "rule": 774,
+      "board": 306
+    }
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "rule": "shrines",
+    "team": "a",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 844,
+      "h": 390,
+      "max": 844,
+      "inspector": 237.015625,
+      "log": 774,
+      "count": 774,
+      "rule": 774,
+      "board": 306
+    }
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "rule": "shrines",
+    "team": "b",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 844,
+      "h": 390,
+      "max": 844,
+      "inspector": 237.015625,
+      "log": 774,
+      "count": 774,
+      "rule": 774,
+      "board": 306
+    }
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "rule": "narrow",
+    "team": "a",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 1280,
+      "h": 900,
+      "max": 1280,
+      "inspector": 328.984375,
+      "log": 305,
+      "count": 301,
+      "rule": 301,
+      "board": 717.6875
+    }
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "rule": "narrow",
+    "team": "b",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 1280,
+      "h": 900,
+      "max": 1280,
+      "inspector": 328.984375,
+      "log": 305,
+      "count": 301,
+      "rule": 301,
+      "board": 717.6875
+    }
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "rule": "siege",
+    "team": "a",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 1280,
+      "h": 900,
+      "max": 1280,
+      "inspector": 328.984375,
+      "log": 305,
+      "count": 301,
+      "rule": 301,
+      "board": 717.6875
+    }
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "rule": "siege",
+    "team": "b",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 1280,
+      "h": 900,
+      "max": 1280,
+      "inspector": 328.984375,
+      "log": 305,
+      "count": 301,
+      "rule": 301,
+      "board": 717.6875
+    }
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "rule": "shrines",
+    "team": "a",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 1280,
+      "h": 900,
+      "max": 1280,
+      "inspector": 328.984375,
+      "log": 305,
+      "count": 301,
+      "rule": 301,
+      "board": 717.6875
+    }
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "rule": "shrines",
+    "team": "b",
+    "restricted": true,
+    "corrected": true,
+    "layout": {
+      "w": 1280,
+      "h": 900,
+      "max": 1280,
+      "inspector": 328.984375,
+      "log": 305,
+      "count": 301,
+      "rule": 301,
+      "board": 717.6875
+    }
+  }
+]

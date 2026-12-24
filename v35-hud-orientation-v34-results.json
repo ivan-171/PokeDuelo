@@ -1,0 +1,40 @@
+{
+  "orientation": [
+    {
+      "w": 393,
+      "h": 852,
+      "wBoard": 335,
+      "hBoard": 335,
+      "footer": 796.546875
+    },
+    {
+      "w": 844,
+      "h": 390,
+      "wBoard": 290,
+      "hBoard": 290,
+      "footer": 377.1875
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "wBoard": 270,
+      "hBoard": 270,
+      "footer": 553.140625
+    },
+    {
+      "w": 1280,
+      "h": 900,
+      "wBoard": 510,
+      "hBoard": 510,
+      "footer": 737.6875
+    },
+    {
+      "w": 393,
+      "h": 852,
+      "wBoard": 335,
+      "hBoard": 335,
+      "footer": 796.546875
+    }
+  ],
+  "preserved": true
+}
