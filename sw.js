@@ -1,6 +1,6 @@
 'use strict';
 // Dedicated, scoped cache. Other Pages projects share this origin; never touch their caches.
-const VERSION='2.5', PREFIX='ivan171-pokeduelo-app-', CACHE=PREFIX+VERSION;
+const VERSION='2.6', PREFIX='ivan171-pokeduelo-app-', CACHE=PREFIX+VERSION;
 const scope=new URL(self.registration.scope), index=new URL('index.html',scope).href;
 const staticFiles=['manifest.webmanifest','icon-192.png','icon-512.png','icon-180.png'].map(f=>new URL(f,scope).href);
 async function validHTML(response,version=null){

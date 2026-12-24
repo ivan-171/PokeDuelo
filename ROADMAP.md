@@ -16,5 +16,5 @@
 15. V2.3: cuaderno visual de jugadas reales, posiciones anteriores en consulta sin mutar partida, diseño táctico y pruebas.
 16. V2.4: app web instalable, precarga offline, iconos originales, actualización sin recarga forzada y almacenamiento intacto.
 17. V2.5: copias locales portables, validación, vista previa, confirmación y recuperación anterior.
-18. Próxima revisión: estudiar un duelo rápido con menos fichas y comprobar si ofrece una variante realmente distinta y equilibrada, sin alterar los tres modos actuales.
+18. V2.6: se estudiaron diez formaciones reducidas en 2.200 simulaciones. Ninguna cumple los criterios previos; se descarta Escaramuza. Se mejora la respuesta visual a movimientos prohibidos, con candados y explicación persistente, sin modificar motor ni reglas.
 19. Cada iteración vuelve al análisis: desarrollar, probar reglas, validar interacción móvil realista, inspeccionar capturas, comparar métricas con la versión anterior, desplegar y verificar Pages. Mantener el proyecto separado de PokeChess y respetar los datos guardados. Continuar mientras el usuario quiera y el presupuesto de uso de Dot lo permita.

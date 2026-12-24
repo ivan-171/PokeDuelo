@@ -1,4 +1,4 @@
-# PokéDuelo · 2.5
+# PokéDuelo · 2.6
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -96,3 +96,7 @@ Fuentes: [Apple: añadir web a pantalla de inicio](https://support.apple.com/es-
 
 ## Copias locales 2.5
 En Menú → Opciones → Copias, descarga un archivo JSON de tu guardado completo (duelo, marcadores, Copa, archivo, Academia, diario y opciones). Para trasladarlo a otra instalación, abre Copias allí, importa el archivo y revisa ambos resúmenes antes de pulsar «Reemplazar guardado». El guardado del dispositivo se sustituye, no se combina; el anterior queda en una única recuperación local. Puedes descargar el actual antes de sustituirlo. No se envía nada a un servidor; tanto la exportación como la restauración funcionan offline. Solo se aceptan copias válidas y de formato compatible de hasta 256 KiB. No se exige instalar la app para jugar.
+
+## Lectura táctica 2.6
+Al tocar un Pokémon, la banda de información indica sus coordenadas, sus destinos legales y los que están bloqueados porque dejarían a Pikachu en jaque. Un candado marca estos últimos en el tablero; tocarlo explica por qué no puedes mover allí, conserva la ficha seleccionada y no consume turno. No descubre una estrategia óptima ni da consejos de IA: solo visualiza restricciones del motor existentes. En teclado, se conserva el foco de la casilla seleccionada. No cambian reglas, puntuaciones ni partidas guardadas.
+Estudio de Escaramuza: no integrado; consulta [el protocolo y resultados](SKIRMISH-STUDY.md).

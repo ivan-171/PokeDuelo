@@ -1,0 +1,19 @@
+{
+  "reduce": {
+    "move": true,
+    "animationExpected": false,
+    "focusTrap": true,
+    "escapeRestoresFocus": true
+  },
+  "no-preference": {
+    "move": true,
+    "animationExpected": true,
+    "focusTrap": true,
+    "escapeRestoresFocus": true
+  },
+  "bot": {
+    "pausedInHome": true,
+    "resumedAfterHome": true,
+    "legalResponse": true
+  }
+}
