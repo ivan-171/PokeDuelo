@@ -1,0 +1,594 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "home": [
+      {
+        "id": "home-play",
+        "visible": true,
+        "within": true,
+        "width": 276,
+        "height": 52
+      },
+      {
+        "id": "home-mode",
+        "visible": true,
+        "within": true,
+        "width": 276,
+        "height": 46
+      },
+      {
+        "id": "home-academy",
+        "visible": true,
+        "within": true,
+        "width": 276,
+        "height": 46
+      },
+      {
+        "id": "home-daily",
+        "visible": true,
+        "within": true,
+        "width": 276,
+        "height": 46
+      },
+      {
+        "id": "home-history",
+        "visible": true,
+        "within": true,
+        "width": 65,
+        "height": 44
+      },
+      {
+        "id": "home-guide",
+        "visible": true,
+        "within": true,
+        "width": 65,
+        "height": 44
+      },
+      {
+        "id": "home-medals",
+        "visible": true,
+        "within": true,
+        "width": 65,
+        "height": 44
+      },
+      {
+        "id": "home-options",
+        "visible": true,
+        "within": true,
+        "width": 65,
+        "height": 44
+      },
+      {
+        "id": "home-intro",
+        "visible": true,
+        "within": true,
+        "width": 276,
+        "height": 44
+      }
+    ],
+    "mode": [
+      {
+        "id": "narrow",
+        "visible": true,
+        "within": true,
+        "width": 65,
+        "height": 49
+      },
+      {
+        "id": "siege",
+        "visible": true,
+        "within": true,
+        "width": 65,
+        "height": 49
+      },
+      {
+        "id": "shrines",
+        "visible": true,
+        "within": true,
+        "width": 65,
+        "height": 49
+      },
+      {
+        "id": "cup",
+        "visible": true,
+        "within": true,
+        "width": 65,
+        "height": 49
+      },
+      {
+        "id": "local",
+        "visible": true,
+        "within": true,
+        "width": 270,
+        "height": 44
+      },
+      {
+        "id": "easy",
+        "visible": true,
+        "within": true,
+        "width": 87,
+        "height": 44
+      },
+      {
+        "id": "normal",
+        "visible": true,
+        "within": true,
+        "width": 87,
+        "height": 44
+      },
+      {
+        "id": "hard",
+        "visible": true,
+        "within": true,
+        "width": 87,
+        "height": 44
+      },
+      {
+        "id": "confirm-reset",
+        "visible": true,
+        "within": true,
+        "width": 272,
+        "height": 48
+      },
+      {
+        "id": "reject-reset",
+        "visible": true,
+        "within": true,
+        "width": 134,
+        "height": 44
+      },
+      {
+        "id": "training-open",
+        "visible": true,
+        "within": true,
+        "width": 134,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "home": [
+      {
+        "id": "home-play",
+        "visible": true,
+        "within": true,
+        "width": 341,
+        "height": 58
+      },
+      {
+        "id": "home-mode",
+        "visible": true,
+        "within": true,
+        "width": 341,
+        "height": 51
+      },
+      {
+        "id": "home-academy",
+        "visible": true,
+        "within": true,
+        "width": 341,
+        "height": 51
+      },
+      {
+        "id": "home-daily",
+        "visible": true,
+        "within": true,
+        "width": 341,
+        "height": 51
+      },
+      {
+        "id": "home-history",
+        "visible": true,
+        "within": true,
+        "width": 82,
+        "height": 44
+      },
+      {
+        "id": "home-guide",
+        "visible": true,
+        "within": true,
+        "width": 82,
+        "height": 44
+      },
+      {
+        "id": "home-medals",
+        "visible": true,
+        "within": true,
+        "width": 82,
+        "height": 44
+      },
+      {
+        "id": "home-options",
+        "visible": true,
+        "within": true,
+        "width": 82,
+        "height": 44
+      },
+      {
+        "id": "home-intro",
+        "visible": true,
+        "within": true,
+        "width": 341,
+        "height": 45
+      }
+    ],
+    "mode": [
+      {
+        "id": "narrow",
+        "visible": true,
+        "within": true,
+        "width": 81,
+        "height": 62
+      },
+      {
+        "id": "siege",
+        "visible": true,
+        "within": true,
+        "width": 81,
+        "height": 62
+      },
+      {
+        "id": "shrines",
+        "visible": true,
+        "within": true,
+        "width": 81,
+        "height": 62
+      },
+      {
+        "id": "cup",
+        "visible": true,
+        "within": true,
+        "width": 81,
+        "height": 62
+      },
+      {
+        "id": "local",
+        "visible": true,
+        "within": true,
+        "width": 337,
+        "height": 44
+      },
+      {
+        "id": "easy",
+        "visible": true,
+        "within": true,
+        "width": 109,
+        "height": 44
+      },
+      {
+        "id": "normal",
+        "visible": true,
+        "within": true,
+        "width": 109,
+        "height": 44
+      },
+      {
+        "id": "hard",
+        "visible": true,
+        "within": true,
+        "width": 109,
+        "height": 44
+      },
+      {
+        "id": "confirm-reset",
+        "visible": true,
+        "within": true,
+        "width": 339,
+        "height": 48
+      },
+      {
+        "id": "reject-reset",
+        "visible": true,
+        "within": true,
+        "width": 167,
+        "height": 44
+      },
+      {
+        "id": "training-open",
+        "visible": true,
+        "within": true,
+        "width": 167,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "home": [
+      {
+        "id": "home-play",
+        "visible": true,
+        "within": true,
+        "width": 369,
+        "height": 57
+      },
+      {
+        "id": "home-mode",
+        "visible": true,
+        "within": true,
+        "width": 369,
+        "height": 51
+      },
+      {
+        "id": "home-academy",
+        "visible": true,
+        "within": true,
+        "width": 369,
+        "height": 51
+      },
+      {
+        "id": "home-daily",
+        "visible": true,
+        "within": true,
+        "width": 369,
+        "height": 51
+      },
+      {
+        "id": "home-history",
+        "visible": true,
+        "within": true,
+        "width": 88,
+        "height": 44
+      },
+      {
+        "id": "home-guide",
+        "visible": true,
+        "within": true,
+        "width": 88,
+        "height": 44
+      },
+      {
+        "id": "home-medals",
+        "visible": true,
+        "within": true,
+        "width": 88,
+        "height": 44
+      },
+      {
+        "id": "home-options",
+        "visible": true,
+        "within": true,
+        "width": 88,
+        "height": 44
+      },
+      {
+        "id": "home-intro",
+        "visible": true,
+        "within": true,
+        "width": 335,
+        "height": 45
+      }
+    ],
+    "mode": [
+      {
+        "id": "narrow",
+        "visible": true,
+        "within": true,
+        "width": 77,
+        "height": 50
+      },
+      {
+        "id": "siege",
+        "visible": true,
+        "within": true,
+        "width": 77,
+        "height": 50
+      },
+      {
+        "id": "shrines",
+        "visible": true,
+        "within": true,
+        "width": 77,
+        "height": 50
+      },
+      {
+        "id": "cup",
+        "visible": true,
+        "within": true,
+        "width": 77,
+        "height": 50
+      },
+      {
+        "id": "local",
+        "visible": true,
+        "within": true,
+        "width": 319,
+        "height": 56
+      },
+      {
+        "id": "easy",
+        "visible": true,
+        "within": true,
+        "width": 104,
+        "height": 44
+      },
+      {
+        "id": "normal",
+        "visible": true,
+        "within": true,
+        "width": 104,
+        "height": 44
+      },
+      {
+        "id": "hard",
+        "visible": true,
+        "within": true,
+        "width": 104,
+        "height": 44
+      },
+      {
+        "id": "confirm-reset",
+        "visible": true,
+        "within": true,
+        "width": 306,
+        "height": 44
+      },
+      {
+        "id": "reject-reset",
+        "visible": true,
+        "within": true,
+        "width": 168,
+        "height": 44
+      },
+      {
+        "id": "training-open",
+        "visible": true,
+        "within": true,
+        "width": 168,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "home": [
+      {
+        "id": "home-play",
+        "visible": true,
+        "within": true,
+        "width": 351,
+        "height": 58
+      },
+      {
+        "id": "home-mode",
+        "visible": true,
+        "within": true,
+        "width": 351,
+        "height": 56
+      },
+      {
+        "id": "home-academy",
+        "visible": true,
+        "within": true,
+        "width": 351,
+        "height": 56
+      },
+      {
+        "id": "home-daily",
+        "visible": true,
+        "within": true,
+        "width": 351,
+        "height": 56
+      },
+      {
+        "id": "home-history",
+        "visible": true,
+        "within": true,
+        "width": 84,
+        "height": 44
+      },
+      {
+        "id": "home-guide",
+        "visible": true,
+        "within": true,
+        "width": 84,
+        "height": 44
+      },
+      {
+        "id": "home-medals",
+        "visible": true,
+        "within": true,
+        "width": 84,
+        "height": 44
+      },
+      {
+        "id": "home-options",
+        "visible": true,
+        "within": true,
+        "width": 84,
+        "height": 44
+      },
+      {
+        "id": "home-intro",
+        "visible": true,
+        "within": true,
+        "width": 351,
+        "height": 45
+      }
+    ],
+    "mode": [
+      {
+        "id": "narrow",
+        "visible": true,
+        "within": true,
+        "width": 103,
+        "height": 62
+      },
+      {
+        "id": "siege",
+        "visible": true,
+        "within": true,
+        "width": 103,
+        "height": 62
+      },
+      {
+        "id": "shrines",
+        "visible": true,
+        "within": true,
+        "width": 103,
+        "height": 62
+      },
+      {
+        "id": "cup",
+        "visible": true,
+        "within": true,
+        "width": 103,
+        "height": 62
+      },
+      {
+        "id": "local",
+        "visible": true,
+        "within": true,
+        "width": 424,
+        "height": 44
+      },
+      {
+        "id": "easy",
+        "visible": true,
+        "within": true,
+        "width": 138,
+        "height": 44
+      },
+      {
+        "id": "normal",
+        "visible": true,
+        "within": true,
+        "width": 138,
+        "height": 44
+      },
+      {
+        "id": "hard",
+        "visible": true,
+        "within": true,
+        "width": 138,
+        "height": 44
+      },
+      {
+        "id": "confirm-reset",
+        "visible": true,
+        "within": true,
+        "width": 426,
+        "height": 48
+      },
+      {
+        "id": "reject-reset",
+        "visible": true,
+        "within": true,
+        "width": 211,
+        "height": 44
+      },
+      {
+        "id": "training-open",
+        "visible": true,
+        "within": true,
+        "width": 211,
+        "height": 44
+      }
+    ]
+  }
+]

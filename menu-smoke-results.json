@@ -1,0 +1,18 @@
+{
+  "firstVisit": true,
+  "localMove": true,
+  "fullAiDuel": {
+    "plies": 21,
+    "over": true,
+    "winner": "a",
+    "reason": "mate",
+    "check": true
+  },
+  "archive": true,
+  "medal": 1,
+  "analysis": true,
+  "reserveRestored": true,
+  "returnVisit": true,
+  "academy": true,
+  "daily": true
+}

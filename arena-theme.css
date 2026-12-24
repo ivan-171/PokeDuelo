@@ -227,3 +227,95 @@ header:after{content:"";position:absolute;bottom:0;left:2px;right:2px;height:2px
 @media(max-height:690px) and (orientation:portrait){.home-stage{height:81px}.home-tip.intro-entry{padding:4px 7px}.intro-paper{padding:10px}.intro-paper h2{font-size:25px;margin:4px 0}.intro-layout{gap:4px}.intro-stage .review-board-wrap{max-width:235px}.intro-top{padding-bottom:4px}.intro-turn{margin-top:4px;font-size:15px}.intro-instruction{gap:7px;margin:1px 0 4px}.intro-portrait{width:38px;height:38px}.intro-instruction p,.intro-feedback{font-size:12px}.intro-legend{margin:4px 0 2px}.intro-footer{margin-top:4px;padding-top:4px}.intro-finish{padding:4px 0}.intro-finish img{height:48px}.intro-modes>div{padding:5px}}
 @media(orientation:landscape) and (max-height:550px){.intro-paper{width:min(100%,700px);padding:10px 12px}.intro-layout{grid-template-columns:min(56vh,245px) minmax(0,1fr);gap:12px;align-items:start}.intro-stage .review-board-wrap{max-width:100%}.intro-paper h2{font-size:26px;margin:4px 0}.intro-turn{margin:4px 0;font-size:15px}.intro-footer{margin-top:4px;padding-top:4px}.intro-finish{padding:3px 0}.intro-finish img{height:43px}.intro-finish h2{margin:3px 0}.intro-modes{grid-template-columns:repeat(3,minmax(0,1fr))}.intro-modes>div{padding:5px;gap:5px}.intro-modes .glyph{width:22px;height:22px}.intro-modes b{font-size:18px}}
 @media(min-width:1000px) and (min-height:650px){.intro-paper{width:min(100%,730px);padding:18px}.intro-layout{grid-template-columns:320px minmax(0,1fr);gap:18px;align-items:start}.intro-stage .review-board-wrap{max-width:320px}.intro-instruction p{font-size:16px}.intro-portrait{width:62px;height:62px}}
+
+/* V3.2 — arena entrance and field selector. No change to rules or save data. */
+.modal:has(.home-paper){background:#0d252c;backdrop-filter:none}
+.home-paper{grid-template-columns:1fr;grid-template-rows:auto auto auto;gap:7px;background:#102e36;border:0;border-radius:0;box-shadow:none;padding:12px 14px;max-height:96dvh;width:min(100%,460px)}
+.home-splash{min-width:0;position:relative;overflow:hidden;border-bottom:3px solid #dcb967;background:#102e36}
+.home-heading{border:0;position:relative;text-align:center;padding:7px 0 2px;background:#102e36}
+.home-heading .home-kicker{color:#d9bd7a;letter-spacing:.18em}
+.home-paper .home-logo{font-size:clamp(39px,12vw,55px);letter-spacing:-.02em;color:#fff4d5;text-shadow:0 3px #0a2029;line-height:.98;margin:3px 0 2px}
+.home-logo span{color:#ffce64}
+.home-heading p{color:#bfd1c8;font-size:12px;margin:2px 0 0}
+.home-art{border:0;border-radius:0;box-shadow:none;padding:0;background:#102c34}
+.home-stage{height:clamp(115px,21vh,176px)}
+.home-side{bottom:1%;width:41%;height:88%}.home-side img{height:82%;margin-bottom:13%;filter:drop-shadow(3px 3px #133239)}
+.home-side b{padding:3px 10px;border:0;border-top:2px solid currentColor;background:#132f37;letter-spacing:.13em;color:#a8ddfa}.home-red b{color:#ffbc9b}
+.home-platform{border:2px solid #1c3e45;box-shadow:0 4px #0c202a,inset 0 0 0 1px #fff5}
+.home-versus{top:35%;font-size:32px;background:#102e36;clip-path:polygon(10% 0,100% 0,90% 100%,0 100%);border:0;padding:4px 11px;color:#ffe4a3;transform:translateX(-50%) rotate(-7deg);box-shadow:none;text-shadow:2px 3px #091f28}
+.home-nav{gap:0;min-width:0}
+.home-nav-kicker{font:700 10px/1 Arial,sans-serif;letter-spacing:.14em;color:#b8cdbf;margin:6px 0 4px;padding-left:4px}
+.home-main{border:0;border-left:5px solid #fff0a9;border-bottom:3px solid #a87b39;border-radius:0;background:#f5ca6f;box-shadow:none;padding:8px 11px;margin:0 0 4px;min-height:57px}
+.home-main strong{font-size:25px;letter-spacing:.015em}.home-main small{color:#263b39;font-size:11px}
+.home-line{border:0;border-bottom:1px solid #557d76;border-radius:0;background:transparent;box-shadow:none;padding:7px 8px;min-height:50px;gap:9px}
+.home-line .glyph{color:#c3d9bb}.home-line span{font-size:21px;color:#f4ead1}.home-line small{color:#bed2cb;font-size:11px}
+.home-line i{color:#b4c6a9;font-size:24px}.home-line:hover,.home-line:focus-visible{background:#234c4e}
+.home-tools{gap:0;margin:6px 0 0;border-top:1px solid #557d76;border-bottom:1px solid #557d76}
+.home-tools .plain{background:transparent;border:0;border-right:1px solid #557d76;border-radius:0;min-height:44px;color:#d4dfd1;display:flex;flex-direction:column;justify-content:center;align-items:center;font-size:11px;gap:2px}
+.home-tools .plain:last-child{border-right:0}.home-tools .glyph{width:18px;height:18px;color:#e4c47c}
+.home-tip.intro-entry{min-height:44px;border:0;border-left:4px solid #e8c97e;border-bottom:1px solid #557d76;background:#183c42;color:#ffe2a0;padding:4px 8px}
+.home-nav .reserve-ticket{border-radius:0;border:0;border-left:4px solid #c1a56b;border-bottom:1px solid #557d76;background:#24444a}
+.home-paper .room-status{margin:0}
+@media(max-height:690px) and (orientation:portrait){
+ .home-paper{padding:8px 10px;gap:5px}.home-heading{padding:4px 0 1px}.home-paper .home-logo{font-size:38px}.home-heading p{font-size:11px}.home-stage{height:82px}.home-versus{font-size:24px}.home-nav-kicker{margin:3px 0 3px;font-size:9px}
+ .home-main{min-height:50px;padding:4px 8px;margin-bottom:2px}.home-main strong{font-size:22px}.home-main small{font-size:10px}.home-line{min-height:44px;padding:4px 8px}.home-line span{font-size:18px}.home-line small{font-size:10px}.home-tip.intro-entry{min-height:44px}.home-tools{margin:2px 0 0}
+ .home-paper:has(.reserve-ticket) .home-stage{height:57px}.home-paper:has(.reserve-ticket) .home-heading p{display:none}.home-paper:has(.reserve-ticket) .home-nav-kicker{margin:2px 0}.home-paper:has(.reserve-ticket) .home-reserve{padding:3px 6px}
+}
+@media(orientation:landscape) and (max-height:550px){
+ .home-paper{width:min(100%,780px);grid-template-columns:1fr 1.1fr;grid-template-rows:auto auto;gap:8px 20px;align-items:center;padding:10px}
+ .home-splash{grid-column:1;grid-row:1;align-self:end}.home-stage{height:min(38vh,170px)}.home-nav{grid-column:2;grid-row:1/3;align-self:center;gap:0}.home-tip.intro-entry{grid-column:1;grid-row:2;align-self:start}.home-paper .home-logo{font-size:46px}.home-main{min-height:52px}.home-line{min-height:44px}
+ .home-paper .room-status{grid-column:2;grid-row:3}
+}
+@media(min-width:1000px) and (min-height:650px){
+ .home-paper{width:min(100%,840px);grid-template-columns:1.04fr 1fr;grid-template-rows:auto auto;align-items:center;gap:8px 28px;padding:20px}
+ .home-splash{grid-column:1;grid-row:1;align-self:end}.home-stage{height:225px}.home-nav{grid-column:2;grid-row:1/3;align-self:center;gap:1px}.home-tip.intro-entry{grid-column:1;grid-row:2;align-self:start}.home-paper .home-logo{font-size:58px}.home-heading p{font-size:14px}.home-line{min-height:56px}
+ .home-paper .room-status{grid-column:2;grid-row:3}
+}
+/* Arena identity is shared with the board; tabs are a rail, not four cards. */
+.mode-paper .variant-tabs{border-bottom:2px solid #73968a;gap:0;margin:5px 0 0}
+.mode-paper .variant-tabs button{min-height:66px;background:transparent;box-shadow:none;border:0;border-bottom:3px solid transparent;border-radius:0;color:#dce7dc;gap:2px;padding:5px 1px;position:relative;min-width:0}
+.mode-paper .variant-tabs button[data-variant=narrow]{--choice:#93c4a4}.mode-paper .variant-tabs button[data-variant=siege]{--choice:#e4a77b}.mode-paper .variant-tabs button[data-variant=shrines]{--choice:#baa7e3}.mode-paper .variant-tabs button[data-variant=cup]{--choice:#eaca76}
+.mode-paper .variant-tabs button[aria-pressed=true]{background:#244a4b;border:0;border-bottom:3px solid var(--choice);color:#fff3cb;box-shadow:none;padding:5px 1px}
+.mode-paper .variant-tabs .glyph{width:23px;height:23px;color:var(--choice)}.variant-tabs .variant-name{font:700 14px/1 var(--head);white-space:nowrap}.variant-tabs button small{font:700 9px/1.1 Arial,sans-serif;color:var(--choice);letter-spacing:.02em;white-space:nowrap}
+.mode-paper #mode-preview{--mode-accent:#a8d0aa;--mode-rail:#294e49;display:grid;grid-template-columns:97px minmax(0,1fr);gap:10px;padding:9px 0;margin:0 0 2px;border-bottom:1px solid #73968a;align-items:center}
+.mode-paper #mode-preview[data-choice=siege]{--mode-accent:#efbe96;--mode-rail:#604d3b}.mode-paper #mode-preview[data-choice=shrines]{--mode-accent:#d5c1f3;--mode-rail:#4a4a67}.mode-paper #mode-preview[data-choice=cup]{--mode-accent:#f1d181;--mode-rail:#514a39}
+.arena-plaque{background:var(--mode-rail);padding:4px 5px 2px;border-bottom:2px solid var(--mode-accent);display:grid;justify-items:center;gap:3px}
+.mode-paper #mode-preview .mini-board,.mode-paper #mode-preview .cup-trophy{width:82px;height:82px;margin:0;box-shadow:none;border-width:2px}
+.arena-goal{display:flex;align-items:baseline;gap:4px;color:var(--mode-accent);white-space:nowrap}.arena-goal b{font:700 27px/.9 var(--head);color:#fff3d4}.mode-paper #mode-preview .arena-goal small{font:700 11px/1 var(--head);color:var(--mode-accent);display:inline}
+.arena-eyebrow{font:700 9px/1 Arial,sans-serif;letter-spacing:.11em;color:var(--mode-accent);display:block;margin:0 0 3px}
+.mode-paper #mode-preview h3{margin:0 0 4px;color:var(--mode-accent);font-size:25px}.mode-paper #mode-preview p{font-size:13px;margin:0 0 4px;color:#f0e9ce}.mode-paper #mode-preview small{font-size:11px;color:#c9dcd4}
+.mode-paper .opponent-title{letter-spacing:.14em;color:#e2c47d;font-size:10px;margin:7px 0 4px}
+.mode-paper .mode-radio span{border:0;border-bottom:1px solid #688f85;border-radius:0;background:#203e43;color:#c9e0d9;box-shadow:none}.mode-paper .mode-radio input:checked+span{background:#c9d5b3;border-bottom:3px solid #ecc974;color:#18323a}
+.mode-paper .difficulty-grid{gap:1px}.mode-paper .mode-actions{background:transparent}
+.mode-paper .mode-actions .primary{border-radius:0;box-shadow:none;border-left:4px solid #fff0a9;border-bottom:3px solid #a87b39}
+.mode-paper .mode-actions .plain{border-radius:0;background:transparent;border:0;border-bottom:1px solid #73968a}
+@media(max-height:690px) and (orientation:portrait){
+ .mode-paper .variant-tabs button{min-height:54px;padding:3px 0}.mode-paper .variant-tabs button[aria-pressed=true]{padding:3px 0}.mode-paper .variant-tabs .glyph{width:19px;height:19px}.variant-tabs .variant-name{font-size:12px}.variant-tabs button small{font-size:8px}
+ .mode-paper #mode-preview{grid-template-columns:76px minmax(0,1fr);gap:7px;padding:5px 0}.mode-paper #mode-preview .mini-board,.mode-paper #mode-preview .cup-trophy{width:60px;height:60px}.arena-plaque{padding:3px 4px 2px;gap:2px}.arena-goal b{font-size:21px}.mode-paper #mode-preview .arena-goal small{font-size:10px}
+ .mode-paper #mode-preview h3{font-size:21px;margin-bottom:2px}.mode-paper #mode-preview p{font-size:12px;margin-bottom:2px}.mode-paper #mode-preview small{font-size:10px}.arena-eyebrow{font-size:8px}
+ .mode-paper .mode-body:has(.reserve-ticket) #mode-preview{grid-template-columns:57px minmax(0,1fr);padding:3px 0}.mode-paper .mode-body:has(.reserve-ticket) #mode-preview .mini-board,.mode-paper .mode-body:has(.reserve-ticket) #mode-preview .cup-trophy{width:46px;height:46px}.mode-paper .mode-body:has(.reserve-ticket) #mode-preview .arena-goal{gap:2px}.mode-paper .mode-body:has(.reserve-ticket) .arena-goal b{font-size:18px}.mode-paper .mode-body:has(.reserve-ticket) #mode-preview .arena-goal small{font-size:8px}.mode-paper .mode-body:has(.reserve-ticket) .arena-brief>small{display:none}.mode-paper .mode-body:has(.reserve-ticket) .arena-eyebrow{display:none}
+}
+@media(orientation:landscape) and (max-height:550px){.mode-paper .variant-tabs button{min-height:56px}.mode-paper .variant-tabs .glyph{width:20px;height:20px}.mode-paper #mode-preview{grid-template-columns:78px minmax(0,1fr);padding:6px 0}.mode-paper #mode-preview .mini-board,.mode-paper #mode-preview .cup-trophy{width:65px;height:65px}.mode-paper #mode-preview h3{font-size:22px}.mode-paper #mode-preview p{font-size:12px}.mode-paper #mode-preview small{font-size:10px}.arena-goal b{font-size:22px}.mode-paper #mode-preview .arena-goal small{font-size:10px}}
+/* Compact reserve briefing: full rules remain in Guide, no action may sit behind the footer. */
+@media(max-height:690px) and (orientation:portrait){
+ .mode-paper .mode-body:has(.reserve-ticket) h2{font-size:23px;margin:0 0 2px}
+ .mode-paper .mode-body:has(.reserve-ticket) .variant-tabs button{min-height:48px;padding:2px 0;gap:1px}
+ .mode-paper .mode-body:has(.reserve-ticket) .variant-tabs .glyph{width:17px;height:17px}
+ .mode-paper .mode-body:has(.reserve-ticket) .arena-plaque .arena-goal{display:none}
+ .mode-paper .mode-body:has(.reserve-ticket) .arena-brief h3{margin:0 0 2px;font-size:19px}
+ .mode-paper .mode-body:has(.reserve-ticket) #mode-preview .arena-brief p{font-size:11px;line-height:1.2;margin:0}
+ .mode-paper .mode-body:has(.reserve-ticket) .opponent-title{margin:3px 0 2px}
+}
+@media(max-width:350px) and (max-height:690px) and (orientation:portrait){
+ .mode-paper{padding:9px 10px}.mode-paper h2{font-size:23px;margin:0 0 3px}
+ .mode-paper .variant-tabs button{min-height:48px;gap:1px;padding:2px 0}
+ .mode-paper .variant-tabs .glyph{width:17px;height:17px}.mode-paper .variant-tabs .variant-name{font-size:12px}
+ .mode-paper #mode-preview .arena-plaque .arena-goal{display:none}
+ .mode-paper #mode-preview{grid-template-columns:64px minmax(0,1fr);padding:3px 0;gap:6px}
+ .mode-paper #mode-preview .mini-board,.mode-paper #mode-preview .cup-trophy{width:54px;height:54px}
+ .mode-paper #mode-preview .arena-brief h3{margin:0 0 2px;font-size:19px}
+ .mode-paper #mode-preview .arena-brief p{font-size:11px;line-height:1.2;margin:0}
+ .mode-paper #mode-preview .arena-brief>small,.mode-paper #mode-preview .arena-eyebrow{display:none}
+ .mode-paper .opponent-title{margin:3px 0 2px}
+ .mode-paper .mode-actions{margin-top:4px}.mode-paper .mode-actions .primary{min-height:44px;margin:3px 0}
+}

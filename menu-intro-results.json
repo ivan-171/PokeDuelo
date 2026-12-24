@@ -1,0 +1,122 @@
+[
+  {
+    "w": 320,
+    "h": 568,
+    "controlCount": 9,
+    "steps": [
+      {
+        "i": 0,
+        "fullyVisible": true,
+        "solutions": 2
+      },
+      {
+        "i": 1,
+        "fullyVisible": true,
+        "solutions": 1
+      },
+      {
+        "i": 2,
+        "fullyVisible": true,
+        "solutions": 7
+      },
+      {
+        "i": 3,
+        "fullyVisible": true,
+        "solutions": 2
+      }
+    ],
+    "guideExit": true,
+    "saveUnchanged": true,
+    "returnDirect": true
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "controlCount": 9,
+    "steps": [
+      {
+        "i": 0,
+        "fullyVisible": true,
+        "solutions": 2
+      },
+      {
+        "i": 1,
+        "fullyVisible": true,
+        "solutions": 1
+      },
+      {
+        "i": 2,
+        "fullyVisible": true,
+        "solutions": 7
+      },
+      {
+        "i": 3,
+        "fullyVisible": true,
+        "solutions": 2
+      }
+    ],
+    "guideExit": true,
+    "saveUnchanged": true,
+    "returnDirect": true
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "controlCount": 9,
+    "steps": [
+      {
+        "i": 0,
+        "fullyVisible": true,
+        "solutions": 2
+      },
+      {
+        "i": 1,
+        "fullyVisible": true,
+        "solutions": 1
+      },
+      {
+        "i": 2,
+        "fullyVisible": true,
+        "solutions": 7
+      },
+      {
+        "i": 3,
+        "fullyVisible": true,
+        "solutions": 2
+      }
+    ],
+    "guideExit": true,
+    "saveUnchanged": true,
+    "returnDirect": true
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "controlCount": 9,
+    "steps": [
+      {
+        "i": 0,
+        "fullyVisible": true,
+        "solutions": 2
+      },
+      {
+        "i": 1,
+        "fullyVisible": true,
+        "solutions": 1
+      },
+      {
+        "i": 2,
+        "fullyVisible": true,
+        "solutions": 7
+      },
+      {
+        "i": 3,
+        "fullyVisible": true,
+        "solutions": 2
+      }
+    ],
+    "guideExit": true,
+    "saveUnchanged": true,
+    "returnDirect": true
+  }
+]

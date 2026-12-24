@@ -1,0 +1,198 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "homeControls": 9,
+    "reserveControls": 10,
+    "modes": [
+      {
+        "r": "narrow",
+        "reserve": false,
+        "controls": 11
+      },
+      {
+        "r": "siege",
+        "reserve": false,
+        "controls": 11
+      },
+      {
+        "r": "shrines",
+        "reserve": false,
+        "controls": 11
+      },
+      {
+        "r": "cup",
+        "reserve": false,
+        "controls": 11
+      },
+      {
+        "r": "narrow",
+        "reserve": true,
+        "controls": 12
+      },
+      {
+        "r": "siege",
+        "reserve": true,
+        "controls": 12
+      },
+      {
+        "r": "shrines",
+        "reserve": true,
+        "controls": 12
+      },
+      {
+        "r": "cup",
+        "reserve": true,
+        "controls": 12
+      }
+    ],
+    "savePreserved": true
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "homeControls": 9,
+    "reserveControls": 10,
+    "modes": [
+      {
+        "r": "narrow",
+        "reserve": false,
+        "controls": 11
+      },
+      {
+        "r": "siege",
+        "reserve": false,
+        "controls": 11
+      },
+      {
+        "r": "shrines",
+        "reserve": false,
+        "controls": 11
+      },
+      {
+        "r": "cup",
+        "reserve": false,
+        "controls": 11
+      },
+      {
+        "r": "narrow",
+        "reserve": true,
+        "controls": 12
+      },
+      {
+        "r": "siege",
+        "reserve": true,
+        "controls": 12
+      },
+      {
+        "r": "shrines",
+        "reserve": true,
+        "controls": 12
+      },
+      {
+        "r": "cup",
+        "reserve": true,
+        "controls": 12
+      }
+    ],
+    "savePreserved": true
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "homeControls": 9,
+    "reserveControls": 10,
+    "modes": [
+      {
+        "r": "narrow",
+        "reserve": false,
+        "controls": 11
+      },
+      {
+        "r": "siege",
+        "reserve": false,
+        "controls": 11
+      },
+      {
+        "r": "shrines",
+        "reserve": false,
+        "controls": 11
+      },
+      {
+        "r": "cup",
+        "reserve": false,
+        "controls": 11
+      },
+      {
+        "r": "narrow",
+        "reserve": true,
+        "controls": 12
+      },
+      {
+        "r": "siege",
+        "reserve": true,
+        "controls": 12
+      },
+      {
+        "r": "shrines",
+        "reserve": true,
+        "controls": 12
+      },
+      {
+        "r": "cup",
+        "reserve": true,
+        "controls": 12
+      }
+    ],
+    "savePreserved": true
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "homeControls": 9,
+    "reserveControls": 10,
+    "modes": [
+      {
+        "r": "narrow",
+        "reserve": false,
+        "controls": 11
+      },
+      {
+        "r": "siege",
+        "reserve": false,
+        "controls": 11
+      },
+      {
+        "r": "shrines",
+        "reserve": false,
+        "controls": 11
+      },
+      {
+        "r": "cup",
+        "reserve": false,
+        "controls": 11
+      },
+      {
+        "r": "narrow",
+        "reserve": true,
+        "controls": 12
+      },
+      {
+        "r": "siege",
+        "reserve": true,
+        "controls": 12
+      },
+      {
+        "r": "shrines",
+        "reserve": true,
+        "controls": 12
+      },
+      {
+        "r": "cup",
+        "reserve": true,
+        "controls": 12
+      }
+    ],
+    "savePreserved": true
+  }
+]

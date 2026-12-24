@@ -1,0 +1,471 @@
+{
+  "samples": 93,
+  "min": 4.51,
+  "out": [
+    {
+      "selector": ".home-logo",
+      "txt": "POKÉDUELO",
+      "ratio": 13.06
+    },
+    {
+      "selector": ".home-logo span",
+      "txt": "DUELO",
+      "ratio": 9.73
+    },
+    {
+      "selector": ".home-nav-kicker",
+      "txt": "ELIGE TU CAMINO",
+      "ratio": 8.54
+    },
+    {
+      "selector": ".home-main strong",
+      "txt": "Jugar ahora",
+      "ratio": 8.95
+    },
+    {
+      "selector": ".home-main small",
+      "txt": "Conquista · 2 jugadores",
+      "ratio": 7.67
+    },
+    {
+      "selector": ".home-line span",
+      "txt": "Elegir dueloConquista · A",
+      "ratio": 11.96
+    },
+    {
+      "selector": ".home-line span",
+      "txt": "Academia0/12 retos supera",
+      "ratio": 11.96
+    },
+    {
+      "selector": ".home-line span",
+      "txt": "Reto diario24/12 · Jaque ",
+      "ratio": 11.96
+    },
+    {
+      "selector": ".home-line small",
+      "txt": "Conquista · Asedio · Sant",
+      "ratio": 9.05
+    },
+    {
+      "selector": ".home-line small",
+      "txt": "0/12 retos superados",
+      "ratio": 9.05
+    },
+    {
+      "selector": ".home-line small",
+      "txt": "24/12 · Jaque mate en una",
+      "ratio": 9.05
+    },
+    {
+      "selector": ".home-tools .plain",
+      "txt": "Historial",
+      "ratio": 10.42
+    },
+    {
+      "selector": ".home-tools .plain",
+      "txt": "Reglas",
+      "ratio": 10.42
+    },
+    {
+      "selector": ".home-tools .plain",
+      "txt": "Medallas",
+      "ratio": 10.42
+    },
+    {
+      "selector": ".home-tools .plain",
+      "txt": "Opciones",
+      "ratio": 10.42
+    },
+    {
+      "selector": ".intro-entry strong",
+      "txt": "Primer duelo",
+      "ratio": 9.43
+    },
+    {
+      "selector": ".intro-entry small",
+      "txt": "Aprende jugando · 4 pasos",
+      "ratio": 8.5
+    },
+    {
+      "selector": ".variant-name",
+      "txt": "Conquista",
+      "ratio": 8.78
+    },
+    {
+      "selector": ".variant-name",
+      "txt": "Asedio",
+      "ratio": 9.72
+    },
+    {
+      "selector": ".variant-name",
+      "txt": "Santuarios",
+      "ratio": 9.72
+    },
+    {
+      "selector": ".variant-name",
+      "txt": "Copa",
+      "ratio": 9.72
+    },
+    {
+      "selector": ".variant-tabs button small",
+      "txt": "2 METAS",
+      "ratio": 4.95
+    },
+    {
+      "selector": ".variant-tabs button small",
+      "txt": "3 CAPTURAS",
+      "ratio": 5.95
+    },
+    {
+      "selector": ".variant-tabs button small",
+      "txt": "6 PUNTOS",
+      "ratio": 5.73
+    },
+    {
+      "selector": ".variant-tabs button small",
+      "txt": "6 DUELOS",
+      "ratio": 7.78
+    },
+    {
+      "selector": ".arena-brief h3",
+      "txt": "Conquista",
+      "ratio": 7.22
+    },
+    {
+      "selector": ".arena-brief p",
+      "txt": "Lleva a Pikachu a una de ",
+      "ratio": 10.16
+    },
+    {
+      "selector": ".arena-brief>small",
+      "txt": "Avanza y escolta a tu líd",
+      "ratio": 8.64
+    },
+    {
+      "selector": ".arena-goal small",
+      "txt": "METAS",
+      "ratio": 5.38
+    },
+    {
+      "selector": ".mode-radio span",
+      "txt": "Dos jugadores · mismo móv",
+      "ratio": 8.77
+    },
+    {
+      "selector": ".mode-radio span",
+      "txt": "Fácil",
+      "ratio": 8.27
+    },
+    {
+      "selector": ".mode-radio span",
+      "txt": "Normal",
+      "ratio": 8.27
+    },
+    {
+      "selector": ".mode-radio span",
+      "txt": "Difícil",
+      "ratio": 8.27
+    },
+    {
+      "selector": ".mode-actions .primary",
+      "txt": "Empezar partida",
+      "ratio": 9.47
+    },
+    {
+      "selector": ".mode-actions .plain",
+      "txt": "Seguir jugando",
+      "ratio": 10.04
+    },
+    {
+      "selector": ".mode-actions .plain",
+      "txt": "Entrenar · 0/12",
+      "ratio": 10.04
+    },
+    {
+      "selector": ".variant-name",
+      "txt": "Conquista",
+      "ratio": 9.72
+    },
+    {
+      "selector": ".variant-name",
+      "txt": "Asedio",
+      "ratio": 8.78
+    },
+    {
+      "selector": ".variant-name",
+      "txt": "Santuarios",
+      "ratio": 9.72
+    },
+    {
+      "selector": ".variant-name",
+      "txt": "Copa",
+      "ratio": 9.72
+    },
+    {
+      "selector": ".variant-tabs button small",
+      "txt": "2 METAS",
+      "ratio": 6.28
+    },
+    {
+      "selector": ".variant-tabs button small",
+      "txt": "3 CAPTURAS",
+      "ratio": 4.69
+    },
+    {
+      "selector": ".variant-tabs button small",
+      "txt": "6 PUNTOS",
+      "ratio": 5.73
+    },
+    {
+      "selector": ".variant-tabs button small",
+      "txt": "6 DUELOS",
+      "ratio": 7.78
+    },
+    {
+      "selector": ".arena-brief h3",
+      "txt": "Asedio",
+      "ratio": 7.35
+    },
+    {
+      "selector": ".arena-brief p",
+      "txt": "Captura tres Pokémon riva",
+      "ratio": 10.16
+    },
+    {
+      "selector": ".arena-brief>small",
+      "txt": "Intercambia piezas y calc",
+      "ratio": 8.64
+    },
+    {
+      "selector": ".arena-goal small",
+      "txt": "CAPTURAS",
+      "ratio": 4.76
+    },
+    {
+      "selector": ".mode-radio span",
+      "txt": "Dos jugadores · mismo móv",
+      "ratio": 8.77
+    },
+    {
+      "selector": ".mode-radio span",
+      "txt": "Fácil",
+      "ratio": 8.27
+    },
+    {
+      "selector": ".mode-radio span",
+      "txt": "Normal",
+      "ratio": 8.27
+    },
+    {
+      "selector": ".mode-radio span",
+      "txt": "Difícil",
+      "ratio": 8.27
+    },
+    {
+      "selector": ".mode-actions .primary",
+      "txt": "Empezar partida",
+      "ratio": 9.47
+    },
+    {
+      "selector": ".mode-actions .plain",
+      "txt": "Seguir jugando",
+      "ratio": 10.04
+    },
+    {
+      "selector": ".mode-actions .plain",
+      "txt": "Entrenar · 0/12",
+      "ratio": 10.04
+    },
+    {
+      "selector": ".variant-name",
+      "txt": "Conquista",
+      "ratio": 9.72
+    },
+    {
+      "selector": ".variant-name",
+      "txt": "Asedio",
+      "ratio": 9.72
+    },
+    {
+      "selector": ".variant-name",
+      "txt": "Santuarios",
+      "ratio": 8.78
+    },
+    {
+      "selector": ".variant-name",
+      "txt": "Copa",
+      "ratio": 9.72
+    },
+    {
+      "selector": ".variant-tabs button small",
+      "txt": "2 METAS",
+      "ratio": 6.28
+    },
+    {
+      "selector": ".variant-tabs button small",
+      "txt": "3 CAPTURAS",
+      "ratio": 5.95
+    },
+    {
+      "selector": ".variant-tabs button small",
+      "txt": "6 PUNTOS",
+      "ratio": 4.51
+    },
+    {
+      "selector": ".variant-tabs button small",
+      "txt": "6 DUELOS",
+      "ratio": 7.78
+    },
+    {
+      "selector": ".arena-brief h3",
+      "txt": "Santuarios",
+      "ratio": 7.51
+    },
+    {
+      "selector": ".arena-brief p",
+      "txt": "6 puntos: 1 por santuario",
+      "ratio": 10.16
+    },
+    {
+      "selector": ".arena-brief>small",
+      "txt": "Dos santuarios, dos forma",
+      "ratio": 8.64
+    },
+    {
+      "selector": ".arena-goal small",
+      "txt": "PUNTOS",
+      "ratio": 5.17
+    },
+    {
+      "selector": ".mode-radio span",
+      "txt": "Dos jugadores · mismo móv",
+      "ratio": 8.77
+    },
+    {
+      "selector": ".mode-radio span",
+      "txt": "Fácil",
+      "ratio": 8.27
+    },
+    {
+      "selector": ".mode-radio span",
+      "txt": "Normal",
+      "ratio": 8.27
+    },
+    {
+      "selector": ".mode-radio span",
+      "txt": "Difícil",
+      "ratio": 8.27
+    },
+    {
+      "selector": ".mode-actions .primary",
+      "txt": "Empezar partida",
+      "ratio": 9.47
+    },
+    {
+      "selector": ".mode-actions .plain",
+      "txt": "Seguir jugando",
+      "ratio": 10.04
+    },
+    {
+      "selector": ".mode-actions .plain",
+      "txt": "Entrenar · 0/12",
+      "ratio": 10.04
+    },
+    {
+      "selector": ".variant-name",
+      "txt": "Conquista",
+      "ratio": 9.72
+    },
+    {
+      "selector": ".variant-name",
+      "txt": "Asedio",
+      "ratio": 9.72
+    },
+    {
+      "selector": ".variant-name",
+      "txt": "Santuarios",
+      "ratio": 9.72
+    },
+    {
+      "selector": ".variant-name",
+      "txt": "Copa",
+      "ratio": 8.78
+    },
+    {
+      "selector": ".variant-tabs button small",
+      "txt": "2 METAS",
+      "ratio": 6.28
+    },
+    {
+      "selector": ".variant-tabs button small",
+      "txt": "3 CAPTURAS",
+      "ratio": 5.95
+    },
+    {
+      "selector": ".variant-tabs button small",
+      "txt": "6 PUNTOS",
+      "ratio": 5.73
+    },
+    {
+      "selector": ".variant-tabs button small",
+      "txt": "6 DUELOS",
+      "ratio": 6.13
+    },
+    {
+      "selector": ".arena-brief h3",
+      "txt": "Copa",
+      "ratio": 8.35
+    },
+    {
+      "selector": ".arena-brief p",
+      "txt": "Seis duelos: dos de cada ",
+      "ratio": 10.16
+    },
+    {
+      "selector": ".arena-brief>small",
+      "txt": "Puedes guardar y continua",
+      "ratio": 8.64
+    },
+    {
+      "selector": ".arena-goal small",
+      "txt": "DUELOS",
+      "ratio": 5.94
+    },
+    {
+      "selector": ".mode-radio span",
+      "txt": "Dos jugadores · mismo móv",
+      "ratio": 8.77
+    },
+    {
+      "selector": ".mode-radio span",
+      "txt": "Fácil",
+      "ratio": 8.27
+    },
+    {
+      "selector": ".mode-radio span",
+      "txt": "Normal",
+      "ratio": 8.27
+    },
+    {
+      "selector": ".mode-radio span",
+      "txt": "Difícil",
+      "ratio": 8.27
+    },
+    {
+      "selector": ".mode-actions .primary",
+      "txt": "Empezar copa",
+      "ratio": 9.47
+    },
+    {
+      "selector": ".mode-actions .plain",
+      "txt": "Seguir jugando",
+      "ratio": 10.04
+    },
+    {
+      "selector": ".mode-actions .plain",
+      "txt": "Entrenar · 0/12",
+      "ratio": 10.04
+    }
+  ]
+}

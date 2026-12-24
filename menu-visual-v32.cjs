@@ -1,0 +1,8 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict'),path=require('node:path');
+(async()=>{let b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH}),rows=[],prefix=process.argv[2]||'v32';for(let [width,height] of [[320,568],[393,852],[844,390],[1280,900]]){
+let p=await b.newPage({viewport:{width,height},isMobile:width<1000,hasTouch:width<1000}),err=[];p.on('pageerror',e=>err.push(e.message));const tap=sel=>width<1000?p.locator(sel).tap():p.locator(sel).click();
+await p.goto('file://'+path.resolve('index.html'));await p.evaluate(()=>document.fonts.ready);await p.locator('#home-play').waitFor();
+const read=async(selector)=>p.evaluate(selector=>{let root=document.querySelector(selector),r=root.getBoundingClientRect();return [...root.querySelectorAll('button,label.mode-radio')].map(e=>{let x=e.getBoundingClientRect();return{id:e.id||e.dataset.variant||e.querySelector('input')?.value,visible:x.width>0&&x.height>0,within:x.y>=r.y-1&&x.bottom<=r.bottom+1&&x.x>=r.x-1&&x.right<=r.right+1,width:Math.round(x.width),height:Math.round(x.height)}})},selector)
+let home=await read('.home-paper');await p.screenshot({path:prefix+'-home-'+width+'.png',animations:'disabled'});await tap('#home-mode');let mode=await read('.mode-paper');await p.screenshot({path:prefix+'-mode-'+width+'.png',animations:'disabled'});for(let r of ['siege','shrines','cup']){await tap('[data-variant='+r+']');if(width===393||width===844)await p.screenshot({path:prefix+'-'+r+'-'+width+'.png',animations:'disabled'});}
+assert.deepEqual(err,[]);rows.push({width,height,home,mode});await p.close();}await b.close();console.log(JSON.stringify(rows,null,2))
+})().catch(e=>{console.error(e);process.exit(1)});
