@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#102b30"><title>PokéDuelo · 6×6</title><meta name="pokeduelo-app" content="3.8"><script>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#102b30"><title>PokéDuelo · 6×6</title><meta name="pokeduelo-app" content="3.9"><script>
 const PokeApp=(()=>{const enabled=(location.protocol==='https:'||location.protocol==='http:')&&window.isSecureContext&&'serviceWorker' in navigator;
 let installPrompt=null;
 if(enabled){for(let [rel,href] of [['manifest','manifest.webmanifest'],['apple-touch-icon','icon-180.png'],['icon','icon-192.png']]){let l=document.createElement('link');l.rel=rel;l.href=href;document.head.append(l)}
@@ -47,7 +47,7 @@ header{display:flex;align-items:center;justify-content:space-between;gap:8px;bor
 <div class="arena"><div class="coords top" id="ct"></div><div class="coords left" id="cl"></div><div id="board" class="board" role="group" aria-label="Tablero de seis por seis"></div><div class="coords bottom" id="cb"></div><div class="coords right" id="cr"></div></div>
 <div id="player-a" class="player a"></div>
 <div id="turn" class="turn" aria-live="polite"></div><div id="cup-strip" class="cup-strip" hidden aria-label="Progreso de la copa"></div><div class="inspector" id="inspector"></div>
-<footer class="foot"><button class="plain" id="reset">Nueva partida</button><button class="plain" id="archive">Historial</button><button class="plain" id="sound">Sonido: no</button><span class="version">6×6 · v3.8</span></footer></main>
+<footer class="foot"><button class="plain" id="reset">Nueva partida</button><button class="plain" id="archive">Historial</button><button class="plain" id="sound">Sonido: no</button><span class="version">6×6 · v3.9</span></footer></main>
 <div class="modal" hidden id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><section class="paper" id="paper"></section></div><div id="toast" class="toast" hidden role="status"></div>
 <script id="engine-source">/*ENGINE*/</script><script id="bot-source">/*BOT*/</script><script>/*CUP*/</script><script id="replay-source">/*REPLAY*/</script><script id="tactics-source">/*TACTICS*/</script><script>/*TRAINING*/</script><script>/*BACKUP*/
 /*MEDALS*/

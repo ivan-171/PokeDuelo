@@ -1,0 +1,38 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "optionsControls": 7,
+    "confirmationControls": 3,
+    "realBoardSquares": 108,
+    "keyboard": true,
+    "unchangedPreview": true
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "optionsControls": 7,
+    "confirmationControls": 3,
+    "realBoardSquares": 108,
+    "keyboard": true,
+    "unchangedPreview": true
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "optionsControls": 7,
+    "confirmationControls": 3,
+    "realBoardSquares": 108,
+    "keyboard": true,
+    "unchangedPreview": true
+  },
+  {
+    "width": 1280,
+    "height": 900,
+    "optionsControls": 7,
+    "confirmationControls": 3,
+    "realBoardSquares": 108,
+    "keyboard": true,
+    "unchangedPreview": true
+  }
+]

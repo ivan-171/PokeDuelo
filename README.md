@@ -1,4 +1,4 @@
-# PokéDuelo · 3.8
+# PokéDuelo · 3.9
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -133,3 +133,6 @@ Tras acabar una partida o ronda de Copa, abre **Revisar partida → Analizar jug
 
 ## Entrenamiento personal 3.0
 En **Momentos clave**, toca Practicar junto a un cierre no jugado o una defensa disponible. Juegas la posición real de ese momento, del lado Azul o Rojo que correspondía. No aparece la solución hasta solicitar Pista, que marca una pieza; puedes elegir cualquier movimiento legal. El ejercicio acepta **todas** las soluciones verificadas: un cierre inmediato o una defensa que evita que el rival gane en su siguiente respuesta/inicio de turno, incluso si hay más de una. Si eliges mal, explica qué ocurrió y en una defensa puede mostrar una respuesta rival de cierre auténtica. Repite sin penalización o vuelve al análisis y a la repetición original. No genera retos en momentos sin defensa posible, no da ayuda durante una partida viva, y no modifica la partida, la Copa, el historial, los marcadores, las insignias, el diario ni la reserva. Funciona sin conexión.
+
+## Consola de ajustes y guardado · 3.9
+Preferencias agrupadas y estados visibles; instalación opcional con comprobación real del modo sin conexión. Las copias enseñan el tablero reconstruido del duelo actual y seleccionado, progreso y reserva. La acción de reemplazar se distingue del resto; descarga, cancelación y confirmación siguen visibles en pantalla pequeña. No se altera el formato de copia ni las reglas.

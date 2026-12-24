@@ -1,0 +1,366 @@
+{
+  "samples": 72,
+  "min": 7.01,
+  "out": [
+    {
+      "selector": "#modal-title",
+      "txt": "Opciones",
+      "ratio": 11.33
+    },
+    {
+      "selector": ".options-heading p",
+      "txt": "No cambian el duelo ni tu",
+      "ratio": 10.82
+    },
+    {
+      "selector": ".options-section",
+      "txt": "ARENA Y ACCESIBILIDAD",
+      "ratio": 8.64
+    },
+    {
+      "selector": ".options-section",
+      "txt": "DISPOSITIVO Y PROGRESO",
+      "ratio": 8.64
+    },
+    {
+      "selector": ".option-row strong",
+      "txt": "Girar por turno",
+      "ratio": 8.76
+    },
+    {
+      "selector": ".option-row strong",
+      "txt": "Tablero contrastado",
+      "ratio": 9.97
+    },
+    {
+      "selector": ".option-row strong",
+      "txt": "Reducir movimiento",
+      "ratio": 8.76
+    },
+    {
+      "selector": ".option-row strong",
+      "txt": "Sonido",
+      "ratio": 9.97
+    },
+    {
+      "selector": ".option-row small",
+      "txt": "Dos jugadores: equipo en ",
+      "ratio": 7.81
+    },
+    {
+      "selector": ".option-row small",
+      "txt": "Casillas y marcas más vis",
+      "ratio": 8.89
+    },
+    {
+      "selector": ".option-row small",
+      "txt": "Menos animación; respeta ",
+      "ratio": 7.81
+    },
+    {
+      "selector": ".option-row small",
+      "txt": "Efectos de jugada.",
+      "ratio": 8.89
+    },
+    {
+      "selector": ".option-state",
+      "txt": "NO",
+      "ratio": 11.84
+    },
+    {
+      "selector": ".option-state",
+      "txt": "NO",
+      "ratio": 11.84
+    },
+    {
+      "selector": ".option-state",
+      "txt": "NO",
+      "ratio": 11.84
+    },
+    {
+      "selector": ".option-state",
+      "txt": "NO",
+      "ratio": 11.84
+    },
+    {
+      "selector": ".app-option",
+      "txt": "Copias ›",
+      "ratio": 8.3
+    },
+    {
+      "selector": ".option-footer button",
+      "txt": "Menú",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".option-footer button",
+      "txt": "Volver al tablero",
+      "ratio": 9.47
+    },
+    {
+      "selector": "#modal-title",
+      "txt": "Opciones",
+      "ratio": 11.33
+    },
+    {
+      "selector": ".options-heading p",
+      "txt": "No cambian el duelo ni tu",
+      "ratio": 10.82
+    },
+    {
+      "selector": ".options-section",
+      "txt": "ARENA Y ACCESIBILIDAD",
+      "ratio": 8.64
+    },
+    {
+      "selector": ".options-section",
+      "txt": "DISPOSITIVO Y PROGRESO",
+      "ratio": 8.64
+    },
+    {
+      "selector": ".option-row strong",
+      "txt": "Girar por turno",
+      "ratio": 8.76
+    },
+    {
+      "selector": ".option-row strong",
+      "txt": "Tablero contrastado",
+      "ratio": 9.97
+    },
+    {
+      "selector": ".option-row strong",
+      "txt": "Reducir movimiento",
+      "ratio": 8.76
+    },
+    {
+      "selector": ".option-row strong",
+      "txt": "Sonido",
+      "ratio": 9.97
+    },
+    {
+      "selector": ".option-row small",
+      "txt": "Dos jugadores: equipo en ",
+      "ratio": 7.81
+    },
+    {
+      "selector": ".option-row small",
+      "txt": "Casillas y marcas más vis",
+      "ratio": 8.89
+    },
+    {
+      "selector": ".option-row small",
+      "txt": "Menos animación; respeta ",
+      "ratio": 7.81
+    },
+    {
+      "selector": ".option-row small",
+      "txt": "Efectos de jugada.",
+      "ratio": 8.89
+    },
+    {
+      "selector": ".option-state",
+      "txt": "SÍ",
+      "ratio": 7.8
+    },
+    {
+      "selector": ".option-state",
+      "txt": "SÍ",
+      "ratio": 7.8
+    },
+    {
+      "selector": ".option-state",
+      "txt": "SÍ",
+      "ratio": 7.8
+    },
+    {
+      "selector": ".option-state",
+      "txt": "SÍ",
+      "ratio": 7.8
+    },
+    {
+      "selector": ".app-option",
+      "txt": "Copias ›",
+      "ratio": 8.3
+    },
+    {
+      "selector": ".option-footer button",
+      "txt": "Menú",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".option-footer button",
+      "txt": "Volver al tablero",
+      "ratio": 9.47
+    },
+    {
+      "selector": "#modal-title",
+      "txt": "Copias de seguridad",
+      "ratio": 11.33
+    },
+    {
+      "selector": ".backup-heading p",
+      "txt": "Tu partida, marcadores y ",
+      "ratio": 10.15
+    },
+    {
+      "selector": ".backup-current small",
+      "txt": "AHORA EN ESTE DISPOSITIVO",
+      "ratio": 7.36
+    },
+    {
+      "selector": ".backup-summary strong",
+      "txt": "Conquista",
+      "ratio": 10.7
+    },
+    {
+      "selector": ".backup-summary span",
+      "txt": "",
+      "ratio": 9.1
+    },
+    {
+      "selector": ".backup-summary span",
+      "txt": "2 jugadores",
+      "ratio": 9.95
+    },
+    {
+      "selector": ".backup-summary span",
+      "txt": "0 jugadas · Turno Azul",
+      "ratio": 9.95
+    },
+    {
+      "selector": ".backup-summary span",
+      "txt": "Victorias Azul 0 / Rojo 0",
+      "ratio": 9.95
+    },
+    {
+      "selector": ".backup-summary span",
+      "txt": "Academia 0/12 · Diario 0 ",
+      "ratio": 9.95
+    },
+    {
+      "selector": "#backup-export",
+      "txt": "Descargar copia",
+      "ratio": 9.47
+    },
+    {
+      "selector": "#backup-import",
+      "txt": "Importar archivo ›",
+      "ratio": 8.3
+    },
+    {
+      "selector": ".option-footer button",
+      "txt": "Opciones",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".option-footer button",
+      "txt": "Volver al tablero",
+      "ratio": 9.47
+    },
+    {
+      "selector": "#modal-title",
+      "txt": "¿Cargar esta copia?",
+      "ratio": 11.33
+    },
+    {
+      "selector": ".backup-warning",
+      "txt": "Sustituye partida, marcad",
+      "ratio": 9.4
+    },
+    {
+      "selector": ".backup-current small",
+      "txt": "GUARDADO ACTUAL",
+      "ratio": 7.36
+    },
+    {
+      "selector": ".backup-incoming small",
+      "txt": "COPIA SELECCIONADA",
+      "ratio": 7.21
+    },
+    {
+      "selector": ".backup-summary strong",
+      "txt": "Conquista",
+      "ratio": 10.7
+    },
+    {
+      "selector": ".backup-summary strong",
+      "txt": "Asedio",
+      "ratio": 8.51
+    },
+    {
+      "selector": ".backup-summary span",
+      "txt": "",
+      "ratio": 9.1
+    },
+    {
+      "selector": ".backup-summary span",
+      "txt": "2 jugadores",
+      "ratio": 9.95
+    },
+    {
+      "selector": ".backup-summary span",
+      "txt": "0 jugadas · Turno Azul",
+      "ratio": 9.95
+    },
+    {
+      "selector": ".backup-summary span",
+      "txt": "Victorias Azul 0 / Rojo 0",
+      "ratio": 9.95
+    },
+    {
+      "selector": ".backup-summary span",
+      "txt": "Academia 0/12 · Diario 0 ",
+      "ratio": 9.95
+    },
+    {
+      "selector": ".backup-summary span",
+      "txt": "",
+      "ratio": 9.1
+    },
+    {
+      "selector": ".backup-summary span",
+      "txt": "2 jugadores",
+      "ratio": 7.91
+    },
+    {
+      "selector": ".backup-summary span",
+      "txt": "5 jugadas · Turno Azul",
+      "ratio": 7.91
+    },
+    {
+      "selector": ".backup-summary span",
+      "txt": "Victorias Azul 36 / Rojo ",
+      "ratio": 7.91
+    },
+    {
+      "selector": ".backup-summary span",
+      "txt": "Academia 1/12 · Diario 1 ",
+      "ratio": 7.91
+    },
+    {
+      "selector": ".backup-summary span",
+      "txt": "24/12/26, 4:58",
+      "ratio": 7.91
+    },
+    {
+      "selector": ".backup-caution",
+      "txt": "Descarga el actual antes ",
+      "ratio": 10.82
+    },
+    {
+      "selector": ".option-footer button",
+      "txt": "Descargar actual",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".option-footer button",
+      "txt": "Cancelar",
+      "ratio": 8.25
+    },
+    {
+      "selector": ".option-footer button",
+      "txt": "Reemplazar guardado",
+      "ratio": 7.01
+    }
+  ]
+}
