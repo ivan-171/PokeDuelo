@@ -1,0 +1,30 @@
+[
+  {
+    "lesson": "move",
+    "plies": 0,
+    "legal": 17,
+    "correct": 2,
+    "invalid": 1279
+  },
+  {
+    "lesson": "capture",
+    "plies": 4,
+    "legal": 19,
+    "correct": 1,
+    "invalid": 1277
+  },
+  {
+    "lesson": "check",
+    "plies": 2,
+    "legal": 7,
+    "correct": 7,
+    "invalid": 1289
+  },
+  {
+    "lesson": "goal",
+    "plies": 66,
+    "legal": 4,
+    "correct": 2,
+    "invalid": 1292
+  }
+]
