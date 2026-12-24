@@ -1,4 +1,4 @@
-# PokéDuelo · 2.2
+# PokéDuelo · 2.3
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -85,3 +85,6 @@ Giro por turno opcional para dos jugadores locales: el equipo que juega queda ab
 
 ## Arenario de práctica 2.2
 Desde **Reglas → Pokémon**, toca cualquiera de los seis sprites. El tablero de demostración permite probar un movimiento real, primero libre y luego con obstáculos. Las marcas de destino y captura provienen del mismo motor que el duelo. El aspa señala un destino que era accesible en la posición libre pero en la nueva configuración no es legal. Comprueba especialmente los saltos de Rapidash y Gengar, el bloqueo de Onix y Alakazam y la imposibilidad de meter a Pikachu en jaque. Es un escenario de enseñanza aislado con dos líderes, no una partida ni un reto con premio; repetir o cerrar no altera guardados, resultados ni progreso.
+
+## Cuaderno de partida 2.3
+Pulsa **Jugadas** en la banda de información del tablero. Puedes consultar la partida actual aunque todavía no haya terminado, ver capturas, jaques, puntos reales de Santuarios y el equipo que empezó. Las jugadas se ordenan de la última a la primera; toca cualquiera para revisar esa posición o usa «Ver inicio». El tablero de consulta es de solo lectura y no cambia marcadores, reglas, ronda de Copa ni progreso. Las partidas terminadas siguen teniendo su propio Historial.

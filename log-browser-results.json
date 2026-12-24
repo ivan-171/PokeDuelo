@@ -1,0 +1,226 @@
+{
+  "rows": [
+    {
+      "width": 320,
+      "height": 568,
+      "rule": "narrow",
+      "opener": "a",
+      "plies": 28,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "rule": "narrow",
+      "opener": "b",
+      "plies": 28,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "rule": "siege",
+      "opener": "a",
+      "plies": 38,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "rule": "siege",
+      "opener": "b",
+      "plies": 40,
+      "terminal": false,
+      "readOnly": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "rule": "shrines",
+      "opener": "a",
+      "plies": 20,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "rule": "shrines",
+      "opener": "b",
+      "plies": 16,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "rule": "narrow",
+      "opener": "a",
+      "plies": 28,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "rule": "narrow",
+      "opener": "b",
+      "plies": 28,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "rule": "siege",
+      "opener": "a",
+      "plies": 38,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "rule": "siege",
+      "opener": "b",
+      "plies": 40,
+      "terminal": false,
+      "readOnly": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "rule": "shrines",
+      "opener": "a",
+      "plies": 20,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "rule": "shrines",
+      "opener": "b",
+      "plies": 16,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "rule": "narrow",
+      "opener": "a",
+      "plies": 28,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "rule": "narrow",
+      "opener": "b",
+      "plies": 28,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "rule": "siege",
+      "opener": "a",
+      "plies": 38,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "rule": "siege",
+      "opener": "b",
+      "plies": 40,
+      "terminal": false,
+      "readOnly": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "rule": "shrines",
+      "opener": "a",
+      "plies": 20,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "rule": "shrines",
+      "opener": "b",
+      "plies": 16,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "rule": "narrow",
+      "opener": "a",
+      "plies": 28,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "rule": "narrow",
+      "opener": "b",
+      "plies": 28,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "rule": "siege",
+      "opener": "a",
+      "plies": 38,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "rule": "siege",
+      "opener": "b",
+      "plies": 40,
+      "terminal": false,
+      "readOnly": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "rule": "shrines",
+      "opener": "a",
+      "plies": 20,
+      "terminal": true,
+      "readOnly": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "rule": "shrines",
+      "opener": "b",
+      "plies": 16,
+      "terminal": true,
+      "readOnly": true
+    }
+  ],
+  "events": {
+    "check": 96,
+    "capture": 52,
+    "points": 64,
+    "terminal": 20
+  }
+}
