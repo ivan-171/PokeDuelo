@@ -1,9 +1,12 @@
-# PokéDuelo · 1.8
+# PokéDuelo · 1.9
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
 ## Identidad visual 1.8
 Interfaz de consola táctica: tablero de esmalte y marfil, paleta verde petróleo, azul y coral, amarillo para acciones primarias, tipografía Barlow Condensed para títulos y números y cuerpo de texto legible. Iconos de línea dibujados para este proyecto, corona y banderas gráficas, escudos, marcas de selección y captura redundantes. Menú de modo/rival compacto y directo, disposición de escritorio y horizontal pensada para el tablero; sprites originales intactos. Fuente Barlow Condensed bajo SIL OFL 1.1 (véase [licencia](OFL-Barlow.txt)); todo se incluye en el HTML offline. Consulta [QA V1.8](QA-v18.md).
+
+## Menú principal
+En la primera visita aparece el menú de título con la arena y sprites originales, **Jugar ahora** (Conquista local por defecto), **Elegir duelo**, Academia, reto diario, historial, reglas y sonido. Una partida existente se abre directamente al recargar; toca el título **PokéDuelo · MENÚ** para entrar y salir sin perder ninguna jugada ni ronda. Si hay un resultado final, el menú permite verlo. Durante el menú la IA se pausa y se reanuda al cerrar. Las piezas se desplazan visualmente durante una jugada, sin retrasar el motor; se respeta la preferencia de movimiento reducido. La primera jugada tiene una indicación breve en pantalla. Consulta [QA V1.9](QA-v19.md).
 
 ## Rival local
 Pulsa **Nueva partida** o el botón **2P/IA** junto al título. Elige dos jugadores o Fácil, Normal o Difícil. En modo IA controlas Azul y el rival Rojo. El marcador es independiente para cada dificultad y no afecta al modo para dos. La IA usa el mismo motor y no tiene reglas ni información adicionales.

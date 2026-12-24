@@ -9,5 +9,6 @@
 8. V1.6: academia táctica opcional, 12 retos comprobados por motor, respuesta explicada, pistas y progreso independiente.
 9. V1.7: 28 retos diarios nuevos, sin rachas ni sanciones; tres días disponibles y logro por fecha, objetivos visibles junto al tablero horizontal.
 10. V1.8: rediseño visual de consola táctica, colores, iconografía original, tipografía embebida, HUD y menús.
-11. Próxima revisión: reforzar experiencia de entrada y regreso, claridad de navegación y feedback visual de victoria/derrota sin perder acceso rápido al tablero.
-12. Cada iteración vuelve al análisis: desarrollar, probar reglas, validar interacción móvil realista, inspeccionar capturas, comparar métricas con la versión anterior, desplegar y verificar Pages. Mantener el proyecto separado de PokeChess y respetar los datos guardados. Continuar mientras el usuario quiera y el presupuesto de uso de Dot lo permita.
+11. V1.9: pantalla de título, navegación rápida (sin interrumpir una partida guardada), deslizamiento visual de piezas, foco/modal y ayuda breve.
+12. V2.0: reforzar identidad visual de cada modalidad y feedback de objetivos y resultados; revisión integral, pruebas de contraste y conservación del juego.
+13. Cada iteración vuelve al análisis: desarrollar, probar reglas, validar interacción móvil realista, inspeccionar capturas, comparar métricas con la versión anterior, desplegar y verificar Pages. Mantener el proyecto separado de PokeChess y respetar los datos guardados. Continuar mientras el usuario quiera y el presupuesto de uso de Dot lo permita.
