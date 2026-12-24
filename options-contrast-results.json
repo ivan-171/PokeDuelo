@@ -1,0 +1,137 @@
+[
+  {
+    "arena": "shrines",
+    "signal": "coordinates",
+    "foreground": "ffffff",
+    "background": "253139",
+    "ratio": 13.32,
+    "minimum": 4.5,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "legal-light",
+    "foreground": "142c32",
+    "background": "fff5da",
+    "ratio": 13.46,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "legal-dark",
+    "foreground": "142c32",
+    "background": "a0a9af",
+    "ratio": 6.12,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "capture-light",
+    "foreground": "801d2a",
+    "background": "fff5da",
+    "ratio": 9.09,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "capture-dark",
+    "foreground": "801d2a",
+    "background": "a0a9af",
+    "ratio": 4.13,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "last-origin-light",
+    "foreground": "192930",
+    "background": "fff5da",
+    "ratio": 13.79,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "last-origin-dark",
+    "foreground": "192930",
+    "background": "a0a9af",
+    "ratio": 6.27,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "last-destination-light",
+    "foreground": "192930",
+    "background": "fff5da",
+    "ratio": 13.79,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "last-destination-dark",
+    "foreground": "192930",
+    "background": "a0a9af",
+    "ratio": 6.27,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "shrine-light",
+    "foreground": "63491c",
+    "background": "fff5da",
+    "ratio": 7.73,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "shrine-dark",
+    "foreground": "63491c",
+    "background": "a0a9af",
+    "ratio": 3.52,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "shrine-blue-light",
+    "foreground": "17445d",
+    "background": "fff5da",
+    "ratio": 9.56,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "shrine-blue-dark",
+    "foreground": "17445d",
+    "background": "a0a9af",
+    "ratio": 4.35,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "shrine-red-light",
+    "foreground": "8b252b",
+    "background": "fff5da",
+    "ratio": 8.06,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "shrine-red-dark",
+    "foreground": "8b252b",
+    "background": "a0a9af",
+    "ratio": 3.67,
+    "minimum": 3,
+    "passes": true
+  }
+]

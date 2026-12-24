@@ -1,0 +1,16 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict'),path=require('node:path');
+(async()=>{let b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH}),rows=[];
+for(let [width,height] of [[320,568],[393,852],[844,390],[1280,900]]){
+let p=await b.newPage({viewport:{width,height},hasTouch:width<1000,isMobile:width<1000}),errors=[];p.on('pageerror',e=>errors.push(e.message));await p.goto('file://'+path.resolve('index.html')+'?qa=1');
+const click=s=>p.locator(s).click(),state=()=>p.evaluate(()=>__qa.state()),config=()=>p.evaluate(()=>__qa.config()),first=()=>p.locator('#board .cell').first().getAttribute('data-i'),options=async()=>{await click('#home');await click('#home-options')};
+const before=await state();await options();assert.equal(await p.locator('.option-row').count(),4);await p.screenshot({path:'qa-options-'+width+'.png'});
+for(let row of await p.locator('.option-row').all()){let z=await row.boundingBox();assert(z.height>=44&&z.y>=0&&z.y+z.height<=height,'option clipped '+width+JSON.stringify(z))}
+await click('[data-pref=autoFlip]');await click('[data-pref=contrast]');await click('[data-pref=reduceMotion]');assert.deepEqual(await state(),before);await click('#options-done');assert.equal(await first(),'0');assert(await p.locator('body.high-contrast.reduce-motion').count());
+let m=await p.evaluate(()=>__qa.legal()[0]);await click('#board [data-i="'+m[0]+'"]');assert(await p.locator('#board [data-i="'+m[1]+'"].target').count());await click('#board [data-i="'+m[1]+'"]');assert.equal((await state()).ply,1);assert.equal(await first(),'35');assert.equal(await p.locator('#ct').textContent(),'FEDCBA');assert.equal(await p.locator('#cl').textContent(),'123456');assert.equal(await p.locator('#board .slide-move').count(),0);assert.match(await p.locator('#turn').textContent(),/Pasa el móvil/);await p.screenshot({path:'qa-auto-'+width+'.png'});
+await p.reload();assert.equal(await first(),'35');assert.equal((await state()).ply,1);assert((await config()).prefs.contrast);
+await click('#home');await click('#home-academy');await p.locator('.training-grid button').first().click();assert.equal(await p.locator('#training-board .cell').first().getAttribute('data-training-cell'),'0'); // replaced below
+await p.keyboard.press('Escape');await click('#flip');assert.equal(await first(),'0');assert.equal((await config()).prefs.autoFlip,false);let next=await p.evaluate(()=>__qa.legal()[0]);await click('#board [data-i="'+next[0]+'"]');await click('#board [data-i="'+next[1]+'"]');assert.equal(await first(),'0');assert.equal(await p.locator('#board .slide-move').count(),0);assert.equal((await state()).ply,2);
+await options();await click('[data-pref=autoFlip]');await click('[data-pref=reduceMotion]');await click('#options-done');assert.equal(await first(),'0');
+await click('#mode');await p.locator('label:has(input[value=easy])').click();await click('#confirm-reset');assert.equal((await config()).mode,'bot');await p.waitForFunction(()=>__qa.state().turn==='a');assert.equal(await first(),'0');assert((await config()).prefs.autoFlip);assert.deepEqual(errors,[]);
+rows.push({width,height,options:true,orientation:true,reload:true,training:true,manual:true,bot:true});await p.close();
+}await b.close();console.log(JSON.stringify(rows,null,2))})().catch(e=>{console.error(e);process.exit(1)});

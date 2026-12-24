@@ -1,4 +1,4 @@
-# PokéDuelo · 2.0
+# PokéDuelo · 2.1
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -6,7 +6,7 @@ Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA
 Interfaz de consola táctica: tablero de esmalte y marfil, paleta verde petróleo, azul y coral, amarillo para acciones primarias, tipografía Barlow Condensed para títulos y números y cuerpo de texto legible. Iconos de línea dibujados para este proyecto, corona y banderas gráficas, escudos, marcas de selección y captura redundantes. Menú de modo/rival compacto y directo, disposición de escritorio y horizontal pensada para el tablero; sprites originales intactos. Fuente Barlow Condensed bajo SIL OFL 1.1 (véase [licencia](OFL-Barlow.txt)); todo se incluye en el HTML offline. Consulta [QA V1.8](QA-v18.md).
 
 ## Menú principal
-En la primera visita aparece el menú de título con la arena y sprites originales, **Jugar ahora** (Conquista local por defecto), **Elegir duelo**, Academia, reto diario, historial, reglas y sonido. Una partida existente se abre directamente al recargar; toca el título **PokéDuelo · MENÚ** para entrar y salir sin perder ninguna jugada ni ronda. Si hay un resultado final, el menú permite verlo. Durante el menú la IA se pausa y se reanuda al cerrar. Las piezas se desplazan visualmente durante una jugada, sin retrasar el motor; se respeta la preferencia de movimiento reducido. La primera jugada tiene una indicación breve en pantalla. Consulta [QA V1.9](QA-v19.md).
+En la primera visita aparece el menú de título con la arena y sprites originales, **Jugar ahora** (Conquista local por defecto), **Elegir duelo**, Academia, reto diario, historial, reglas y opciones. Una partida existente se abre directamente al recargar; toca el título **PokéDuelo · MENÚ** para entrar y salir sin perder ninguna jugada ni ronda. Si hay un resultado final, el menú permite verlo. Durante el menú la IA se pausa y se reanuda al cerrar. Las piezas se desplazan visualmente durante una jugada, sin retrasar el motor; se respeta la preferencia de movimiento reducido. La primera jugada tiene una indicación breve en pantalla. Consulta [QA V1.9](QA-v19.md).
 
 ## Arenas y objetivos 2.0
 Cada modalidad tiene su propio tablero y marco: Conquista en esmalte verde, Asedio en piedra y bronce con inlay recto, Santuarios en piedra violeta y ornamento diagonal. Las vistas previas, duelos, Academia, reto diario y revisión usan la modalidad correcta; el color de Azul y Rojo y las marcas de equipo no cambian. Las metas de Conquista se muestran mediante sus coordenadas, sin barra que sugiera una distancia de victoria falsa. Asedio y Santuarios muestran el contador exacto y fichas de progreso (3 capturas / 6 puntos); la bandeja de capturas y victorias se distingue del objetivo. El resultado muestra el progreso real de ambos lados. Consulta [QA V2.0](QA-v20.md).
@@ -79,3 +79,6 @@ Primer prototipo: únicamente mate. 180 simulaciones aleatorias: 175 tablas; 180
 
 ## Desarrollo
 `node test.js` ejecuta pruebas y simulaciones deterministas. `python build.py` requiere Pillow y compone el HTML autocontenido a partir del motor, UI, plantilla y sprites. Se incluyen sprites originales de Pokémon Blanco y Negro obtenidos de [PokéAPI/sprites](https://github.com/PokeAPI/sprites/tree/master/sprites/pokemon/versions/generation-v/black-white) (IDs 25, 95, 65, 78, 123, 94), sin alteración de sus dibujos, recortados por transparencia para ajustarlos a las fichas. Pokémon y los sprites son propiedad de sus titulares; proyecto de aficionado no oficial, no comercial. La publicación en Pages es públicamente accesible.
+
+## Opciones 2.1
+Giro por turno opcional para dos jugadores locales: el equipo que juega queda abajo; la pulsación de giro manual desactiva el automático. No se aplica contra IA, y la revisión y academia conservan Azul abajo. Contraste de tablero reforzado, movimiento reducido (también se respeta el sistema), y sonido existente. Se conservan las preferencias y las partidas. Acceso desde el menú principal. 

@@ -11,5 +11,6 @@
 10. V1.8: rediseño visual de consola táctica, colores, iconografía original, tipografía embebida, HUD y menús.
 11. V1.9: pantalla de título, navegación rápida (sin interrumpir una partida guardada), deslizamiento visual de piezas, foco/modal y ayuda breve.
 12. V2.0: tres arenas con material y señales de modo propias, objetivos exactos, bandeja de capturas y resumen de resultados.
-13. Próxima revisión: mejorar las opciones para juego local cara a cara y accesibilidad, sin alterar reglas ni forzar rotaciones.
-14. Cada iteración vuelve al análisis: desarrollar, probar reglas, validar interacción móvil realista, inspeccionar capturas, comparar métricas con la versión anterior, desplegar y verificar Pages. Mantener el proyecto separado de PokeChess y respetar los datos guardados. Continuar mientras el usuario quiera y el presupuesto de uso de Dot lo permita.
+13. V2.1: opciones de giro automático por turno local, giro manual, contraste y reducción de movimiento. Pruebas y auditoría sin cambiar motor.
+14. Próxima revisión: guía gráfica de movimientos integrada y lectura visual del reglamento, con menos texto y sin invadir el tablero.
+15. Cada iteración vuelve al análisis: desarrollar, probar reglas, validar interacción móvil realista, inspeccionar capturas, comparar métricas con la versión anterior, desplegar y verificar Pages. Mantener el proyecto separado de PokeChess y respetar los datos guardados. Continuar mientras el usuario quiera y el presupuesto de uso de Dot lo permita.

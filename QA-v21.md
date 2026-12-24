@@ -1,0 +1,8 @@
+# QA 2.1 — Un móvil, dos jugadores
+
+- Preferencias normalizadas, guardadas junto a configuración existente. Viejos guardados sin campos nuevos conservan la orientación manual. Giro automático desactivado por defecto y nunca activo contra IA. Giro manual durante modo automático lo desactiva. No cambia ninguna regla ni motor.
+- Giro local: las filas/columnas, piezas, orden de jugadores y marcas legales rotan juntas; el texto «Pasa el móvil» aparece después de una jugada. No se añade diálogo ni se retrasa el turno. Se suprime la animación de desplazamiento entre orientaciones distintas. Archivo y Academia siempre muestran Azul abajo.
+- Menú de opciones: cuatro controles visibles y utilizables en cuatro tamaños (320×568, 393×852, 844×390 y 1280×900), regreso a juego y menú sin modificar partida. Contraste opcional neutro, marcas y letras redundantes, movimiento reducido local o del sistema, sonido ya existente. Contraste de referencia: 15 pares, mínimo 3.52:1 para los indicadores gráficos; coordenadas superan 4.5:1.
+- Pruebas: cuatro recorridos de opciones con giro y reentrada, entrenamiento, giro manual, reducción de movimiento con giro fijo, IA sin giro automático; 12 escenarios de objetivos/terminación/revisión por defecto y 12 con giro y contraste activos; dos copas completas de 118 jugadas cada una (normal y giro automático), tres tamaños de copa contra IA en cada pasada, 9 migraciones, 4 accesos iniciales y reentrada, foco y pausa/reanudación de IA, movimiento reducido por sistema. Sin errores JavaScript en las pruebas.
+- Capturas reales de Chromium en tamaños representativos revisadas; no se ha probado físicamente en iPhone.
+- Motor SHA256 idéntico a 2.0: a8afb1074b6dd2db5b8d58e31d2f03710180e8c1a0bfd15dd961547df1ec7fe3.
