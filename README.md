@@ -1,4 +1,4 @@
-# PokéDuelo · 2.6
+# PokéDuelo · 2.7
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -100,3 +100,6 @@ En Menú → Opciones → Copias, descarga un archivo JSON de tu guardado comple
 ## Lectura táctica 2.6
 Al tocar un Pokémon, la banda de información indica sus coordenadas, sus destinos legales y los que están bloqueados porque dejarían a Pikachu en jaque. Un candado marca estos últimos en el tablero; tocarlo explica por qué no puedes mover allí, conserva la ficha seleccionada y no consume turno. No descubre una estrategia óptima ni da consejos de IA: solo visualiza restricciones del motor existentes. En teclado, se conserva el foco de la casilla seleccionada. No cambian reglas, puntuaciones ni partidas guardadas.
 Estudio de Escaramuza: no integrado; consulta [el protocolo y resultados](SKIRMISH-STUDY.md).
+
+## Sala de partidas 2.7
+Puedes tener dos partidas: una activa y otra en reserva. Desde **Nueva partida**, elige modalidad/rival. Si hay una partida o Copa en curso y la plaza está libre, «Pausar y empezar» guarda su posición exacta y abre el nuevo duelo. En el menú principal o en Elegir duelo, toca **Continuar reserva** (mini-tablero, rival, jugadas, ronda/puntos si procede): se intercambian ambas si la actual está en curso. Una Copa puede pausarse entre rondas, y la IA no juega mientras está en reserva. Si quieres una tercera con dos partidas pendientes, eliges explícitamente cuál conservar o cancelas. Una partida terminada no ocupa plaza de reserva; permanece en Historial. No se duplican marcadores, progreso ni resultados. Las copias portables versión 2 incluyen ambas plazas; se pueden importar copias de la versión 1 sin perder datos. Todo sigue guardándose localmente; si falla el almacenamiento la operación no se confirma.

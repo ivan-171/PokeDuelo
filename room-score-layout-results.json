@@ -1,0 +1,158 @@
+[
+  {
+    "w": 320,
+    "h": 568,
+    "layout": [
+      {
+        "name": "FÁCIL",
+        "h": 44,
+        "visible": true
+      },
+      {
+        "name": "NORMAL",
+        "h": 44,
+        "visible": true
+      },
+      {
+        "name": "DIFÍCIL",
+        "h": 44,
+        "visible": true
+      },
+      {
+        "name": "CONTINUAR RESERVA\nASEDIO\n2 jugadores · 5 jugadas · Turno Rojo\n›",
+        "h": 57,
+        "visible": true
+      },
+      {
+        "name": "ELEGIR QUÉ CONSERVAR",
+        "h": 48,
+        "visible": true
+      },
+      {
+        "name": "Seguir jugando",
+        "h": 44,
+        "visible": true
+      }
+    ],
+    "scoreOnce": true,
+    "archiveOnce": true,
+    "invalidReserveRecovery": false
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "layout": [
+      {
+        "name": "FÁCIL",
+        "h": 44,
+        "visible": true
+      },
+      {
+        "name": "NORMAL",
+        "h": 44,
+        "visible": true
+      },
+      {
+        "name": "DIFÍCIL",
+        "h": 44,
+        "visible": true
+      },
+      {
+        "name": "CONTINUAR RESERVA\nASEDIO\n2 jugadores · 5 jugadas · Turno Rojo\n›",
+        "h": 66,
+        "visible": true
+      },
+      {
+        "name": "ELEGIR QUÉ CONSERVAR",
+        "h": 48,
+        "visible": true
+      },
+      {
+        "name": "Seguir jugando",
+        "h": 44,
+        "visible": true
+      }
+    ],
+    "scoreOnce": true,
+    "archiveOnce": true,
+    "invalidReserveRecovery": true
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "layout": [
+      {
+        "name": "FÁCIL",
+        "h": 44,
+        "visible": true
+      },
+      {
+        "name": "NORMAL",
+        "h": 44,
+        "visible": true
+      },
+      {
+        "name": "DIFÍCIL",
+        "h": 44,
+        "visible": true
+      },
+      {
+        "name": "CONTINUAR RESERVA\nASEDIO\n2 jugadores · 5 jugadas · Turno Rojo\n›",
+        "h": 66,
+        "visible": true
+      },
+      {
+        "name": "ELEGIR QUÉ CONSERVAR",
+        "h": 44,
+        "visible": true
+      },
+      {
+        "name": "Seguir jugando",
+        "h": 44,
+        "visible": true
+      }
+    ],
+    "scoreOnce": true,
+    "archiveOnce": true,
+    "invalidReserveRecovery": false
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "layout": [
+      {
+        "name": "FÁCIL",
+        "h": 44,
+        "visible": true
+      },
+      {
+        "name": "NORMAL",
+        "h": 44,
+        "visible": true
+      },
+      {
+        "name": "DIFÍCIL",
+        "h": 44,
+        "visible": true
+      },
+      {
+        "name": "CONTINUAR RESERVA\nASEDIO\n2 jugadores · 5 jugadas · Turno Rojo\n›",
+        "h": 66,
+        "visible": true
+      },
+      {
+        "name": "ELEGIR QUÉ CONSERVAR",
+        "h": 48,
+        "visible": true
+      },
+      {
+        "name": "Seguir jugando",
+        "h": 44,
+        "visible": true
+      }
+    ],
+    "scoreOnce": true,
+    "archiveOnce": true,
+    "invalidReserveRecovery": false
+  }
+]
