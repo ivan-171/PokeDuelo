@@ -1,0 +1,676 @@
+{
+  "unit": {
+    "pairs": 45,
+    "roundTrips": 45,
+    "invalidRejections": 90,
+    "adapted": 45,
+    "wins": 30,
+    "losses": 15,
+    "draws": 0,
+    "samples": [
+      {
+        "tier": "easy",
+        "rivals": [
+          7,
+          2,
+          6,
+          9,
+          5,
+          4,
+          3,
+          1,
+          8
+        ],
+        "depths": [
+          "easy",
+          "easy",
+          "easy",
+          "normal",
+          "easy",
+          "easy",
+          "normal",
+          "easy",
+          "normal"
+        ],
+        "finalElo": 799
+      },
+      {
+        "tier": "normal",
+        "rivals": [
+          7,
+          2,
+          6,
+          9,
+          5,
+          4,
+          3,
+          1,
+          8
+        ],
+        "depths": [
+          "normal",
+          "normal",
+          "normal",
+          "hard",
+          "easy",
+          "easy",
+          "hard",
+          "easy",
+          "hard"
+        ],
+        "finalElo": 1099
+      },
+      {
+        "tier": "hard",
+        "rivals": [
+          7,
+          2,
+          6,
+          9,
+          5,
+          4,
+          3,
+          1,
+          8
+        ],
+        "depths": [
+          "hard",
+          "hard",
+          "hard",
+          "expert",
+          "normal",
+          "normal",
+          "expert",
+          "normal",
+          "expert"
+        ],
+        "finalElo": 1399
+      },
+      {
+        "tier": "expert",
+        "rivals": [
+          7,
+          2,
+          6,
+          9,
+          5,
+          4,
+          3,
+          1,
+          8
+        ],
+        "depths": [
+          "expert",
+          "expert",
+          "expert",
+          "extreme",
+          "hard",
+          "hard",
+          "extreme",
+          "hard",
+          "extreme"
+        ],
+        "finalElo": 1699
+      },
+      {
+        "tier": "extreme",
+        "rivals": [
+          7,
+          2,
+          6,
+          9,
+          5,
+          4,
+          3,
+          1,
+          8
+        ],
+        "depths": [
+          "extreme",
+          "extreme",
+          "extreme",
+          "extreme",
+          "expert",
+          "expert",
+          "extreme",
+          "expert",
+          "extreme"
+        ],
+        "finalElo": 1999
+      }
+    ],
+    "legacy": [
+      1,
+      2,
+      3
+    ],
+    "tauntMilestones": 3
+  },
+  "browser": [
+    {
+      "width": 320,
+      "height": 568,
+      "setup": true,
+      "table10": true,
+      "realBotTurn": true,
+      "restore": true,
+      "previousDuelPreserved": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "setup": true,
+      "table10": true,
+      "realBotTurn": true,
+      "restore": true,
+      "previousDuelPreserved": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "setup": true,
+      "table10": true,
+      "realBotTurn": true,
+      "restore": true,
+      "previousDuelPreserved": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "setup": true,
+      "table10": true,
+      "realBotTurn": true,
+      "restore": true,
+      "previousDuelPreserved": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "setup": true,
+      "table10": true,
+      "realBotTurn": true,
+      "restore": true,
+      "previousDuelPreserved": true
+    }
+  ],
+  "season": {
+    "outcomes": [
+      {
+        "round": 1,
+        "winner": "a",
+        "rival": "Nerea",
+        "difficulty": "easy",
+        "ply": 25,
+        "elo": 766,
+        "delta": 16
+      },
+      {
+        "round": 2,
+        "winner": "b",
+        "rival": "Bruno",
+        "difficulty": "easy",
+        "ply": 11,
+        "elo": 753,
+        "delta": -13
+      },
+      {
+        "round": 3,
+        "winner": "a",
+        "rival": "Iris",
+        "difficulty": "easy",
+        "ply": 12,
+        "elo": 764,
+        "delta": 11
+      },
+      {
+        "round": 4,
+        "winner": "a",
+        "rival": "Gael",
+        "difficulty": "normal",
+        "ply": 42,
+        "elo": 787,
+        "delta": 23
+      },
+      {
+        "round": 5,
+        "winner": "b",
+        "rival": "Leo",
+        "difficulty": "easy",
+        "ply": 14,
+        "elo": 763,
+        "delta": -24
+      },
+      {
+        "round": 6,
+        "winner": "b",
+        "rival": "Dante",
+        "difficulty": "normal",
+        "ply": 16,
+        "elo": 756,
+        "delta": -7
+      },
+      {
+        "round": 7,
+        "winner": "a",
+        "rival": "Mara",
+        "difficulty": "easy",
+        "ply": 35,
+        "elo": 763,
+        "delta": 7
+      },
+      {
+        "round": 8,
+        "winner": "a",
+        "rival": "Áxel",
+        "difficulty": "easy",
+        "ply": 56,
+        "elo": 767,
+        "delta": 4
+      },
+      {
+        "round": 9,
+        "winner": "a",
+        "rival": "Vera",
+        "difficulty": "normal",
+        "ply": 20,
+        "elo": 796,
+        "delta": 29
+      }
+    ],
+    "complete": true,
+    "allRivals": 9,
+    "simulationMatches": 36,
+    "archives": 9,
+    "fullBackup": true,
+    "originalPreserved": true
+  },
+  "results": [
+    {
+      "width": 320,
+      "height": 568,
+      "name": "third-loss",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "name": "final",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "name": "third-loss",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "name": "final",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "name": "third-loss",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "name": "final",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "name": "third-loss",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "name": "final",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "name": "third-loss",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "name": "final",
+      "table10": true,
+      "history": true,
+      "footer": true
+    }
+  ],
+  "pwa": [
+    {
+      "width": 320,
+      "height": 568,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "updateNoForcedReload": true,
+      "offlineUpdated": true,
+      "errorFallback": true,
+      "savesPreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "tacticsOffline": true,
+      "readonly": true
+    },
+    {
+      "leagueOffline": true,
+      "leagueSavePreserved": true
+    },
+    {
+      "freshOfflineNoFalseClaim": true
+    },
+    {
+      "fileStandalone": true
+    }
+  ],
+  "cup": [
+    {
+      "r": 0,
+      "variant": "narrow",
+      "opener": "a",
+      "terminal": {
+        "over": true,
+        "winner": "a",
+        "reason": "breakthrough",
+        "check": false
+      },
+      "plies": 29,
+      "score": {
+        "a": 2,
+        "b": 0
+      }
+    },
+    {
+      "r": 1,
+      "variant": "narrow",
+      "opener": "b",
+      "terminal": {
+        "over": true,
+        "winner": "b",
+        "reason": "breakthrough",
+        "check": false
+      },
+      "plies": 27,
+      "score": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    {
+      "r": 2,
+      "variant": "siege",
+      "opener": "a",
+      "terminal": {
+        "over": true,
+        "winner": "a",
+        "reason": "siege",
+        "check": false
+      },
+      "plies": 13,
+      "score": {
+        "a": 4,
+        "b": 2
+      }
+    },
+    {
+      "r": 3,
+      "variant": "siege",
+      "opener": "b",
+      "terminal": {
+        "over": true,
+        "winner": "b",
+        "reason": "siege",
+        "check": false
+      },
+      "plies": 11,
+      "score": {
+        "a": 4,
+        "b": 4
+      }
+    },
+    {
+      "r": 4,
+      "variant": "shrines",
+      "opener": "a",
+      "terminal": {
+        "over": true,
+        "winner": "a",
+        "reason": "mate",
+        "check": true
+      },
+      "plies": 25,
+      "score": {
+        "a": 6,
+        "b": 4
+      }
+    },
+    {
+      "r": 5,
+      "variant": "shrines",
+      "opener": "b",
+      "terminal": {
+        "over": true,
+        "winner": "a",
+        "reason": "shrines",
+        "check": false
+      },
+      "plies": 13,
+      "score": {
+        "a": 8,
+        "b": 4
+      }
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "cupAI": true,
+      "passed": true
+    },
+    {
+      "w": 844,
+      "h": 390,
+      "cupAI": true,
+      "passed": true
+    },
+    {
+      "w": 1280,
+      "h": 900,
+      "cupAI": true,
+      "passed": true
+    }
+  ],
+  "backup": [
+    {
+      "width": 320,
+      "height": 568,
+      "download": true,
+      "preview": true,
+      "cancel": true,
+      "invalidRejected": 3,
+      "restore": true,
+      "recovery": true,
+      "reload": true,
+      "writeFailure": false,
+      "cup": false,
+      "terminal": false
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "download": true,
+      "preview": true,
+      "cancel": true,
+      "invalidRejected": 3,
+      "restore": true,
+      "recovery": true,
+      "reload": true,
+      "writeFailure": true,
+      "cup": true,
+      "terminal": false
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "download": true,
+      "preview": true,
+      "cancel": true,
+      "invalidRejected": 3,
+      "restore": true,
+      "recovery": true,
+      "reload": true,
+      "writeFailure": false,
+      "cup": false,
+      "terminal": false
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "download": true,
+      "preview": true,
+      "cancel": true,
+      "invalidRejected": 3,
+      "restore": true,
+      "recovery": true,
+      "reload": true,
+      "writeFailure": false,
+      "cup": false,
+      "terminal": true
+    }
+  ],
+  "regression": {
+    "scenes": 140,
+    "controls": 959,
+    "boards": 42,
+    "clipped": 0
+  },
+  "backupUnit": {
+    "tests": 38,
+    "roundTrips": 10,
+    "invalidRejected": 28
+  },
+  "difficultyRegression": {
+    "migration1": true,
+    "migration2": true,
+    "roundTripNewLevels": true,
+    "oldMedalsUnchanged": true,
+    "tauntMilestones": 450,
+    "unique": 30
+  }
+}

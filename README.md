@@ -1,4 +1,4 @@
-# PokéDuelo · 4.2
+# PokéDuelo · 4.3
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -145,3 +145,6 @@ Tab entra en el tablero una vez; las flechas recorren sus casillas en el sentido
 
 ## Dificultades de élite y rival teatral · 4.2
 Muy difícil (hasta 6 medias jugadas, 100.000 nodos y 2,4 s) y Extremo (hasta 8, 300.000 nodos y 4,8 s) buscan más a fondo con ordenación por historial y cortes. Los límites no garantizan llegar siempre a la profundidad máxima. Los cinco niveles son locales, sin servicios externos, usan exactamente las mismas reglas y tienen marcadores independientes por arena. Las nueve medallas clásicas se conservan. El rival lanza una de 30 provocaciones al alcanzar cada tercera derrota en la misma arena y dificultad (en Copa cuentan las derrotas de esa Copa); solo aparece en un resultado de derrota contra IA. Todos los datos previos siguen disponibles: los archivos de guardado 1/2 se migran a versión 3 con los marcadores nuevos a cero. Consulta [QA V4.2](QA-v42.md).
+
+## Liga adaptativa · 4.3
+Desde el menú principal, **Liga**. Elige una de cinco divisiones (750, 1050, 1350, 1650 o 1950 Elo inicial). Juega nueve jornadas contra nueve entrenadores de distinto Elo inicial, tres duelos de cada arena. De las jornadas aún disponibles se selecciona la del rival con Elo más próximo al tuyo; cuando quedan pocos rivales puedes tener que enfrentarte a uno mucho más fuerte o débil. La dificultad se fija para todo el duelo según el Elo de ese rival. Las cuatro partidas restantes de cada jornada se simulan localmente de forma reproducible y se etiquetan como tales en el calendario. No son partidas jugadas por el usuario. Victoria 3 puntos, tablas 1; desempate por victorias, Elo y orden inicial. Elo interno (no calibrado frente a jugadores humanos), K=32. Tu equipo conserva el historial y el progreso se puede pausar en la sala de reservas. Las derrotas de Liga tienen sus propias provocaciones cada tres; no afectan a las medallas ni a los marcadores normales. La temporada funciona offline y las copias de seguridad conservan el estado íntegro de Liga. Consulta [QA 4.3](QA-v43.md).

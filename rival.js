@@ -36,7 +36,7 @@ const lines=[
 function taunt(q,st){
  if(q.mode!=='bot'||!st?.over||st.winner!=='b')return null;
  let p=q.rules==='wide'||q.rules==='narrow'?q.botScores?.[q.difficulty]:q.variantScores?.[q.rules]?.bot?.[q.difficulty];
- let count=q.cup?q.cup.results.filter(r=>r.winner==='b').length:p?.b;
+ let count=q.league?q.league.results.filter(r=>r.winner==='b').length:q.cup?q.cup.results.filter(r=>r.winner==='b').length:p?.b;
  if(!Number.isSafeInteger(count)||count<3||count%3)return null;
  let level=['easy','normal','hard','expert','extreme'].indexOf(q.difficulty),rule=['narrow','siege','shrines'].indexOf(q.rules==='wide'?'narrow':q.rules);
  return {count,text:lines[(count/3-1+Math.max(0,level)*7+Math.max(0,rule)*3)%lines.length]};
