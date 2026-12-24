@@ -1,5 +1,16 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#102b30"><title>PokéDuelo · 6×6</title>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#102b30"><title>PokéDuelo · 6×6</title><meta name="pokeduelo-app" content="2.4"><script>
+const PokeApp=(()=>{const enabled=(location.protocol==='https:'||location.protocol==='http:')&&window.isSecureContext&&'serviceWorker' in navigator;
+let installPrompt=null;
+if(enabled){for(let [rel,href] of [['manifest','manifest.webmanifest'],['apple-touch-icon','icon-180.png'],['icon','icon-192.png']]){let l=document.createElement('link');l.rel=rel;l.href=href;document.head.append(l)}
+ addEventListener('beforeinstallprompt',event=>{event.preventDefault();installPrompt=event});
+ addEventListener('appinstalled',()=>{installPrompt=null});
+ navigator.serviceWorker.register('./sw.js',{scope:'./',updateViaCache:'none'}).catch(()=>{});
+}
+const installed=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+async function offlineReady(){if(!enabled||!navigator.serviceWorker.controller||!('caches' in window))return false;try{const url=new URL('index.html',location.href).href;for(const key of await caches.keys())if(key.startsWith('ivan171-pokeduelo-app-')){const hit=await (await caches.open(key)).match(url);if(hit&&hit.ok)return true}return false}catch{return false}}
+return {enabled,installed,offlineReady,canPrompt:()=>!!installPrompt&&!installed(),async prompt(){if(!installPrompt)return;let ev=installPrompt;installPrompt=null;await ev.prompt();return ev.userChoice}}})();
+</script>
 <style>
 :root{color-scheme:dark;--ink:#f2e7cb;--muted:#a9adad;--gold:#e5c074;--blue:#73cdf1;--red:#f0a08c;--navy:#15202c;--line:#45505b}
 *{box-sizing:border-box}body{margin:0;background:#141e2a;color:var(--ink);font:16px Georgia,serif;min-height:100dvh;background-image:repeating-linear-gradient(45deg,transparent 0 12px,#ffffff03 12px 13px),radial-gradient(ellipse at 50% 40%,#314450 0,#141e2a 64%);padding:env(safe-area-inset-top) max(10px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(10px,env(safe-area-inset-left))}
@@ -36,7 +47,7 @@ header{display:flex;align-items:center;justify-content:space-between;gap:8px;bor
 <div class="arena"><div class="coords top" id="ct"></div><div class="coords left" id="cl"></div><div id="board" class="board" role="group" aria-label="Tablero de seis por seis"></div><div class="coords bottom" id="cb"></div><div class="coords right" id="cr"></div></div>
 <div id="player-a" class="player a"></div>
 <div id="turn" class="turn" aria-live="polite"></div><div id="cup-strip" class="cup-strip" hidden aria-label="Progreso de la copa"></div><div class="inspector" id="inspector"></div>
-<footer class="foot"><button class="plain" id="reset">Nueva partida</button><button class="plain" id="archive">Historial</button><button class="plain" id="sound">Sonido: no</button><span class="version">6×6 · v2.3</span></footer></main>
+<footer class="foot"><button class="plain" id="reset">Nueva partida</button><button class="plain" id="archive">Historial</button><button class="plain" id="sound">Sonido: no</button><span class="version">6×6 · v2.4</span></footer></main>
 <div class="modal" hidden id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><section class="paper" id="paper"></section></div><div id="toast" class="toast" hidden role="status"></div>
 <script id="engine-source">/*ENGINE*/</script><script id="bot-source">/*BOT*/</script><script>/*CUP*/</script><script>/*REPLAY*/</script><script>/*TRAINING*/</script><script>/*ASSETS*/</script><script>/*UI*/</script>
 </body></html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+ <defs>
+  <pattern id="tiles" width="88" height="88" patternUnits="userSpaceOnUse" x="124" y="124">
+   <path fill="#e9dfbc" d="M0 0h88v88H0z"/><path fill="#83b6a2" d="M44 0h44v44H44zM0 44h44v44H0z"/>
+  </pattern>
+ </defs>
+ <path fill="#142e35" d="M0 0h512v512H0z"/>
+ <path fill="#1e3c40" d="M0 256L256 0h256L0 512z"/>
+ <path d="M113 113h286v286H113z" fill="#0c252c" stroke="#a8b79c" stroke-width="8"/>
+ <path d="M124 124h264v264H124z" fill="url(#tiles)" stroke="#294e49" stroke-width="4"/>
+ <path fill="#ffcf61" stroke="#19363b" stroke-width="6" d="M241 200l-22 60h33l-13 51 58-70h-35l20-41z"/>
+ <g transform="translate(177 316)">
+  <ellipse cx="0" cy="21" rx="54" ry="15" fill="#0c252c" opacity=".8"/>
+  <path d="M-45 3L-48-50-25-38 0-68 25-38 48-50 45 3 35 23H-35z" fill="#2789c5" stroke="#142e35" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M-33-36L-16-26 0-44 16-26 33-36 28 5H-28z" fill="#a4e3fa"/>
+  <path d="M-37 12H37" stroke="#e9dfbc" stroke-width="4"/>
+ </g>
+ <g transform="translate(335 216)">
+  <ellipse cx="0" cy="21" rx="54" ry="15" fill="#0c252c" opacity=".8"/>
+  <path d="M-45 3L-48-50-25-38 0-68 25-38 48-50 45 3 35 23H-35z" fill="#d95544" stroke="#142e35" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M-33-36L-16-26 0-44 16-26 33-36 28 5H-28z" fill="#ffb5a0"/>
+  <path d="M-37 12H37" stroke="#e9dfbc" stroke-width="4"/>
+ </g>
+</svg>

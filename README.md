@@ -1,4 +1,4 @@
-# PokéDuelo · 2.3
+# PokéDuelo · 2.4
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -88,3 +88,8 @@ Desde **Reglas → Pokémon**, toca cualquiera de los seis sprites. El tablero d
 
 ## Cuaderno de partida 2.3
 Pulsa **Jugadas** en la banda de información del tablero. Puedes consultar la partida actual aunque todavía no haya terminado, ver capturas, jaques, puntos reales de Santuarios y el equipo que empezó. Las jugadas se ordenan de la última a la primera; toca cualquiera para revisar esa posición o usa «Ver inicio». El tablero de consulta es de solo lectura y no cambia marcadores, reglas, ronda de Copa ni progreso. Las partidas terminadas siguen teniendo su propio Historial.
+
+## App web instalable 2.4
+En Safari iPhone abre [PokéDuelo](https://ivan-171.github.io/PokeDuelo/), Compartir → Añadir a pantalla de inicio y, si aparece, activa Abrir como app web. En Android o escritorio usa la opción de instalación del navegador. La ayuda está en Menú → Opciones → Instalar / sin conexión. Tras abrir con internet y confirmar que figura «Listo para abrir sin conexión», podrás reabrir el juego aunque no haya red mientras el dispositivo conserve la caché. Los duelos, IA local, Academia y retos diarios no dependen de servicios externos.
+El guardado sigue siendo local; la versión instalada y el navegador pueden tener guardados independientes. El HTML descargado continúa siendo totalmente autocontenido. Las actualizaciones llegan al reabrir en línea, sin recargar forzosamente ni tocar los guardados.
+Fuentes: [Apple: añadir web a pantalla de inicio](https://support.apple.com/es-es/guide/iphone/iphea86e5236/ios), [Chrome: depuración de apps web](https://developer.chrome.com/docs/devtools/progressive-web-apps).

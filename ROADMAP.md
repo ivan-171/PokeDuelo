@@ -14,5 +14,6 @@
 13. V2.1: opciones de giro automático por turno local, giro manual, contraste y reducción de movimiento. Pruebas y auditoría sin cambiar motor.
 14. V2.2: guía gráfica jugable, seis Pokémon, dos posiciones cada uno, alcance, saltos y bloqueos reales.
 15. V2.3: cuaderno visual de jugadas reales, posiciones anteriores en consulta sin mutar partida, diseño táctico y pruebas.
-16. Próxima revisión: instalación como app web y funcionamiento offline tras cargar, iconos acordes, actualización segura y guardado intacto.
-17. Cada iteración vuelve al análisis: desarrollar, probar reglas, validar interacción móvil realista, inspeccionar capturas, comparar métricas con la versión anterior, desplegar y verificar Pages. Mantener el proyecto separado de PokeChess y respetar los datos guardados. Continuar mientras el usuario quiera y el presupuesto de uso de Dot lo permita.
+16. V2.4: app web instalable, precarga offline, iconos originales, actualización sin recarga forzada y almacenamiento intacto.
+17. Próxima revisión: exportación/importación opcional del guardado, validación y confirmación de sustitución en el dispositivo para facilitar el traslado navegador-app.
+18. Cada iteración vuelve al análisis: desarrollar, probar reglas, validar interacción móvil realista, inspeccionar capturas, comparar métricas con la versión anterior, desplegar y verificar Pages. Mantener el proyecto separado de PokeChess y respetar los datos guardados. Continuar mientras el usuario quiera y el presupuesto de uso de Dot lo permita.
