@@ -1,0 +1,51 @@
+{
+  "games": 80,
+  "positions": 6311,
+  "legalAlternatives": 254,
+  "events": {
+    "executed": 37,
+    "missed": 191,
+    "defense": 26,
+    "noDefense": 28
+  },
+  "sideCounts": {
+    "a": 144,
+    "b": 138
+  },
+  "ruleCounts": {
+    "wide": 20,
+    "narrow": 20,
+    "siege": 20,
+    "shrines": 20
+  },
+  "reasons": {
+    "breakthrough": 15,
+    "quiet": 23,
+    "mate": 4,
+    "repetition": 2,
+    "stalemate": 1,
+    "siege": 18,
+    "shrines": 17
+  },
+  "maxMs": 204,
+  "fixtures": [
+    "wide-executed",
+    "no-defense",
+    "wide-missed",
+    "no-events",
+    "draw",
+    "narrow-executed",
+    "narrow-missed",
+    "narrow-defense",
+    "siege-executed",
+    "siege-missed",
+    "siege-defense",
+    "long-report",
+    "shrine-other-turn",
+    "shrines-defense",
+    "shrines-executed",
+    "shrines-missed"
+  ],
+  "partial": true,
+  "invalidRejected": true
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "narrow",
+    "rival": "easy",
+    "passed": true
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "narrow",
+    "rival": "normal",
+    "passed": true
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "narrow",
+    "rival": "hard",
+    "passed": true
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "narrow",
+    "rival": "local",
+    "passed": true
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "siege",
+    "rival": "easy",
+    "passed": true
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "siege",
+    "rival": "normal",
+    "passed": true
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "siege",
+    "rival": "hard",
+    "passed": true
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "siege",
+    "rival": "local",
+    "passed": true
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "shrines",
+    "rival": "easy",
+    "passed": true
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "shrines",
+    "rival": "normal",
+    "passed": true
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "shrines",
+    "rival": "hard",
+    "passed": true
+  },
+  {
+    "w": 393,
+    "h": 852,
+    "rule": "shrines",
+    "rival": "local",
+    "passed": true
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "rule": "narrow",
+    "rival": "hard",
+    "passed": true
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "rule": "narrow",
+    "rival": "local",
+    "passed": true
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "rule": "siege",
+    "rival": "hard",
+    "passed": true
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "rule": "siege",
+    "rival": "local",
+    "passed": true
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "rule": "shrines",
+    "rival": "hard",
+    "passed": true
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "rule": "shrines",
+    "rival": "local",
+    "passed": true
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "rule": "narrow",
+    "rival": "hard",
+    "passed": true
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "rule": "narrow",
+    "rival": "local",
+    "passed": true
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "rule": "siege",
+    "rival": "hard",
+    "passed": true
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "rule": "siege",
+    "rival": "local",
+    "passed": true
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "rule": "shrines",
+    "rival": "hard",
+    "passed": true
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "rule": "shrines",
+    "rival": "local",
+    "passed": true
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "rule": "narrow",
+    "rival": "hard",
+    "passed": true
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "rule": "narrow",
+    "rival": "local",
+    "passed": true
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "rule": "siege",
+    "rival": "hard",
+    "passed": true
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "rule": "siege",
+    "rival": "local",
+    "passed": true
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "rule": "shrines",
+    "rival": "hard",
+    "passed": true
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "rule": "shrines",
+    "rival": "local",
+    "passed": true
+  }
+]
