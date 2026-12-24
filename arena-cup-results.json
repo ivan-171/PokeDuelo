@@ -1,0 +1,116 @@
+[
+  {
+    "r": 0,
+    "variant": "narrow",
+    "opener": "a",
+    "terminal": {
+      "over": true,
+      "winner": "a",
+      "reason": "breakthrough",
+      "check": false
+    },
+    "plies": 29,
+    "score": {
+      "a": 2,
+      "b": 0
+    }
+  },
+  {
+    "r": 1,
+    "variant": "narrow",
+    "opener": "b",
+    "terminal": {
+      "over": true,
+      "winner": "b",
+      "reason": "breakthrough",
+      "check": false
+    },
+    "plies": 27,
+    "score": {
+      "a": 2,
+      "b": 2
+    }
+  },
+  {
+    "r": 2,
+    "variant": "siege",
+    "opener": "a",
+    "terminal": {
+      "over": true,
+      "winner": "a",
+      "reason": "siege",
+      "check": false
+    },
+    "plies": 13,
+    "score": {
+      "a": 4,
+      "b": 2
+    }
+  },
+  {
+    "r": 3,
+    "variant": "siege",
+    "opener": "b",
+    "terminal": {
+      "over": true,
+      "winner": "b",
+      "reason": "siege",
+      "check": false
+    },
+    "plies": 11,
+    "score": {
+      "a": 4,
+      "b": 4
+    }
+  },
+  {
+    "r": 4,
+    "variant": "shrines",
+    "opener": "a",
+    "terminal": {
+      "over": true,
+      "winner": "a",
+      "reason": "mate",
+      "check": true
+    },
+    "plies": 25,
+    "score": {
+      "a": 6,
+      "b": 4
+    }
+  },
+  {
+    "r": 5,
+    "variant": "shrines",
+    "opener": "b",
+    "terminal": {
+      "over": true,
+      "winner": "a",
+      "reason": "shrines",
+      "check": false
+    },
+    "plies": 13,
+    "score": {
+      "a": 8,
+      "b": 4
+    }
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "cupAI": true,
+    "passed": true
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "cupAI": true,
+    "passed": true
+  },
+  {
+    "w": 1280,
+    "h": 900,
+    "cupAI": true,
+    "passed": true
+  }
+]

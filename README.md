@@ -1,4 +1,4 @@
-# PokéDuelo · 1.9
+# PokéDuelo · 2.0
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -7,6 +7,9 @@ Interfaz de consola táctica: tablero de esmalte y marfil, paleta verde petróle
 
 ## Menú principal
 En la primera visita aparece el menú de título con la arena y sprites originales, **Jugar ahora** (Conquista local por defecto), **Elegir duelo**, Academia, reto diario, historial, reglas y sonido. Una partida existente se abre directamente al recargar; toca el título **PokéDuelo · MENÚ** para entrar y salir sin perder ninguna jugada ni ronda. Si hay un resultado final, el menú permite verlo. Durante el menú la IA se pausa y se reanuda al cerrar. Las piezas se desplazan visualmente durante una jugada, sin retrasar el motor; se respeta la preferencia de movimiento reducido. La primera jugada tiene una indicación breve en pantalla. Consulta [QA V1.9](QA-v19.md).
+
+## Arenas y objetivos 2.0
+Cada modalidad tiene su propio tablero y marco: Conquista en esmalte verde, Asedio en piedra y bronce con inlay recto, Santuarios en piedra violeta y ornamento diagonal. Las vistas previas, duelos, Academia, reto diario y revisión usan la modalidad correcta; el color de Azul y Rojo y las marcas de equipo no cambian. Las metas de Conquista se muestran mediante sus coordenadas, sin barra que sugiera una distancia de victoria falsa. Asedio y Santuarios muestran el contador exacto y fichas de progreso (3 capturas / 6 puntos); la bandeja de capturas y victorias se distingue del objetivo. El resultado muestra el progreso real de ambos lados. Consulta [QA V2.0](QA-v20.md).
 
 ## Rival local
 Pulsa **Nueva partida** o el botón **2P/IA** junto al título. Elige dos jugadores o Fácil, Normal o Difícil. En modo IA controlas Azul y el rival Rojo. El marcador es independiente para cada dificultad y no afecta al modo para dos. La IA usa el mismo motor y no tiene reglas ni información adicionales.

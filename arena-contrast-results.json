@@ -1,0 +1,299 @@
+[
+  {
+    "arena": "narrow",
+    "signal": "coordinates",
+    "foreground": "f3e8c1",
+    "background": "294e49",
+    "ratio": 7.51,
+    "minimum": 4.5,
+    "passes": true
+  },
+  {
+    "arena": "narrow",
+    "signal": "legal-light",
+    "foreground": "204b40",
+    "background": "e9dfbc",
+    "ratio": 7.35,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "narrow",
+    "signal": "legal-dark",
+    "foreground": "204b40",
+    "background": "83b6a2",
+    "ratio": 4.29,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "narrow",
+    "signal": "capture-light",
+    "foreground": "801d2a",
+    "background": "e9dfbc",
+    "ratio": 7.4,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "narrow",
+    "signal": "capture-dark",
+    "foreground": "801d2a",
+    "background": "83b6a2",
+    "ratio": 4.31,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "narrow",
+    "signal": "last-origin-light",
+    "foreground": "583b0e",
+    "background": "e9dfbc",
+    "ratio": 7.69,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "narrow",
+    "signal": "last-origin-dark",
+    "foreground": "583b0e",
+    "background": "83b6a2",
+    "ratio": 4.48,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "narrow",
+    "signal": "last-destination-light",
+    "foreground": "70450b",
+    "background": "e9dfbc",
+    "ratio": 6.19,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "narrow",
+    "signal": "last-destination-dark",
+    "foreground": "70450b",
+    "background": "83b6a2",
+    "ratio": 3.61,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "siege",
+    "signal": "coordinates",
+    "foreground": "fff1cf",
+    "background": "66533c",
+    "ratio": 6.53,
+    "minimum": 4.5,
+    "passes": true
+  },
+  {
+    "arena": "siege",
+    "signal": "legal-light",
+    "foreground": "204b40",
+    "background": "eadbb8",
+    "ratio": 7.15,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "siege",
+    "signal": "legal-dark",
+    "foreground": "204b40",
+    "background": "b4a07a",
+    "ratio": 3.85,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "siege",
+    "signal": "capture-light",
+    "foreground": "801d2a",
+    "background": "eadbb8",
+    "ratio": 7.2,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "siege",
+    "signal": "capture-dark",
+    "foreground": "801d2a",
+    "background": "b4a07a",
+    "ratio": 3.88,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "siege",
+    "signal": "last-origin-light",
+    "foreground": "583b0e",
+    "background": "eadbb8",
+    "ratio": 7.49,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "siege",
+    "signal": "last-origin-dark",
+    "foreground": "583b0e",
+    "background": "b4a07a",
+    "ratio": 4.03,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "siege",
+    "signal": "last-destination-light",
+    "foreground": "70450b",
+    "background": "eadbb8",
+    "ratio": 6.02,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "siege",
+    "signal": "last-destination-dark",
+    "foreground": "70450b",
+    "background": "b4a07a",
+    "ratio": 3.24,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "coordinates",
+    "foreground": "faf0db",
+    "background": "4a3d60",
+    "ratio": 8.72,
+    "minimum": 4.5,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "legal-light",
+    "foreground": "204b40",
+    "background": "e5dfc9",
+    "ratio": 7.34,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "legal-dark",
+    "foreground": "204b40",
+    "background": "afa0c1",
+    "ratio": 4.03,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "capture-light",
+    "foreground": "801d2a",
+    "background": "e5dfc9",
+    "ratio": 7.4,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "capture-dark",
+    "foreground": "801d2a",
+    "background": "afa0c1",
+    "ratio": 4.05,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "last-origin-light",
+    "foreground": "583b0e",
+    "background": "e5dfc9",
+    "ratio": 7.68,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "last-origin-dark",
+    "foreground": "583b0e",
+    "background": "afa0c1",
+    "ratio": 4.21,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "last-destination-light",
+    "foreground": "70450b",
+    "background": "e5dfc9",
+    "ratio": 6.18,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "last-destination-dark",
+    "foreground": "70450b",
+    "background": "afa0c1",
+    "ratio": 3.39,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "shrine-light",
+    "foreground": "63491c",
+    "background": "e5dfc9",
+    "ratio": 6.29,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "shrine-dark",
+    "foreground": "63491c",
+    "background": "afa0c1",
+    "ratio": 3.45,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "shrine-blue-light",
+    "foreground": "17445d",
+    "background": "e5dfc9",
+    "ratio": 7.78,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "shrine-blue-dark",
+    "foreground": "17445d",
+    "background": "afa0c1",
+    "ratio": 4.27,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "shrine-red-light",
+    "foreground": "8b252b",
+    "background": "e5dfc9",
+    "ratio": 6.56,
+    "minimum": 3,
+    "passes": true
+  },
+  {
+    "arena": "shrines",
+    "signal": "shrine-red-dark",
+    "foreground": "8b252b",
+    "background": "afa0c1",
+    "ratio": 3.6,
+    "minimum": 3,
+    "passes": true
+  }
+]
