@@ -1,4 +1,4 @@
-# PokéDuelo · 3.3
+# PokéDuelo · 3.4
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -10,6 +10,9 @@ En la primera visita aparece el menú de título con la arena y sprites original
 
 ## Entrada de arena · 3.2
 Pantalla de título con grada, banderas y perspectiva de tablero dibujadas por código; los sprites originales conservan su aspecto. Menú de navegación en lista, accesos secundarios en una regleta, partidas activa y reserva claramente identificadas. Selector de arena con números de objetivo (2 metas, 3 capturas, 6 puntos, 6 duelos), material y color propios. No cambia ninguna regla ni formato de guardado. Consulta [QA V3.2](QA-v32.md).
+
+## Tablero táctico · 3.4
+El HUD se concentra en el turno, objetivo y capturas reales; el tablero gana espacio en móviles pequeños y conserva coordenadas incluso en horizontal y al girar. Las explicaciones de movimiento son más breves, el jaque y los turnos tienen señales de color y texto, y el cuaderno permanece a un toque. No se modifican reglas, guardados ni dificultad. Consulta [QA V3.4](QA-v34.md).
 
 ## Final de duelo · 3.3
 El resultado presenta al líder del equipo ganador (o a ambos en tablas) con el color correspondiente, la causa del cierre, marcador acumulado y objetivos/capturas auténticos. La Copa muestra los seis duelos y puntos en una sola regleta, separando el vencedor de la Copa del resultado del último duelo. Conserva la revancha, revisión de jugadas, posición final, siguiente ronda y medalla cuando procede. Consulta [QA V3.3](QA-v33.md).
