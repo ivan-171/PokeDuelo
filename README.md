@@ -1,4 +1,4 @@
-# PokéDuelo · 4.3
+# PokéDuelo · 4.4
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -148,3 +148,6 @@ Muy difícil (hasta 6 medias jugadas, 100.000 nodos y 2,4 s) y Extremo (hasta 8,
 
 ## Liga adaptativa · 4.3
 Desde el menú principal, **Liga**. Elige una de cinco divisiones (750, 1050, 1350, 1650 o 1950 Elo inicial). Juega nueve jornadas contra nueve entrenadores de distinto Elo inicial, tres duelos de cada arena. De las jornadas aún disponibles se selecciona la del rival con Elo más próximo al tuyo; cuando quedan pocos rivales puedes tener que enfrentarte a uno mucho más fuerte o débil. La dificultad se fija para todo el duelo según el Elo de ese rival. Las cuatro partidas restantes de cada jornada se simulan localmente de forma reproducible y se etiquetan como tales en el calendario. No son partidas jugadas por el usuario. Victoria 3 puntos, tablas 1; desempate por victorias, Elo y orden inicial. Elo interno (no calibrado frente a jugadores humanos), K=32. Tu equipo conserva el historial y el progreso se puede pausar en la sala de reservas. Las derrotas de Liga tienen sus propias provocaciones cada tres; no afectan a las medallas ni a los marcadores normales. La temporada funciona offline y las copias de seguridad conservan el estado íntegro de Liga. Consulta [QA 4.3](QA-v43.md).
+
+## Ligas por arena y trayectoria · 4.4
+Desde **Elegir duelo → Liga** o el menú principal, elige Mixta (orden aleatorio reproducible, exactamente tres partidas de cada arena), Conquista, Asedio o Santuarios. El nivel inicial se elige por separado; siguen siendo nueve rivales y Elo adaptativo. Las temporadas de 4.3 mantienen su antigua secuencia, sin cambiar ningún duelo. Puedes iniciar otra desde «Nueva liga» y conservar la anterior en reserva, con confirmación si ambas plazas están ocupadas. El panel muestra balance V/E/D, evolución Elo y siguiente rival con modalidad, y permite revisar cualquiera de los encuentros de la temporada desde Resultados y calendario, sin tocar tu progreso. En Opciones → App y versión puedes comprobar y aplicar actualizaciones; una respuesta obsoleta del servidor no reemplaza una versión más nueva ya guardada. Consulta [QA V4.4](QA-v44.md).

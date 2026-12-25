@@ -1,8 +1,10 @@
 'use strict';
 // Dedicated, scoped cache. Other Pages projects share this origin; never touch their caches.
-const VERSION='4.3', PREFIX='ivan171-pokeduelo-app-', CACHE=PREFIX+VERSION;
+const VERSION='4.4', PREFIX='ivan171-pokeduelo-app-', CACHE=PREFIX+VERSION;
 const scope=new URL(self.registration.scope), index=new URL('index.html',scope).href;
 const staticFiles=['manifest.webmanifest','icon-192.png','icon-512.png','icon-180.png'].map(f=>new URL(f,scope).href);
+const compare=(a,b)=>{let x=a.split('.').map(Number),y=b.split('.').map(Number);for(let i=0;i<Math.max(x.length,y.length);i++){let d=(x[i]||0)-(y[i]||0);if(d)return Math.sign(d)}return 0};
+async function pageVersion(response){if(!response?.ok||!response.headers.get('content-type')?.includes('text/html'))return null;let html=await response.clone().text(),m=html.match(/<meta name="pokeduelo-app" content="(\d+(?:\.\d+){1,3})">/);return m&&html.includes('id="engine-source"')?m[1]:null}
 async function validHTML(response,version=null){
  if(!response||!response.ok||!response.headers.get('content-type')?.includes('text/html'))return false;
  const html=await response.clone().text();
@@ -17,8 +19,11 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
 self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith(PREFIX)&&key!==CACHE)await caches.delete(key);await self.clients.claim()})()));
 async function documentResponse(request){
  const cache=await caches.open(CACHE);
- try{const response=await fetch(request,{cache:'no-cache'});if(await validHTML(response)){
-   // Standalone HTML contains every dependency; update fallback to the most recently verified release.
+ try{const response=await fetch(request,{cache:'no-cache'}),incoming=await pageVersion(response);if(incoming){
+   // Keep a verified newest release; never overwrite a newer cached page with stale CDN bytes.
+   const fallback=await cache.match(index),stored=await pageVersion(fallback);
+   if(stored&&compare(incoming,stored)<0)return fallback;
+   if(compare(incoming,VERSION)<0&&fallback)return fallback;
    try{await cache.put(index,response.clone())}catch{}
    return response;
  } const fallback=await cache.match(index);return fallback||response;

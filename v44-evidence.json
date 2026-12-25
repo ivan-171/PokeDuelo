@@ -1,0 +1,645 @@
+{
+  "arenas": {
+    "runs": {
+      "mixed": [
+        "shrines",
+        "narrow",
+        "shrines",
+        "siege",
+        "narrow",
+        "narrow",
+        "shrines",
+        "siege",
+        "siege"
+      ],
+      "narrow": [
+        "narrow",
+        "narrow",
+        "narrow",
+        "narrow",
+        "narrow",
+        "narrow",
+        "narrow",
+        "narrow",
+        "narrow"
+      ],
+      "siege": [
+        "siege",
+        "siege",
+        "siege",
+        "siege",
+        "siege",
+        "siege",
+        "siege",
+        "siege",
+        "siege"
+      ],
+      "shrines": [
+        "shrines",
+        "shrines",
+        "shrines",
+        "shrines",
+        "shrines",
+        "shrines",
+        "shrines",
+        "shrines",
+        "shrines"
+      ],
+      "legacy": [
+        "narrow",
+        "siege",
+        "shrines",
+        "narrow",
+        "siege",
+        "shrines",
+        "narrow",
+        "siege",
+        "shrines"
+      ]
+    },
+    "distinctMixedSchedules": 98,
+    "legalMatches": 45,
+    "validConfigurations": 2000,
+    "legacyCompatible": true,
+    "invalidArenaRejected": true
+  },
+  "arenaBrowser": [
+    {
+      "width": 320,
+      "height": 568,
+      "arena": "mixed",
+      "selected": true,
+      "rule": "shrines",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "arena": "narrow",
+      "selected": true,
+      "rule": "narrow",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "arena": "siege",
+      "selected": true,
+      "rule": "siege",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "arena": "shrines",
+      "selected": true,
+      "rule": "shrines",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "arena": "mixed",
+      "selected": true,
+      "rule": "siege",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "arena": "narrow",
+      "selected": true,
+      "rule": "narrow",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "arena": "siege",
+      "selected": true,
+      "rule": "siege",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "arena": "shrines",
+      "selected": true,
+      "rule": "shrines",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "arena": "mixed",
+      "selected": true,
+      "rule": "siege",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "arena": "narrow",
+      "selected": true,
+      "rule": "narrow",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "arena": "siege",
+      "selected": true,
+      "rule": "siege",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "arena": "shrines",
+      "selected": true,
+      "rule": "shrines",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "arena": "mixed",
+      "selected": true,
+      "rule": "shrines",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "arena": "narrow",
+      "selected": true,
+      "rule": "narrow",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "arena": "siege",
+      "selected": true,
+      "rule": "siege",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "arena": "shrines",
+      "selected": true,
+      "rule": "shrines",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "arena": "mixed",
+      "selected": true,
+      "rule": "siege",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "arena": "narrow",
+      "selected": true,
+      "rule": "narrow",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "arena": "siege",
+      "selected": true,
+      "rule": "siege",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "arena": "shrines",
+      "selected": true,
+      "rule": "shrines",
+      "reserve": true,
+      "reload": true
+    }
+  ],
+  "polish": [
+    {
+      "width": 320,
+      "height": 568,
+      "visibleLeagueEntry": true,
+      "resultsTrajectory": true,
+      "nextRival": true,
+      "pastReplay": true,
+      "saveUntouched": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "visibleLeagueEntry": true,
+      "resultsTrajectory": true,
+      "nextRival": true,
+      "pastReplay": true,
+      "saveUntouched": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "visibleLeagueEntry": true,
+      "resultsTrajectory": true,
+      "nextRival": true,
+      "pastReplay": true,
+      "saveUntouched": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "visibleLeagueEntry": true,
+      "resultsTrajectory": true,
+      "nextRival": true,
+      "pastReplay": true,
+      "saveUntouched": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "visibleLeagueEntry": true,
+      "resultsTrajectory": true,
+      "nextRival": true,
+      "pastReplay": true,
+      "saveUntouched": true
+    }
+  ],
+  "resultViews": [
+    {
+      "width": 320,
+      "height": 568,
+      "name": "third-loss",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "name": "final",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "name": "third-loss",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "name": "final",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "name": "third-loss",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "name": "final",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "name": "third-loss",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "name": "final",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "name": "third-loss",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "name": "final",
+      "table10": true,
+      "history": true,
+      "footer": true
+    }
+  ],
+  "pwa": [
+    {
+      "width": 320,
+      "height": 568,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "staleCDNNoDowngrade": true,
+      "updateNoForcedReload": true,
+      "offlineUpdated": true,
+      "errorFallback": true,
+      "savesPreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "tacticsOffline": true,
+      "readonly": true
+    },
+    {
+      "leagueOffline": true,
+      "leagueSavePreserved": true
+    },
+    {
+      "freshOfflineNoFalseClaim": true
+    },
+    {
+      "fileStandalone": true
+    }
+  ],
+  "leagueUnit": {
+    "pairs": 45,
+    "roundTrips": 45,
+    "invalidRejections": 90,
+    "adapted": 45,
+    "wins": 30,
+    "losses": 15,
+    "draws": 0,
+    "samples": [
+      {
+        "tier": "easy",
+        "rivals": [
+          7,
+          6,
+          2,
+          9,
+          5,
+          4,
+          3,
+          8,
+          1
+        ],
+        "depths": [
+          "easy",
+          "easy",
+          "easy",
+          "normal",
+          "easy",
+          "easy",
+          "normal",
+          "normal",
+          "easy"
+        ],
+        "finalElo": 795
+      },
+      {
+        "tier": "normal",
+        "rivals": [
+          7,
+          6,
+          2,
+          9,
+          5,
+          4,
+          3,
+          8,
+          1
+        ],
+        "depths": [
+          "normal",
+          "normal",
+          "normal",
+          "hard",
+          "easy",
+          "easy",
+          "hard",
+          "hard",
+          "easy"
+        ],
+        "finalElo": 1095
+      },
+      {
+        "tier": "hard",
+        "rivals": [
+          7,
+          6,
+          2,
+          9,
+          5,
+          4,
+          3,
+          8,
+          1
+        ],
+        "depths": [
+          "hard",
+          "hard",
+          "hard",
+          "expert",
+          "normal",
+          "normal",
+          "expert",
+          "expert",
+          "normal"
+        ],
+        "finalElo": 1395
+      },
+      {
+        "tier": "expert",
+        "rivals": [
+          7,
+          6,
+          2,
+          9,
+          5,
+          4,
+          3,
+          8,
+          1
+        ],
+        "depths": [
+          "expert",
+          "expert",
+          "expert",
+          "extreme",
+          "hard",
+          "hard",
+          "extreme",
+          "extreme",
+          "hard"
+        ],
+        "finalElo": 1695
+      },
+      {
+        "tier": "extreme",
+        "rivals": [
+          7,
+          6,
+          2,
+          9,
+          5,
+          4,
+          3,
+          8,
+          1
+        ],
+        "depths": [
+          "extreme",
+          "extreme",
+          "extreme",
+          "extreme",
+          "expert",
+          "expert",
+          "extreme",
+          "extreme",
+          "expert"
+        ],
+        "finalElo": 1995
+      }
+    ],
+    "legacy": [
+      1,
+      2,
+      3
+    ],
+    "tauntMilestones": 3
+  },
+  "regression": {
+    "scenes": 140,
+    "controls": 973,
+    "boards": 42,
+    "clipped": 0
+  }
+}

@@ -794,3 +794,40 @@ main>footer.foot #reset{background:#f5ca6f;border-left:4px solid #fff0a9;border-
 .league-footer:not(:has(#league-review)) .primary{grid-column:1}
 .league-footer:not(:has(#league-review)) #league-back{grid-column:2;grid-row:1}
 @media(max-height:640px) and (orientation:portrait){.league-lineup{padding:4px 2px}.league-lineup img{height:35px}.league-intro{font-size:12px;margin:3px 2px 7px}.league-tiers{gap:2px}.league-tiers button{padding:5px 6px;min-height:44px}}
+
+/* V4.4: direct tournament navigation and the season's actual trajectory. */
+.mode-paper .variant-tabs{grid-template-columns:repeat(5,minmax(0,1fr))}
+.mode-paper .variant-tabs #mode-league{--choice:#ffe2a1;border-left:1px solid #759687;background:#244a4b}
+.mode-paper .variant-tabs #mode-league:hover,.mode-paper .variant-tabs #mode-league:focus-visible{background:#345b56}
+@media(max-width:375px){.mode-paper .variant-tabs .variant-name{font-size:11px}.mode-paper .variant-tabs button small{font-size:8px}}
+.league-form{display:grid;grid-template-columns:auto minmax(60px,1fr) auto;align-items:center;gap:5px;background:#102c32;border:1px solid #537a70;padding:4px 6px;margin:0 0 7px}
+.league-form div{min-width:0}.league-form div:last-child{text-align:right}.league-form small{display:block;font:700 9px/1.25 Arial,sans-serif;color:#c0d5cb;letter-spacing:.02em}
+.league-form b{display:block;font:700 18px/1.1 var(--head);color:#f5e1a5;white-space:nowrap}.league-form svg{width:100%;height:32px}.league-form .gain{color:#a5e0b5}.league-form .fall{color:#ffc6b8}
+.league-next-foe{display:flex;align-items:center;gap:7px;border-left:3px solid #e5cc92;border-bottom:1px solid #567b70;background:#22444a;padding:5px 7px}
+.league-next-foe img{width:35px;height:35px;object-fit:contain;image-rendering:pixelated}.league-next-foe div{display:flex;min-width:0;flex-direction:column;gap:2px}
+.league-next-foe small{font:700 9px Arial,sans-serif;color:#c0d5cb;letter-spacing:.04em}.league-next-foe span{font-size:11px}
+.league-review-past{width:100%;display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:44px;text-align:left;padding:5px 8px;background:#284b4e;border:1px solid #73968a;color:#ffe8a9}
+.league-review-past span{display:flex;flex-direction:column;gap:3px}.league-review-past span small{font:11px Arial,sans-serif}.league-review-past b{white-space:nowrap}
+.app-update-row{border-top:1px solid #66877d;padding-top:4px;margin:4px 0}.app-update-row .app-option{margin:0;background:#25464a;padding:4px 8px}.app-update-row span{font:12px/1.3 Arial,sans-serif;color:#d4dfd5;display:block}.app-update-row span:not(:empty){padding:5px 2px}
+.league-arenas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;margin:2px 0 10px}
+.league-arenas button{background:#24494b;color:#d8e8d9;border:0;border-bottom:3px solid #719486;display:grid;place-items:center;gap:2px;padding:5px 2px;min-height:54px;min-width:0}
+.league-arenas button .glyph{width:22px;height:22px}.league-arenas button b{font:700 15px/1 var(--head);white-space:nowrap;text-transform:uppercase}
+.league-arenas button[data-league-arena=narrow]{border-color:#93c4a4}.league-arenas button[data-league-arena=siege]{border-color:#e4a77b}.league-arenas button[data-league-arena=shrines]{border-color:#baa7e3}
+.league-arenas button[aria-pressed=true]{color:#183136;background:#dfc58b;border-color:#fff1c4}
+@media(max-height:690px) and (orientation:portrait){.league-tiers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}.league-tiers button{grid-template-columns:minmax(0,1fr) auto;column-gap:4px;row-gap:1px;padding:4px 5px}.league-tiers button strong{grid-row:1;grid-column:1;font-size:17px}.league-tiers button small{grid-row:2;grid-column:1;font-size:10px}.league-tiers button .league-tier-stars{grid-column:2;grid-row:1/3;gap:2px}.league-tiers button .league-tier-stars i{width:4px;height:14px}.league-tiers button>b{display:none}.league-tiers button:last-child{grid-column:1/-1}.league-arenas button{min-height:46px;padding:3px 1px}.league-arenas button .glyph{width:19px;height:19px}.league-arenas button b{font-size:13px}.league-arenas{margin-bottom:5px}.league-footer #league-start{font-size:17px;white-space:normal;line-height:1.05}}
+.league-footer:has(#league-new){grid-template-columns:repeat(2,minmax(0,1fr))}
+.league-footer:has(#league-new) .primary{grid-column:1/-1;grid-row:1}
+.league-footer:has(#league-new) #league-new{grid-column:1;grid-row:2}
+.league-footer:has(#league-new) #league-back{grid-column:2;grid-row:2}
+.league-footer:has(#league-new):has(#league-review){grid-template-columns:repeat(3,minmax(0,1fr))}
+.league-footer:has(#league-new):has(#league-review) #league-review{grid-column:1;grid-row:2}
+.league-footer:has(#league-new):has(#league-review) #league-new{grid-column:2;grid-row:2}
+.league-footer:has(#league-new):has(#league-review) #league-back{grid-column:3;grid-row:2}
+@media(orientation:landscape) and (max-height:550px){.league-footer:has(#league-new) .plain{padding:5px 7px;min-width:64px}}
+@media(orientation:landscape) and (max-height:550px){
+.league-setup{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 9px;align-items:start}
+.league-setup-main,.league-setup-tier{min-width:0}.league-setup .league-note{grid-column:1/-1;margin:0 3px 5px}
+.league-setup .league-intro{font-size:12px;margin:2px 2px 6px}
+.league-setup .league-arenas{gap:2px;margin-bottom:2px}.league-setup .league-arenas button{min-height:44px;padding:3px 1px}.league-setup .league-arenas button .glyph{width:18px;height:18px}.league-setup .league-arenas button b{font-size:12px}
+.league-setup .league-tiers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}.league-setup .league-tiers button{grid-template-columns:minmax(0,1fr) auto;column-gap:4px;row-gap:1px;padding:3px 5px;min-height:44px}.league-setup .league-tiers button strong{grid-column:1;grid-row:1;font-size:16px}.league-setup .league-tiers button small{grid-column:1;grid-row:2;font-size:10px}.league-setup .league-tier-stars{grid-column:2;grid-row:1/3;gap:2px}.league-setup .league-tier-stars i{width:4px;height:14px}.league-setup .league-tiers button>b{display:none}.league-setup .league-tiers button:last-child{grid-column:1/-1}
+}
