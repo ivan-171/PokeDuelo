@@ -1,6 +1,6 @@
 const a=require('node:assert/strict'),D=require('./engine'),B=require('./bot'),S=require('./backup'),R=require('./replay'),T=require('./rival'),M=require('./medals'),{fixture,cupFixture}=require('./backup-test');
 const levels=Object.keys(B.levels);const q=cupFixture();q.reserve=S.snapshot(fixture('shrines','a',false,'g-old-reserve'));q.botScores.hard={a:7,b:8};
-let payload=JSON.parse(S.encode(q,1700000000000));a.equal(payload.schema,4);
+let payload=JSON.parse(S.encode(q,1700000000000));a.equal(payload.schema,5);
 let old=structuredClone(payload);old.schema=2;for(let x of [old.data.botScores,old.data.variantScores.siege.bot,old.data.variantScores.shrines.bot]){delete x.expert;delete x.extreme}
 let expected=structuredClone(payload.data);a.deepEqual(S.decode(JSON.stringify(old)).data,expected);let one=structuredClone(old);one.schema=1;delete one.data.reserve;a.deepEqual(S.decode(JSON.stringify(one)).data,{...expected,reserve:null});
 for(let level of ['expert','extreme']){let p=fixture('siege','b',true,'g-test-'+level);p.mode='bot';p.difficulty=level;p.archive=[R.make(p,1700000000000)];p.variantScores.siege.bot[level]={a:1,b:5};p.reserve=S.snapshot(fixture('narrow','a',false,'g-reserve-'+level));p.reserve.mode='bot';p.reserve.difficulty=level;let decoded=S.decode(S.encode(p)).data;a.deepEqual(decoded,p);a.equal(decoded.archive[0].difficulty,level);a.equal(M.collection(p).total,9);}

@@ -1,0 +1,542 @@
+{
+  "title": [
+    {
+      "width": 320,
+      "height": 568,
+      "visibleSix": true,
+      "allPractice": true,
+      "paths": true,
+      "saveUntouched": true
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "visibleSix": true,
+      "allPractice": true,
+      "paths": true,
+      "saveUntouched": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "visibleSix": true,
+      "allPractice": true,
+      "paths": true,
+      "saveUntouched": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "visibleSix": true,
+      "allPractice": true,
+      "paths": true,
+      "saveUntouched": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "visibleSix": true,
+      "allPractice": true,
+      "paths": true,
+      "saveUntouched": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "visibleSix": true,
+      "allPractice": true,
+      "paths": true,
+      "saveUntouched": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "visibleSix": true,
+      "allPractice": true,
+      "paths": true,
+      "saveUntouched": true
+    }
+  ],
+  "entry": {
+    "freshLaunchTitle": true,
+    "returnToDuel": true,
+    "reloadDirect": true,
+    "savePreserved": true
+  },
+  "hallUnit": {
+    "seasons": 14,
+    "legalGames": 126,
+    "recordCap": 12,
+    "duplicatePrevention": true,
+    "legacy": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "invalidRejected": 6,
+    "compactBytes": 34792,
+    "filters": true
+  },
+  "hallBrowser": [
+    {
+      "width": 320,
+      "height": 568,
+      "archivedOnce": true,
+      "filter": true,
+      "pastReplay": true,
+      "newLeaguePreserved": true,
+      "medalEntry": true,
+      "backup": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "archivedOnce": true,
+      "filter": true,
+      "pastReplay": true,
+      "newLeaguePreserved": true,
+      "medalEntry": true,
+      "backup": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "archivedOnce": true,
+      "filter": true,
+      "pastReplay": true,
+      "newLeaguePreserved": true,
+      "medalEntry": true,
+      "backup": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "archivedOnce": true,
+      "filter": true,
+      "pastReplay": true,
+      "newLeaguePreserved": true,
+      "medalEntry": true,
+      "backup": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "archivedOnce": true,
+      "filter": true,
+      "pastReplay": true,
+      "newLeaguePreserved": true,
+      "medalEntry": true,
+      "backup": true
+    }
+  ],
+  "finish": {
+    "finalLegalMove": true,
+    "archivedOnce": true,
+    "reload": true,
+    "newSeasonPreservesHall": true,
+    "seed": 800,
+    "winner": "a"
+  },
+  "pwa": [
+    {
+      "width": 320,
+      "height": 568,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "staleCDNNoDowngrade": true,
+      "updateNoForcedReload": true,
+      "offlineUpdated": true,
+      "errorFallback": true,
+      "savesPreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "manifest": true,
+      "offlineReload": true,
+      "localMove": true,
+      "offlineAI": true,
+      "offlineDaily": true,
+      "offlineIntro": true,
+      "backupOffline": true,
+      "savePreserved": true,
+      "otherCacheIntact": true
+    },
+    {
+      "tacticsOffline": true,
+      "readonly": true
+    },
+    {
+      "leagueOffline": true,
+      "leagueSavePreserved": true
+    },
+    {
+      "seasonHallOffline": true
+    },
+    {
+      "freshOfflineNoFalseClaim": true
+    },
+    {
+      "fileStandalone": true
+    }
+  ],
+  "results": [
+    {
+      "width": 320,
+      "height": 568,
+      "name": "third-loss",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "name": "final",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "name": "third-loss",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "name": "final",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "name": "third-loss",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "name": "final",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "name": "third-loss",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "name": "final",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "name": "third-loss",
+      "table10": true,
+      "history": true,
+      "footer": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "name": "final",
+      "table10": true,
+      "history": true,
+      "footer": true
+    }
+  ],
+  "arenas": [
+    {
+      "width": 320,
+      "height": 568,
+      "arena": "mixed",
+      "selected": true,
+      "rule": "siege",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "arena": "narrow",
+      "selected": true,
+      "rule": "narrow",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "arena": "siege",
+      "selected": true,
+      "rule": "siege",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "arena": "shrines",
+      "selected": true,
+      "rule": "shrines",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "arena": "mixed",
+      "selected": true,
+      "rule": "shrines",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "arena": "narrow",
+      "selected": true,
+      "rule": "narrow",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "arena": "siege",
+      "selected": true,
+      "rule": "siege",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "arena": "shrines",
+      "selected": true,
+      "rule": "shrines",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "arena": "mixed",
+      "selected": true,
+      "rule": "narrow",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "arena": "narrow",
+      "selected": true,
+      "rule": "narrow",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "arena": "siege",
+      "selected": true,
+      "rule": "siege",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "arena": "shrines",
+      "selected": true,
+      "rule": "shrines",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "arena": "mixed",
+      "selected": true,
+      "rule": "shrines",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "arena": "narrow",
+      "selected": true,
+      "rule": "narrow",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "arena": "siege",
+      "selected": true,
+      "rule": "siege",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "arena": "shrines",
+      "selected": true,
+      "rule": "shrines",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "arena": "mixed",
+      "selected": true,
+      "rule": "narrow",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "arena": "narrow",
+      "selected": true,
+      "rule": "narrow",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "arena": "siege",
+      "selected": true,
+      "rule": "siege",
+      "reserve": true,
+      "reload": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "arena": "shrines",
+      "selected": true,
+      "rule": "shrines",
+      "reserve": true,
+      "reload": true
+    }
+  ],
+  "backup": {
+    "tests": 38,
+    "roundTrips": 10,
+    "invalidRejected": 28
+  },
+  "difficulty": {
+    "migration1": true,
+    "migration2": true,
+    "roundTripNewLevels": true,
+    "oldMedalsUnchanged": true,
+    "tauntMilestones": 450,
+    "unique": 30
+  },
+  "regression": {
+    "scenes": 140,
+    "controls": 1064,
+    "boards": 42,
+    "clipped": 0
+  }
+}

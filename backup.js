@@ -6,7 +6,8 @@ const C=typeof module!=='undefined'?require('./cup.js'):root.PokeCup;
 const R=typeof module!=='undefined'?require('./replay.js'):root.PokeReplay;
 const T=typeof module!=='undefined'?require('./training.js'):root.PokeTraining;
 const L=typeof module!=='undefined'?require('./league.js'):root.PokeLeague;
-const FORMAT='pokeduelo-save',SCHEMA=4,MAX_BYTES=1024*1024;
+const H=typeof module!=='undefined'?require('./season-hall.js'):root.PokeSeasonHall;
+const FORMAT='pokeduelo-save',SCHEMA=5,MAX_BYTES=1024*1024;
 const legacyLevels=['easy','normal','hard'],levels=[...legacyLevels,'expert','extreme'],rules=['wide','narrow','siege','shrines'],sides=['a','b'];
 const object=o=>!!o&&typeof o==='object'&&!Array.isArray(o);
 const exact=(o,keys)=>object(o)&&Object.keys(o).length===keys.length&&keys.every(k=>Object.prototype.hasOwnProperty.call(o,k));
@@ -38,7 +39,7 @@ function validateMatch(q,{strict=false}={}){
 function matchArchive(m,archive){let q=m.data,duplicate=archive.find(r=>r.id===q.matchId);if(duplicate&&(!m.st.over||duplicate.rules!==q.rules||duplicate.opener!==q.opener||JSON.stringify(duplicate.history)!==JSON.stringify(q.history)||duplicate.mode!==q.mode||duplicate.difficulty!==q.difficulty||duplicate.cupRound!==(q.cup?q.cup.round+1:null)))fail('El historial no encaja con el duelo.');}
 function validateReserve(q,active,archive){if(q===null||q===undefined)return null;let m=validateMatch(q,{strict:true});if(!m.pending||m.data.matchId===active)fail('Reserva no válida.');matchArchive(m,archive);return m.data}
 function validateConfig(q,{strict=true,legacy=false,oldScores=false}={}){
- let expected=[...fields,...(legacy?[]:['reserve']),...(q?.league?['league']:[])];
+ let expected=[...fields,...(legacy?[]:['reserve']),...(q?.league?['league']:[]),...(q&&Object.hasOwn(q,'seasonHall')?['seasonHall']:[])];
  if(!object(q)||(strict&&!exact(q,expected))||fields.some(k=>!Object.prototype.hasOwnProperty.call(q,k)))fail('La copia no tiene todos los datos esperados.');
  const match=validateMatch(q),{last,st}=match,cup=match.data.cup;
  if(!Array.isArray(q.archive)||q.archive.length>R.MAX)fail('Historial demasiado grande o inválido.');
@@ -49,14 +50,19 @@ function validateConfig(q,{strict=true,legacy=false,oldScores=false}={}){
  if(!boolean(q.flip)||!boolean(q.sound)||!exact(q.prefs,['autoFlip','contrast','reduceMotion'])||!Object.values(q.prefs).every(boolean))fail('Opciones no válidas.');
  const training=T.normalize(q.training),daily=T.normalizeDaily(q.daily);
  if(!Array.isArray(q.training)||training.length!==q.training.length||!object(q.daily)||Object.keys(daily).length!==Object.keys(q.daily).length)fail('El progreso de entrenamiento no es válido.');
- const data={opener:q.opener,history:q.history.map(m=>m.slice()),rules:q.rules,cup,archive,matchId:q.matchId,mode:q.mode,difficulty:q.difficulty,scores:pair(q.scores),variantScores,botScores:botScores(q.botScores,oldScores||!strict),flip:q.flip,sound:q.sound,prefs:Object.fromEntries(['autoFlip','contrast','reduceMotion'].map(k=>[k,q.prefs[k]])),training,daily,reserve,...(match.data.league?{league:match.data.league}:{})};
+ const hall=q.seasonHall===undefined?[]:H.normalize(q.seasonHall);
+ if(q.seasonHall!==undefined&&(!Array.isArray(q.seasonHall)||q.seasonHall.length>H.MAX||hall.length!==q.seasonHall.length))fail('El archivo de ligas no es válido.');
+ if(match.data.league&&hall.some(e=>e.season.seed===match.data.league.seed&&JSON.stringify(e.season)!==JSON.stringify(match.data.league)))fail('La temporada registrada no coincide con la activa.');
+ if(reserve?.league&&hall.some(e=>e.season.seed===reserve.league.seed))fail('La temporada en reserva ya figura como terminada.');
+ const data={opener:q.opener,history:q.history.map(m=>m.slice()),rules:q.rules,cup,archive,matchId:q.matchId,mode:q.mode,difficulty:q.difficulty,scores:pair(q.scores),variantScores,botScores:botScores(q.botScores,oldScores||!strict),flip:q.flip,sound:q.sound,prefs:Object.fromEntries(['autoFlip','contrast','reduceMotion'].map(k=>[k,q.prefs[k]])),training,daily,reserve,...(match.data.league?{league:match.data.league}:{}),...(hall.length?{seasonHall:hall}:{})};
  const totals=[data.scores,...Object.values(data.botScores),...Object.values(data.variantScores).flatMap(v=>[v.local,...Object.values(v.bot)])].reduce((sum,p)=>({a:sum.a+p.a,b:sum.b+p.b}),{a:0,b:0});
- return {data,summary:{totals,rules:data.rules,mode:data.mode,difficulty:data.difficulty,opener:data.opener,turn:last.turn,plies:last.ply,over:st.over,winner:st.winner||null,reason:st.reason||null,cup:cup?{round:cup.round+1,done:cup.results.length,points:C.score(cup)}:null,league:data.league?{round:data.league.round+1,done:data.league.results.length,elo:L.compute(data.league).rows[0].elo}:null,academy:training.length,daily:Object.keys(daily).length,archive:archive.length,reserve:reserve?{rules:reserve.rules,mode:reserve.mode,difficulty:reserve.difficulty,plies:reserve.history.length,league:reserve.league?{round:reserve.league.round+1,done:reserve.league.results.length}:null,cup:reserve.cup?{round:reserve.cup.round+1,done:reserve.cup.results.length,points:C.score(reserve.cup)}:null}:null}};
+ return {data,summary:{totals,rules:data.rules,mode:data.mode,difficulty:data.difficulty,opener:data.opener,turn:last.turn,plies:last.ply,over:st.over,winner:st.winner||null,reason:st.reason||null,cup:cup?{round:cup.round+1,done:cup.results.length,points:C.score(cup)}:null,league:data.league?{round:data.league.round+1,done:data.league.results.length,elo:L.compute(data.league).rows[0].elo}:null,seasons:hall.length,academy:training.length,daily:Object.keys(daily).length,archive:archive.length,reserve:reserve?{rules:reserve.rules,mode:reserve.mode,difficulty:reserve.difficulty,plies:reserve.history.length,league:reserve.league?{round:reserve.league.round+1,done:reserve.league.results.length}:null,cup:reserve.cup?{round:reserve.cup.round+1,done:reserve.cup.results.length,points:C.score(reserve.cup)}:null}:null}};
 }
-function encode(q,time=Date.now()){let {data}=validateConfig(q,{strict:false});if(!Number.isFinite(time))fail('Fecha inválida.');let payload={format:FORMAT,schema:SCHEMA,createdAt:new Date(time).toISOString(),data};let text=JSON.stringify(payload,null,2);if(new TextEncoder().encode(text).length>MAX_BYTES)fail('La copia supera el límite de 1 MB.');return text}
+function encode(q,time=Date.now()){let {data}=validateConfig(q,{strict:false});if(!Number.isFinite(time))fail('Fecha inválida.');let payload={format:FORMAT,schema:SCHEMA,createdAt:new Date(time).toISOString(),data};let text=JSON.stringify(payload);if(new TextEncoder().encode(text).length>MAX_BYTES)fail('La copia supera el límite de 1 MB.');return text}
 function decode(text){if(typeof text!=='string'||new TextEncoder().encode(text).length>MAX_BYTES)fail('El archivo supera el límite de 1 MB.');let p;try{p=JSON.parse(text)}catch{fail('El archivo no contiene JSON válido.')}
- if(!exact(p,['format','schema','createdAt','data'])||p.format!==FORMAT||![1,2,3,SCHEMA].includes(p.schema))fail('No es una copia compatible de PokéDuelo.');
+ if(!exact(p,['format','schema','createdAt','data'])||p.format!==FORMAT||![1,2,3,4,SCHEMA].includes(p.schema))fail('No es una copia compatible de PokéDuelo.');
  if(typeof p.createdAt!=='string'||!Number.isFinite(Date.parse(p.createdAt))||new Date(p.createdAt).toISOString()!==p.createdAt)fail('La fecha de la copia no es válida.');
+ if(p.schema<5&&p.data&&Object.hasOwn(p.data,'seasonHall'))fail('El palmarés requiere una copia de versión 5.');
  if(p.schema<4&&(p.data?.league||p.data?.reserve?.league))fail('La Liga requiere una copia de versión 4.');
  return {...validateConfig(p.data,{legacy:p.schema===1,oldScores:p.schema<3}),createdAt:p.createdAt}
 }

@@ -1,4 +1,4 @@
-# PokéDuelo · 4.4
+# PokéDuelo · 4.5
 
 Ajedrez táctico de 6×6 para dos personas en el mismo móvil o una contra la IA. Abre `index.html` o visita [GitHub Pages](https://ivan-171.github.io/PokeDuelo/). No requiere cuenta, servidor, ni conexión después de cargar el HTML. La partida y el marcador se guardan en el navegador; empezar otra alterna quién inicia.
 
@@ -151,3 +151,7 @@ Desde el menú principal, **Liga**. Elige una de cinco divisiones (750, 1050, 13
 
 ## Ligas por arena y trayectoria · 4.4
 Desde **Elegir duelo → Liga** o el menú principal, elige Mixta (orden aleatorio reproducible, exactamente tres partidas de cada arena), Conquista, Asedio o Santuarios. El nivel inicial se elige por separado; siguen siendo nueve rivales y Elo adaptativo. Las temporadas de 4.3 mantienen su antigua secuencia, sin cambiar ningún duelo. Puedes iniciar otra desde «Nueva liga» y conservar la anterior en reserva, con confirmación si ambas plazas están ocupadas. El panel muestra balance V/E/D, evolución Elo y siguiente rival con modalidad, y permite revisar cualquiera de los encuentros de la temporada desde Resultados y calendario, sin tocar tu progreso. En Opciones → App y versión puedes comprobar y aplicar actualizaciones; una respuesta obsoleta del servidor no reemplaza una versión más nueva ya guardada. Consulta [QA V4.4](QA-v44.md).
+
+## Portada interactiva y palmarés de Liga · 4.5
+La portada tiene los seis Pokémon originales animados, con sus nombres y una acción directa para practicar los movimientos de cada uno. Toca cualquier personaje para entrar al tablero de práctica; el duelo real no cambia. Jugar/Continuar, elegir duelo, Liga, Entrenar y Reto diario tienen accesos claramente separados. El primer duelo guiado sigue disponible. Una nueva apertura muestra la portada y ofrece reanudar la partida; una recarga normal conserva el tablero. Se respeta reducir movimiento.
+Terminar una temporada de nueve jornadas conserva su clasificación y todos los historiales legales en el **Palmarés de Liga** (desde Liga y Medallas → Ligas). Puedes consultar las últimas 12 temporadas, filtrar por modalidad y división, comparar podios/récords y revisar movimientos de cada jornada, incluso tras iniciar otra Liga. Las copias v5 incluyen este archivo, importan v1–v4 y rescatan una temporada completa todavía presente; no se inventan datos de temporadas antiguas ya descartadas. Ningún logro da ventajas en combate. [QA V4.5](QA-v45.md).
